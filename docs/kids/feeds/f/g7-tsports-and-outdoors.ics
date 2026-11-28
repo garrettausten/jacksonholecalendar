@@ -1,0 +1,200 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//jacksonholecalendar.com//Kids Programs//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JH Kids: 7th grade\, Sports and outdoors
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Denver
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0600
+TZNAME:MDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0700
+TZNAME:MST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:jhmr-early@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Starts: Kids Ranch seasonal ski and snowboard programs\, Early Seas
+ on (Jackson Hole Mountain Resort)
+DESCRIPTION:Runs Dec. 2 through Dec. 20.\nScouts (ages 3–4) meet Wednesda
+ y\, Thursday\, Saturday\, or Sunday. Rangers (ages 5–7) and Teton Villag
+ e Racers and Riders (ages 8–14) meet Saturday or Sunday. Sessions run 9:
+ 00 AM–3:00 PM.\nAges 3–14.\nCost: $550.\nLunch is included. A season p
+ ass is not included.\nSign-up: Online.\nDetails and sign-up: https://www.j
+ acksonhole.com/mountain-sports-school/kids-seasonal-programs\nFrom jackson
+ holecalendar.com/kids. Please confirm dates on the program's page.
+LOCATION:Teton Village
+URL:https://www.jacksonhole.com/mountain-sports-school/kids-seasonal-progra
+ ms
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jhlax-indoor-youth-1208@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Winter Indoor Games\, youth night (Jackson Hole Lacrosse Club)
+DESCRIPTION:Tuesday. Grades 3–4 and grade 5–6 girls play 6:30–7:30 PM
+ . Grade 5–6 boys and grades 7–8 play 7:30–8:30 PM.\nGrades 3–8.\nC
+ ost: $30 in advance\, or $35 at the door.\nWalk-ins are taken only if ther
+ e is room.\nSign-up: Online.\nThis program takes One22 YES scholarships.\n
+ Details and sign-up: https://jacksonholelacrosse.leagueapps.com/classes/51
+ 97782-2026-winter-indoor-games\nFrom jacksonholecalendar.com/kids. Please 
+ confirm dates on the program's page.
+LOCATION:Jackson Hole Indoor\, 3580 South Park Dr.
+URL:https://jacksonholelacrosse.com/programs/winter-indoor/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:prec-climb2-reg@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;TZID=America/Denver:20261214T080000
+DTEND;TZID=America/Denver:20261214T083000
+SUMMARY:Registration opens for Climbing Club\, Session 2 (Teton County/Jack
+ son Parks and Recreation)
+DESCRIPTION:Session 2 runs January 5 through February 11. The page does not
+  list grades or price.\nSign-up: First come\, first served.\nThis program 
+ takes One22 YES scholarships.\nDetails and sign-up: https://secure.rec1.co
+ m/WY/teton-county-wy/catalog\nFrom jacksonholecalendar.com/kids. Please co
+ nfirm dates on the program's page.
+LOCATION:Recreation Center climbing gym
+URL:https://tetoncountywy.gov/2832/Climbing-Club
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:prec-climb2@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Starts: Climbing Club\, Session 2 (Teton County/Jackson Parks and R
+ ecreation)
+DESCRIPTION:Runs Jan. 5 through Feb. 11.\nTuesdays and Thursdays on regular
+  school days\, 3:05–5:30 PM\nStudents from other TCSD schools arrive by 
+ activity bus. The page does not list grades or price.\nSign-up: First come
+ \, first served.\nThis program takes One22 YES scholarships.\nDetails and 
+ sign-up: https://secure.rec1.com/WY/teton-county-wy/catalog\nFrom jacksonh
+ olecalendar.com/kids. Please confirm dates on the program's page.
+LOCATION:Recreation Center climbing gym
+URL:https://tetoncountywy.gov/2832/Climbing-Club
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rad-day-pe@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Starts: Daytime PE class (Radical Minds Academy)
+DESCRIPTION:Runs Jan. 5 through Jun. 15.\nTuesdays and Thursdays\, 12:30–
+ 2:00 PM\nGrades 5–8.\nCost: $1\,800 for the semester\, or $360 a month.\
+ nRadAcad membership is required. Paying for the semester by January 1 take
+ s 5% off\, and the Wyoming ESA is accepted. There are no classes on Januar
+ y 18\, February 15\, or May 31\, or during spring break.\nSign-up: Members
+ hip required.\nThis provider offers its own financial aid.\nDetails and si
+ gn-up: https://www.radicalmindsacademy.org/daytime-spring\nFrom jacksonhol
+ ecalendar.com/kids. Please confirm dates on the program's page.
+LOCATION:62 S. Redmond St.\, Jackson
+URL:https://www.radicalmindsacademy.org/daytime-spring
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jhmr-9week@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Starts: Kids Ranch seasonal ski and snowboard programs\, 9-Week Ses
+ sion (Jackson Hole Mountain Resort)
+DESCRIPTION:Runs Jan. 6 through Mar. 14.\nOne day a week\, 9:00 AM–3:00 P
+ M. Scouts (ages 3–4) choose Wednesday\, Thursday\, Saturday\, or Sunday.
+  Rangers (ages 5–7) and Teton Village Racers and Riders (ages 8–14) ch
+ oose Friday\, Saturday\, or Sunday.\nAges 3–14.\nCost: $1\,575.\nThere a
+ re no sessions February 13–19. Lunch is included. A season pass is not i
+ ncluded.\nSign-up: Online.\nDetails and sign-up: https://www.jacksonhole.c
+ om/mountain-sports-school/kids-seasonal-programs\nFrom jacksonholecalendar
+ .com/kids. Please confirm dates on the program's page.
+LOCATION:Teton Village
+URL:https://www.jacksonhole.com/mountain-sports-school/kids-seasonal-progra
+ ms
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tss-summer-reg@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Registration opens for 2027 summer camps (Teton Science Schools)
+DESCRIPTION:Grades 1–12.\nDay camps serve grades 1–7 at the Jackson Cam
+ pus. Overnight camps serve grades 6–12. Camp weeks and prices are not po
+ sted yet.\nSign-up: Online.\nThis program takes One22 YES scholarships.\nD
+ etails and sign-up: https://www.tetonscience.org/summer-camp/\nFrom jackso
+ nholecalendar.com/kids. Please confirm dates on the program's page.
+URL:https://www.tetonscience.org/summer-camp/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:prec-climb3-reg@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;TZID=America/Denver:20270222T080000
+DTEND;TZID=America/Denver:20270222T083000
+SUMMARY:Registration opens for Climbing Club\, Session 3 (Teton County/Jack
+ son Parks and Recreation)
+DESCRIPTION:Session 3 runs April 6 through May 13. The page does not list g
+ rades or price.\nSign-up: First come\, first served.\nThis program takes O
+ ne22 YES scholarships.\nDetails and sign-up: https://secure.rec1.com/WY/te
+ ton-county-wy/catalog\nFrom jacksonholecalendar.com/kids. Please confirm d
+ ates on the program's page.
+LOCATION:Recreation Center climbing gym
+URL:https://tetoncountywy.gov/2832/Climbing-Club
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jhmr-spring@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Starts: Kids Ranch seasonal ski and snowboard programs\, Spring Bre
+ ak Session (Jackson Hole Mountain Resort)
+DESCRIPTION:Runs Mar. 17 through Apr. 4.\nScouts (ages 3–4) meet Wednesda
+ y\, Saturday\, or Sunday. Rangers (ages 5–7) and Teton Village Racers an
+ d Riders (ages 8–14) meet Saturday. Sessions run 9:00 AM–3:00 PM.\nAge
+ s 3–14.\nCost: $550.\nLunch is included. A season pass is not included.\
+ nSign-up: Online.\nDetails and sign-up: https://www.jacksonhole.com/mounta
+ in-sports-school/kids-seasonal-programs\nFrom jacksonholecalendar.com/kids
+ . Please confirm dates on the program's page.
+LOCATION:Teton Village
+URL:https://www.jacksonhole.com/mountain-sports-school/kids-seasonal-progra
+ ms
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:prec-climb3@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Starts: Climbing Club\, Session 3 (Teton County/Jackson Parks and R
+ ecreation)
+DESCRIPTION:Runs Apr. 6 through May. 13.\nTuesdays and Thursdays on regular
+  school days\, 3:05–5:30 PM\nThe page does not list grades or price.\nSi
+ gn-up: First come\, first served.\nThis program takes One22 YES scholarshi
+ ps.\nDetails and sign-up: https://secure.rec1.com/WY/teton-county-wy/catal
+ og\nFrom jacksonholecalendar.com/kids. Please confirm dates on the program
+ 's page.
+LOCATION:Recreation Center climbing gym
+URL:https://tetoncountywy.gov/2832/Climbing-Club
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

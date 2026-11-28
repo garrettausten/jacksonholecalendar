@@ -52,6 +52,13 @@ __HERO__
       </label>
     </div>
     <p class="count" id="count" aria-live="polite"></p>
+    <div class="mine" id="mine">
+      <div class="mine-row">
+        <a class="btn" id="subf" href="#">Subscribe to this filter</a>
+        <button type="button" class="btn ghost" id="once">Add these to my calendar once</button>
+      </div>
+      <p id="mine-note"></p>
+    </div>
     <div class="views" role="group" aria-label="Choose a view">
       <button type="button" class="view" data-view="list" aria-pressed="true">List</button>
       <button type="button" class="view" data-view="month" aria-pressed="false">Month</button>
@@ -195,7 +202,80 @@ __HERO__
     var inMonth=list.filter(function(e){return daysOf(e).some(function(k){return k.slice(0,8)===pre;});}).length;
     document.getElementById('count').textContent = inMonth===1 ? 'Showing 1 listing in '+MON[m]+'.' : 'Showing '+inMonth+' listings in '+MON[m]+'.';
   }
+  function tslug(x){return x.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');}
+  function gslug(g){return g===''?'any':g==='-1'?'pk':g==='0'?'k':g;}
+  function gname(g){return g==='-1'?'Pre-K':g==='0'?'Kindergarten':g+(g==='1'?'st':g==='2'?'nd':g==='3'?'rd':'th')+' grade';}
+  function mine(){
+    var a=document.getElementById('subf'), note=document.getElementById('mine-note'), n=upcoming.filter(match).length;
+    var has=state.grade!==''||state.topic!=='';
+    var allCats=state.cats.registration&&state.cats.club&&state.cats.camp;
+    document.getElementById('once').textContent = n===1?'Add this 1 listing to my calendar once':'Add these '+n+' listings to my calendar once';
+    document.getElementById('once').disabled = !n;
+    if(!has){
+      a.hidden=true;
+      note.textContent='Choose a grade or a topic, and you can subscribe to just that part of the calendar. The one-time button copies what you see now and does not update later.';
+      return;
+    }
+    var w='webcal://'+SITE+'/kids/feeds/f/g'+gslug(state.grade)+'-t'+(state.topic?tslug(state.topic):'any')+'.ics';
+    var label=[state.grade!==''?gname(state.grade):'',state.topic].filter(Boolean).join(', ');
+    a.hidden=false; a.href='https://calendar.google.com/calendar/r?cid='+encodeURIComponent(w);
+    a.textContent='Subscribe to '+label+' in Google Calendar';
+    note.innerHTML='This calendar updates on its own. For Apple Calendar or Outlook, <a href="'+w+'">open this link</a>. '
+      +(state.q||!allCats?'A subscription follows the grade and the topic only. It does not follow the search box or the category buttons, and it leaves out no-school days. ':'It leaves out no-school days, which have their own calendar below. ')
+      +'The one-time button copies exactly what you see now and does not update later.'
+      +(LIVE?'':' The subscribe link starts working when this site is live.');
+  }
+  var VTZ=['BEGIN:VTIMEZONE','TZID:America/Denver','BEGIN:DAYLIGHT','TZOFFSETFROM:-0700','TZOFFSETTO:-0600','TZNAME:MDT','DTSTART:19700308T020000','RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU','END:DAYLIGHT','BEGIN:STANDARD','TZOFFSETFROM:-0600','TZOFFSETTO:-0700','TZNAME:MST','DTSTART:19701101T020000','RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU','END:STANDARD','END:VTIMEZONE'];
+  function iesc(x){return String(x).replace(/\\/g,'\\\\').replace(/;/g,'\\;').replace(/,/g,'\\,').replace(/\n/g,'\\n');}
+  function ifold(line){
+    var out=[],cur='',bytes=0;
+    for(var i=0;i<line.length;i++){var ch=line[i],c=line.charCodeAt(i),w=c<128?1:c<2048?2:3,lim=out.length?73:74;
+      if(bytes+w>lim){out.push(cur);cur='';bytes=0;} cur+=ch;bytes+=w;}
+    out.push(cur); return out.map(function(x,i){return i?' '+x:x;});
+  }
+  function onceIcs(list){
+    var z=new Date().toISOString().replace(/[-:]/g,'').slice(0,15)+'Z';
+    var L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//'+SITE+'//Kids Programs//EN','CALSCALE:GREGORIAN','METHOD:PUBLISH'];
+    if(list.some(function(e){return e.at;})) L=L.concat(VTZ);
+    list.forEach(function(e){
+      var span=e.cat==='camp'||e.cat==='noschool';
+      var title=(e.cat==='club'&&e.end?'Starts: ':'')+e.title+(e.cat==='noschool'?'':' ('+e.provider+')');
+      var det=[];
+      if(e.cat==='club'&&e.end) det.push('Runs '+short(e.start)+' through '+short(e.end)+'.');
+      if(e.when) det.push(e.when);
+      if(e.ages) det.push(e.ages+'.');
+      if(e.cost) det.push('Cost: '+e.cost+'.');
+      if(e.note) det.push(e.note);
+      if(e.signup) det.push('Sign-up: '+e.signup+'.');
+      if(e.yes) det.push('This program takes One22 YES scholarships.');
+      if(e.aid) det.push('This provider offers its own financial aid.');
+      det.push('Details and sign-up: '+(e.signup_url||e.url));
+      det.push('From jacksonholecalendar.com/kids. Please confirm dates on the program\'s page.');
+      L.push('BEGIN:VEVENT','UID:'+e.id+'@'+SITE,'DTSTAMP:'+z);
+      if(e.at){
+        var p=e.at.split(':'),m=+p[0]*60+ +p[1]+30;
+        L.push('DTSTART;TZID=America/Denver:'+compact(e.start)+'T'+p[0]+p[1]+'00');
+        L.push('DTEND;TZID=America/Denver:'+compact(e.start)+'T'+('0'+Math.floor(m/60)).slice(-2)+('0'+m%60).slice(-2)+'00');
+      } else {
+        L.push('DTSTART;VALUE=DATE:'+compact(e.start));
+        L.push('DTEND;VALUE=DATE:'+compact(plus(span&&e.end?e.end:e.start,1)));
+      }
+      L.push('SUMMARY:'+iesc(title),'DESCRIPTION:'+iesc(det.join('\n')));
+      if(e.location) L.push('LOCATION:'+iesc(e.location));
+      L.push('URL:'+e.url,'TRANSP:TRANSPARENT','END:VEVENT');
+    });
+    L.push('END:VCALENDAR');
+    var out=[]; L.forEach(function(l){out=out.concat(ifold(l));});
+    return out.join('\r\n')+'\r\n';
+  }
+  document.getElementById('once').addEventListener('click',function(){
+    var list=upcoming.filter(match); if(!list.length) return;
+    var blob=new Blob([onceIcs(list)],{type:'text/calendar;charset=utf-8'}), u=URL.createObjectURL(blob), a=document.createElement('a');
+    a.href=u; a.download='jackson-hole-kids.ics'; document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function(){URL.revokeObjectURL(u);},4000);
+  });
   function render(){
+    mine();
     Array.prototype.forEach.call(document.querySelectorAll('.view'),function(o){o.setAttribute('aria-pressed',String(o.getAttribute('data-view')===view));});
     document.getElementById('agenda').hidden = view!=='list';
     document.getElementById('month').hidden = view!=='month';

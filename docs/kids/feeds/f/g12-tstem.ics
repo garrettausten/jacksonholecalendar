@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//jacksonholecalendar.com//Kids Programs//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JH Kids: 12th grade\, STEM
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:tss-summer-reg@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Registration opens for 2027 summer camps (Teton Science Schools)
+DESCRIPTION:Grades 1–12.\nDay camps serve grades 1–7 at the Jackson Cam
+ pus. Overnight camps serve grades 6–12. Camp weeks and prices are not po
+ sted yet.\nSign-up: Online.\nThis program takes One22 YES scholarships.\nD
+ etails and sign-up: https://www.tetonscience.org/summer-camp/\nFrom jackso
+ nholecalendar.com/kids. Please confirm dates on the program's page.
+URL:https://www.tetonscience.org/summer-camp/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -165,6 +165,14 @@ footer p{max-width:68ch;margin:0 0 8px}
   .mtitles{display:flex;flex-direction:column;gap:2px;min-width:0}
   .mtitles b{font-weight:400;font-size:.74rem;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-left:3px solid var(--c);padding-left:4px}
 }
+
+.mine{margin:12px 0 4px;padding:12px 14px;background:var(--surface);border:1px solid var(--line);border-radius:6px}
+.mine-row{display:flex;flex-wrap:wrap;gap:8px}
+.mine .btn{font:inherit;font-weight:700;font-size:.93rem;text-decoration:none;cursor:pointer;border-radius:6px;padding:8px 12px;background:var(--club);color:var(--surface);border:2px solid var(--club)}
+.mine .btn.ghost{background:transparent;color:var(--club)}
+.mine .btn:disabled{opacity:.4;cursor:default}
+.mine .btn[hidden]{display:none}
+.mine p{margin:8px 0 0;color:var(--muted);font-size:.9rem}
 </style>
 <style>
 .cal{display:grid;grid-template-columns:1fr;gap:0;background:var(--surface);border:1px solid var(--line);border-top:6px solid var(--club);border-radius:6px;padding:20px 22px;text-decoration:none}

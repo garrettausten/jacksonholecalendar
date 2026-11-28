@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//jacksonholecalendar.com//Kids Programs//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JH Kids: Kindergarten\, Homeschool
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:rad-homeschool-robotics@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Starts: Robotics for Homeschoolers (Radical Minds Academy)
+DESCRIPTION:Runs Jan. 4 through Mar. 15.\nMondays\, 2:00–3:30 PM\nGrades 
+ K–8.\nCost: $220 (free for RadAcad members).\nYounger students use LEGO 
+ SPIKE Essential\, and older students use LEGO SPIKE Prime. Any experience 
+ level is welcome.\nSign-up: Online.\nThis provider offers its own financia
+ l aid.\nDetails and sign-up: https://www.radicalmindsacademy.org/daytime-c
+ lubs\nFrom jacksonholecalendar.com/kids. Please confirm dates on the progr
+ am's page.
+LOCATION:62 S. Redmond St.\, Jackson
+URL:https://www.radicalmindsacademy.org/daytime-clubs
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

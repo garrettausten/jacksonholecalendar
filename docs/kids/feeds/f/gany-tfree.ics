@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//jacksonholecalendar.com//Kids Programs//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JH Kids: Free
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:tlc-winter-apply@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Application closes for Winter 2027 Afterschool Clubs (Teton Literac
+ y Center)
+DESCRIPTION:Grades K–5.\nCost: Free.\nPlacement is by lottery. Families w
+ ho apply after November 29 go on the waitlist.\nSign-up: Lottery.\nDetails
+  and sign-up: https://www.tetonliteracy.org/afterschool-clubs.html\nFrom j
+ acksonholecalendar.com/kids. Please confirm dates on the program's page.
+LOCATION:Clubs meet at Jackson\, Colter\, and Munger elementary schools.
+URL:https://www.tetonliteracy.org/afterschool-clubs.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tlc-winter-placement@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Placement emails go out for Winter 2027 Afterschool Clubs (Teton Li
+ teracy Center)
+DESCRIPTION:Grades K–5.\nCost: Free.\nFamilies need to confirm their chil
+ d's spot within a few days of the email.\nSign-up: Lottery.\nDetails and s
+ ign-up: https://www.tetonliteracy.org/afterschool-clubs.html\nFrom jackson
+ holecalendar.com/kids. Please confirm dates on the program's page.
+URL:https://www.tetonliteracy.org/afterschool-clubs.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tlc-winter-clubs@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Starts: Winter 2027 Afterschool Clubs (Teton Literacy Center)
+DESCRIPTION:Runs Jan. 11 through Mar. 18.\nOne afternoon a week\, Monday–
+ Thursday depending on the school. Pick-up is at 5:00 PM.\nGrades K–5.\nC
+ ost: Free.\nThis session's clubs are Animals Around the World and Adventur
+ e Awaits.\nSign-up: Lottery.\nDetails and sign-up: https://www.tetonlitera
+ cy.org/afterschool-clubs.html\nFrom jacksonholecalendar.com/kids. Please c
+ onfirm dates on the program's page.
+LOCATION:Jackson\, Colter\, and Munger elementary schools
+URL:https://www.tetonliteracy.org/afterschool-clubs.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tlc-spark@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Starts: Middle School SPARK clubs\, Winter 2027 (Teton Literacy Cen
+ ter)
+DESCRIPTION:Runs Jan. 12 through Apr. 29.\nMonday–Wednesday\, 4:00–5:15
+  PM. Monday is Games Around the World\, Tuesday is Study Club\, and Wednes
+ day is SPARK Art Club.\nGrades 6–8.\nCost: Free.\nThe form says the sess
+ ion runs through the week of April 29. An application does not guarantee a
+  spot.\nSign-up: Online application.\nDetails and sign-up: https://form.jo
+ tform.com/262147369982167\nFrom jacksonholecalendar.com/kids. Please confi
+ rm dates on the program's page.
+LOCATION:Teton Literacy Center or Jackson Hole High School
+URL:https://www.tetonliteracy.org/afterschool-clubs.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tlc-hs@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Starts: High School College and Career Groups\, Winter 2027 (Teton 
+ Literacy Center)
+DESCRIPTION:Runs Jan. 12 through Apr. 29.\n5:30–6:30 PM\nGrades 9–12.\n
+ Cost: Free.\nThe form lists a Monday group and a Thursday group but also s
+ ays high school programs meet on Mondays\, so please confirm the day with 
+ Teton Literacy Center.\nSign-up: Online application.\nDetails and sign-up:
+  https://form.jotform.com/262147369982167\nFrom jacksonholecalendar.com/ki
+ ds. Please confirm dates on the program's page.
+URL:https://www.tetonliteracy.org/afterschool-clubs.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

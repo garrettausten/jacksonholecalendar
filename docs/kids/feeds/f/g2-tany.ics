@@ -1,0 +1,976 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//jacksonholecalendar.com//Kids Programs//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JH Kids: 2nd grade
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Denver
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0600
+TZNAME:MDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0700
+TZNAME:MST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:tlc-winter-apply@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Application closes for Winter 2027 Afterschool Clubs (Teton Literac
+ y Center)
+DESCRIPTION:Grades K–5.\nCost: Free.\nPlacement is by lottery. Families w
+ ho apply after November 29 go on the waitlist.\nSign-up: Lottery.\nDetails
+  and sign-up: https://www.tetonliteracy.org/afterschool-clubs.html\nFrom j
+ acksonholecalendar.com/kids. Please confirm dates on the program's page.
+LOCATION:Clubs meet at Jackson\, Colter\, and Munger elementary schools.
+URL:https://www.tetonliteracy.org/afterschool-clubs.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:prec-winterbreak-reg@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;TZID=America/Denver:20261130T120000
+DTEND;TZID=America/Denver:20261130T123000
+SUMMARY:Registration opens for Winter Break Adventure Days (Teton County/Ja
+ ckson Parks and Recreation)
+DESCRIPTION:Pre-K–grade 5.\nCost: $55 a day.\nThe camp days are December 
+ 23\, 28\, 29\, and 30. Registration is first come\, first served\, and eac
+ h day is a separate sign-up.\nSign-up: First come\, first served.\nThis pr
+ ogram takes One22 YES scholarships.\nDetails and sign-up: https://secure.r
+ ec1.com/WY/teton-county-wy/catalog\nFrom jacksonholecalendar.com/kids. Ple
+ ase confirm dates on the program's page.
+LOCATION:Davey Jackson Elementary School
+URL:https://tetoncountywy.gov/2816/No-School-Adventure-Days
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jhmr-early@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Starts: Kids Ranch seasonal ski and snowboard programs\, Early Seas
+ on (Jackson Hole Mountain Resort)
+DESCRIPTION:Runs Dec. 2 through Dec. 20.\nScouts (ages 3–4) meet Wednesda
+ y\, Thursday\, Saturday\, or Sunday. Rangers (ages 5–7) and Teton Villag
+ e Racers and Riders (ages 8–14) meet Saturday or Sunday. Sessions run 9:
+ 00 AM–3:00 PM.\nAges 3–14.\nCost: $550.\nLunch is included. A season p
+ ass is not included.\nSign-up: Online.\nDetails and sign-up: https://www.j
+ acksonhole.com/mountain-sports-school/kids-seasonal-programs\nFrom jackson
+ holecalendar.com/kids. Please confirm dates on the program's page.
+LOCATION:Teton Village
+URL:https://www.jacksonhole.com/mountain-sports-school/kids-seasonal-progra
+ ms
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jhcm-lottery-open@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Lottery opens for winter afterschool programs (Jackson Hole Childre
+ n's Museum)
+DESCRIPTION:Grades K–5.\nCost: $300.\nThe lottery closes December 11. Res
+ ults go out December 14\, and families must register by December 18.\nSign
+ -up: Lottery.\nThis program takes One22 YES scholarships.\nDetails and sig
+ n-up: https://www.jhchildrensmuseum.org/afterschool-program\nFrom jacksonh
+ olecalendar.com/kids. Please confirm dates on the program's page.
+URL:https://www.jhchildrensmuseum.org/afterschool-program
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:prec-kidsclub2-lottery@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Lottery opens for Kids Club\, Winter Session (Teton County/Jackson 
+ Parks and Recreation)
+DESCRIPTION:Grades K–5.\nCost: $10 a day.\nThe lottery stays open for 24 
+ hours. Families hear back starting that Thursday and have 24 hours to acce
+ pt a spot. The session runs January 4 through March 19.\nSign-up: Lottery.
+ \nThis program takes One22 YES scholarships.\nDetails and sign-up: https:/
+ /secure.rec1.com/WY/teton-county-wy/catalog\nFrom jacksonholecalendar.com/
+ kids. Please confirm dates on the program's page.
+LOCATION:Davey Jackson Elementary School gym
+URL:https://tetoncountywy.gov/2764/Kids-Club
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tlc-winter-placement@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Placement emails go out for Winter 2027 Afterschool Clubs (Teton Li
+ teracy Center)
+DESCRIPTION:Grades K–5.\nCost: Free.\nFamilies need to confirm their chil
+ d's spot within a few days of the email.\nSign-up: Lottery.\nDetails and s
+ ign-up: https://www.tetonliteracy.org/afterschool-clubs.html\nFrom jackson
+ holecalendar.com/kids. Please confirm dates on the program's page.
+URL:https://www.tetonliteracy.org/afterschool-clubs.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jhcm-lottery-close@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Lottery closes for winter afterschool programs (Jackson Hole Childr
+ en's Museum)
+DESCRIPTION:Grades K–5.\nCost: $300.\nResults go out December 14\, and fa
+ milies must register by December 18.\nSign-up: Lottery.\nThis program take
+ s One22 YES scholarships.\nDetails and sign-up: https://www.jhchildrensmus
+ eum.org/afterschool-program\nFrom jacksonholecalendar.com/kids. Please con
+ firm dates on the program's page.
+URL:https://www.jhchildrensmuseum.org/afterschool-program
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:prec-climb2-reg@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;TZID=America/Denver:20261214T080000
+DTEND;TZID=America/Denver:20261214T083000
+SUMMARY:Registration opens for Climbing Club\, Session 2 (Teton County/Jack
+ son Parks and Recreation)
+DESCRIPTION:Session 2 runs January 5 through February 11. The page does not
+  list grades or price.\nSign-up: First come\, first served.\nThis program 
+ takes One22 YES scholarships.\nDetails and sign-up: https://secure.rec1.co
+ m/WY/teton-county-wy/catalog\nFrom jacksonholecalendar.com/kids. Please co
+ nfirm dates on the program's page.
+LOCATION:Recreation Center climbing gym
+URL:https://tetoncountywy.gov/2832/Climbing-Club
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:prec-winterbreak@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261231
+SUMMARY:Winter Break Adventure Days (Teton County/Jackson Parks and Recreat
+ ion)
+DESCRIPTION:December 23\, 28\, 29\, and 30. The day runs 8:30 AM–5:00 PM.
+ \nPre-K–grade 5.\nCost: $55 a day.\nRegistration opens November 30 at 12
+ :00 PM.\nSign-up: First come\, first served.\nThis program takes One22 YES
+  scholarships.\nDetails and sign-up: https://secure.rec1.com/WY/teton-coun
+ ty-wy/catalog\nFrom jacksonholecalendar.com/kids. Please confirm dates on 
+ the program's page.
+LOCATION:Davey Jackson Elementary School
+URL:https://tetoncountywy.gov/2816/No-School-Adventure-Days
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:prec-jan-reg@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;TZID=America/Denver:20261228T120000
+DTEND;TZID=America/Denver:20261228T123000
+SUMMARY:Registration opens for the January 15 and January 18 Adventure Days
+  (Teton County/Jackson Parks and Recreation)
+DESCRIPTION:Pre-K–grade 5.\nCost: $55 a day.\nRegistration is first come\
+ , first served\, and each day is a separate sign-up.\nSign-up: First come\
+ , first served.\nThis program takes One22 YES scholarships.\nDetails and s
+ ign-up: https://secure.rec1.com/WY/teton-county-wy/catalog\nFrom jacksonho
+ lecalendar.com/kids. Please confirm dates on the program's page.
+LOCATION:Davey Jackson Elementary School
+URL:https://tetoncountywy.gov/2816/No-School-Adventure-Days
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jhsc-rockchuck@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Starts: Rockchuck Racers (Jackson Hole Ski and Snowboard Club)
+DESCRIPTION:Runs Jan. 2 through Mar. 13.\nSaturdays\, 9:00 AM–2:00 PM\nAg
+ es 6–11.\nCost: $1\,650.\nThe page does not give a registration deadline
+ . A payment plan is available. For students in grade 8 and younger who liv
+ e in Teton County\, need-based help comes through One22's YES scholarships
+ .\nSign-up: Online.\nThis program takes One22 YES scholarships.\nDetails a
+ nd sign-up: https://jhski.skiclubpro.team/registration/321/start\nFrom jac
+ ksonholecalendar.com/kids. Please confirm dates on the program's page.
+LOCATION:Snow King Mountain
+URL:https://jhskiclub.org/program/alpine/rockchuck-racers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dw-spring@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Spring 2027 dance classes begin (Dancers' Workshop)
+DESCRIPTION:Ages 18 months–18.\nSpring registration is already open. The 
+ class schedule is on the Dancers' Workshop site.\nSign-up: Online.\nThis p
+ rogram takes One22 YES scholarships.\nDetails and sign-up: https://www.dwj
+ h.org/school\nFrom jacksonholecalendar.com/kids. Please confirm dates on t
+ he program's page.
+LOCATION:Center for the Arts
+URL:https://www.dwjh.org/school
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:prec-kidsclub2@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Starts: Kids Club afterschool program\, Session 2 (Teton County/Jac
+ kson Parks and Recreation)
+DESCRIPTION:Runs Jan. 4 through Mar. 19.\nMonday–Friday on regular school
+  days. Pick-up is 4:30–5:30 PM\, and extended pick-up until 6:00 PM cost
+ s $5 a day.\nGrades K–5.\nCost: $10 a day\, or $90–$110 for one weekda
+ y all session.\nSpots are assigned by lottery\, and the lottery opens Dece
+ mber 7 for 24 hours. Each weekday is a separate sign-up\, and space is lim
+ ited to 50 children a day. There is no Kids Club on January 15\, January 1
+ 8\, February 12\, or February 15. Friday is swim day.\nSign-up: Lottery.\n
+ This program takes One22 YES scholarships.\nDetails and sign-up: https://s
+ ecure.rec1.com/WY/teton-county-wy/catalog\nFrom jacksonholecalendar.com/ki
+ ds. Please confirm dates on the program's page.
+LOCATION:Davey Jackson Elementary School gym
+URL:https://tetoncountywy.gov/2764/Kids-Club
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rad-homeschool-robotics@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Starts: Robotics for Homeschoolers (Radical Minds Academy)
+DESCRIPTION:Runs Jan. 4 through Mar. 15.\nMondays\, 2:00–3:30 PM\nGrades 
+ K–8.\nCost: $220 (free for RadAcad members).\nYounger students use LEGO 
+ SPIKE Essential\, and older students use LEGO SPIKE Prime. Any experience 
+ level is welcome.\nSign-up: Online.\nThis provider offers its own financia
+ l aid.\nDetails and sign-up: https://www.radicalmindsacademy.org/daytime-c
+ lubs\nFrom jacksonholecalendar.com/kids. Please confirm dates on the progr
+ am's page.
+LOCATION:62 S. Redmond St.\, Jackson
+URL:https://www.radicalmindsacademy.org/daytime-clubs
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-mon-under-the-sea-k2@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Starts: After School Art: Under the Sea (Art Association of Jackson
+  Hole)
+DESCRIPTION:Runs Jan. 4 through Mar. 15.\nMondays\, 3:00–5:00 PM\nGrades 
+ K–2.\nCost: $450.\nEnrollment opened November 11.\nSign-up: Online.\nThi
+ s program takes One22 YES scholarships.\nDetails and sign-up: https://arta
+ ssociation.org/youth-art-classes-jackson-wy/\nFrom jacksonholecalendar.com
+ /kids. Please confirm dates on the program's page.
+LOCATION:Art Association studios\, Center for the Arts\, 240 S. Glenwood St
+ .
+URL:https://artassociation.org/youth-art-classes-jackson-wy/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-mon-3d-sculpture-k2@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Starts: After School Art: 3D Sculpture (Art Association of Jackson 
+ Hole)
+DESCRIPTION:Runs Jan. 4 through Mar. 15.\nMondays\, 3:00–5:00 PM\nGrades 
+ K–2.\nCost: $450.\nEnrollment opened November 11.\nSign-up: Online.\nThi
+ s program takes One22 YES scholarships.\nDetails and sign-up: https://arta
+ ssociation.org/youth-art-classes-jackson-wy/\nFrom jacksonholecalendar.com
+ /kids. Please confirm dates on the program's page.
+LOCATION:Art Association studios\, Center for the Arts\, 240 S. Glenwood St
+ .
+URL:https://artassociation.org/youth-art-classes-jackson-wy/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tms-adventures-in-sound-12-winter@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Starts: Adventures in Sound\, winter session (Teton Music School)
+DESCRIPTION:Runs Jan. 4 through Feb. 27.\nWednesdays\nGrades 1–2.\nCost: 
+ $225.\nThe dates and price come from the Expanded Learning Collective dire
+ ctory. Class times are not listed there\, so check with the school.\nSign-
+ up: Online.\nThis program takes One22 YES scholarships.\nThis provider off
+ ers its own financial aid.\nDetails and sign-up: https://www.tetonmusicsch
+ ool.org/register\nFrom jacksonholecalendar.com/kids. Please confirm dates 
+ on the program's page.
+URL:https://www.tetonmusicschool.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tms-group-uke-12-winter@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Starts: Group Uke\, winter session (Teton Music School)
+DESCRIPTION:Runs Jan. 4 through Feb. 27.\nThursdays\nGrades 1–2.\nCost: $
+ 285.\nThe dates and price come from the Expanded Learning Collective direc
+ tory. Class times are not listed there\, so check with the school.\nSign-u
+ p: Online.\nThis program takes One22 YES scholarships.\nThis provider offe
+ rs its own financial aid.\nDetails and sign-up: https://www.tetonmusicscho
+ ol.org/register\nFrom jacksonholecalendar.com/kids. Please confirm dates o
+ n the program's page.
+URL:https://www.tetonmusicschool.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jhsc-teewinot@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Starts: Nordic Teewinot Team (Jackson Hole Ski and Snowboard Club)
+DESCRIPTION:Runs Jan. 4 through Mar. 18.\nMondays and Wednesdays\, or Tuesd
+ ays and Thursdays\, 3:45–5:15 PM\nGrades 2–3 (recommended).\nCost: $92
+ 5\, plus a $50 trail pass and a work deposit.\nThe page does not give a re
+ gistration deadline. For students in grade 8 and younger who live in Teton
+  County\, need-based help comes through One22's YES scholarships.\nSign-up
+ : Online.\nThis program takes One22 YES scholarships.\nDetails and sign-up
+ : https://jhski.skiclubpro.team/registration/290/start\nFrom jacksonholeca
+ lendar.com/kids. Please confirm dates on the program's page.
+LOCATION:Trail Creek Ranch\, Wilson
+URL:https://jhskiclub.org/programs/teewinot-team
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:prec-climb2@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Starts: Climbing Club\, Session 2 (Teton County/Jackson Parks and R
+ ecreation)
+DESCRIPTION:Runs Jan. 5 through Feb. 11.\nTuesdays and Thursdays on regular
+  school days\, 3:05–5:30 PM\nStudents from other TCSD schools arrive by 
+ activity bus. The page does not list grades or price.\nSign-up: First come
+ \, first served.\nThis program takes One22 YES scholarships.\nDetails and 
+ sign-up: https://secure.rec1.com/WY/teton-county-wy/catalog\nFrom jacksonh
+ olecalendar.com/kids. Please confirm dates on the program's page.
+LOCATION:Recreation Center climbing gym
+URL:https://tetoncountywy.gov/2832/Climbing-Club
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rad-spanish@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Starts: Spanish Club (Radical Minds Academy)
+DESCRIPTION:Runs Jan. 5 through Mar. 16.\nTuesdays\, 3:30–4:30 PM\nGrades
+  K–2.\nCost: $605.\nSign-up: Online.\nThis provider offers its own finan
+ cial aid.\nDetails and sign-up: https://www.radicalmindsacademy.org/after-
+ school-winter\nFrom jacksonholecalendar.com/kids. Please confirm dates on 
+ the program's page.
+LOCATION:62 S. Redmond St.\, Jackson
+URL:https://www.radicalmindsacademy.org/after-school-winter
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rad-robotics-explorers@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Starts: Robotics Explorers Club (Radical Minds Academy)
+DESCRIPTION:Runs Jan. 5 through Mar. 16.\nTuesdays\, 3:30–4:30 PM\nGrades
+  K–2.\nCost: $660.\nSign-up: Online.\nThis provider offers its own finan
+ cial aid.\nDetails and sign-up: https://www.radicalmindsacademy.org/after-
+ school-winter\nFrom jacksonholecalendar.com/kids. Please confirm dates on 
+ the program's page.
+LOCATION:62 S. Redmond St.\, Jackson
+URL:https://www.radicalmindsacademy.org/after-school-winter
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-tue-handbuilding-projects-k2@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Starts: After School Art: Handbuilding Projects (Art Association of
+  Jackson Hole)
+DESCRIPTION:Runs Jan. 5 through Mar. 16.\nTuesdays\, 3:00–5:00 PM\nGrades
+  K–2.\nCost: $583.\nEnrollment opened November 11.\nSign-up: Online.\nTh
+ is program takes One22 YES scholarships.\nDetails and sign-up: https://art
+ association.org/youth-art-classes-jackson-wy/\nFrom jacksonholecalendar.co
+ m/kids. Please confirm dates on the program's page.
+LOCATION:Art Association studios\, Center for the Arts\, 240 S. Glenwood St
+ .
+URL:https://artassociation.org/youth-art-classes-jackson-wy/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rad-brain@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Starts: Brain Games Club (Radical Minds Academy)
+DESCRIPTION:Runs Jan. 6 through Mar. 17.\nWednesdays\, 3:30–4:30 PM\nGrad
+ es K–5.\nCost: $440.\nSign-up: Online.\nThis provider offers its own fin
+ ancial aid.\nDetails and sign-up: https://www.radicalmindsacademy.org/afte
+ r-school-winter\nFrom jacksonholecalendar.com/kids. Please confirm dates o
+ n the program's page.
+LOCATION:62 S. Redmond St.\, Jackson
+URL:https://www.radicalmindsacademy.org/after-school-winter
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jhmr-9week@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Starts: Kids Ranch seasonal ski and snowboard programs\, 9-Week Ses
+ sion (Jackson Hole Mountain Resort)
+DESCRIPTION:Runs Jan. 6 through Mar. 14.\nOne day a week\, 9:00 AM–3:00 P
+ M. Scouts (ages 3–4) choose Wednesday\, Thursday\, Saturday\, or Sunday.
+  Rangers (ages 5–7) and Teton Village Racers and Riders (ages 8–14) ch
+ oose Friday\, Saturday\, or Sunday.\nAges 3–14.\nCost: $1\,575.\nThere a
+ re no sessions February 13–19. Lunch is included. A season pass is not i
+ ncluded.\nSign-up: Online.\nDetails and sign-up: https://www.jacksonhole.c
+ om/mountain-sports-school/kids-seasonal-programs\nFrom jacksonholecalendar
+ .com/kids. Please confirm dates on the program's page.
+LOCATION:Teton Village
+URL:https://www.jacksonhole.com/mountain-sports-school/kids-seasonal-progra
+ ms
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-wed-stamps-and-patterns-k2@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Starts: After School Art: Stamps and Patterns (Art Association of J
+ ackson Hole)
+DESCRIPTION:Runs Jan. 6 through Mar. 17.\nWednesdays\, 3:00–5:00 PM\nGrad
+ es K–2.\nCost: $550.\nEnrollment opened November 11.\nSign-up: Online.\n
+ This program takes One22 YES scholarships.\nDetails and sign-up: https://a
+ rtassociation.org/youth-art-classes-jackson-wy/\nFrom jacksonholecalendar.
+ com/kids. Please confirm dates on the program's page.
+LOCATION:Art Association studios\, Center for the Arts\, 240 S. Glenwood St
+ .
+URL:https://artassociation.org/youth-art-classes-jackson-wy/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-wed-nature-and-animals-k2@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Starts: After School Art: Nature and Animals (Art Association of Ja
+ ckson Hole)
+DESCRIPTION:Runs Jan. 6 through Mar. 17.\nWednesdays\, 3:00–5:00 PM\nGrad
+ es K–2.\nCost: $550.\nEnrollment opened November 11.\nSign-up: Online.\n
+ This program takes One22 YES scholarships.\nDetails and sign-up: https://a
+ rtassociation.org/youth-art-classes-jackson-wy/\nFrom jacksonholecalendar.
+ com/kids. Please confirm dates on the program's page.
+LOCATION:Art Association studios\, Center for the Arts\, 240 S. Glenwood St
+ .
+URL:https://artassociation.org/youth-art-classes-jackson-wy/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rad-robotics-innovators@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Starts: Robotics Innovators Club (Radical Minds Academy)
+DESCRIPTION:Runs Jan. 7 through Mar. 18.\nThursdays\, 3:30–4:30 PM\nGrade
+ s K–2.\nCost: $660.\nSign-up: Online.\nThis provider offers its own fina
+ ncial aid.\nDetails and sign-up: https://www.radicalmindsacademy.org/after
+ -school-winter\nFrom jacksonholecalendar.com/kids. Please confirm dates on
+  the program's page.
+LOCATION:62 S. Redmond St.\, Jackson
+URL:https://www.radicalmindsacademy.org/after-school-winter
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-thu-handbuilding-projects-k2@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Starts: After School Art: Handbuilding Projects (Art Association of
+  Jackson Hole)
+DESCRIPTION:Runs Jan. 7 through Mar. 18.\nThursdays\, 3:00–5:00 PM\nGrade
+ s K–2.\nCost: $583.\nEnrollment opened November 11.\nSign-up: Online.\nT
+ his program takes One22 YES scholarships.\nDetails and sign-up: https://ar
+ tassociation.org/youth-art-classes-jackson-wy/\nFrom jacksonholecalendar.c
+ om/kids. Please confirm dates on the program's page.
+LOCATION:Art Association studios\, Center for the Arts\, 240 S. Glenwood St
+ .
+URL:https://artassociation.org/youth-art-classes-jackson-wy/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-thu-dinosaurs-k2@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Starts: After School Art: Dinosaurs! (Art Association of Jackson Ho
+ le)
+DESCRIPTION:Runs Jan. 7 through Mar. 18.\nThursdays\, 3:00–5:00 PM\nGrade
+ s K–2.\nCost: $550.\nEnrollment opened November 11.\nSign-up: Online.\nT
+ his program takes One22 YES scholarships.\nDetails and sign-up: https://ar
+ tassociation.org/youth-art-classes-jackson-wy/\nFrom jacksonholecalendar.c
+ om/kids. Please confirm dates on the program's page.
+LOCATION:Art Association studios\, Center for the Arts\, 240 S. Glenwood St
+ .
+URL:https://artassociation.org/youth-art-classes-jackson-wy/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jhyb-winter-deadline@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Registration deadline for Winter Skills clinics (Jackson Hole Youth
+  Basketball)
+DESCRIPTION:Grades 1–5.\nThe deadline covers the Rec Center clinic and th
+ e Wilson clinic. The site says registration opens soon and does not give t
+ he opening date.\nSign-up: Online.\nThis program takes One22 YES scholarsh
+ ips.\nThis provider offers its own financial aid.\nDetails and sign-up: ht
+ tps://www.jhyb.org/clinics\nFrom jacksonholecalendar.com/kids. Please conf
+ irm dates on the program's page.
+URL:https://www.jhyb.org/clinics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tlc-winter-clubs@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Starts: Winter 2027 Afterschool Clubs (Teton Literacy Center)
+DESCRIPTION:Runs Jan. 11 through Mar. 18.\nOne afternoon a week\, Monday–
+ Thursday depending on the school. Pick-up is at 5:00 PM.\nGrades K–5.\nC
+ ost: Free.\nThis session's clubs are Animals Around the World and Adventur
+ e Awaits.\nSign-up: Lottery.\nDetails and sign-up: https://www.tetonlitera
+ cy.org/afterschool-clubs.html\nFrom jacksonholecalendar.com/kids. Please c
+ onfirm dates on the program's page.
+LOCATION:Jackson\, Colter\, and Munger elementary schools
+URL:https://www.tetonliteracy.org/afterschool-clubs.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:musicland-winter@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Starts: Winter Suzuki violin\, piano\, and cello classes (MusicLand
+ )
+DESCRIPTION:Runs Jan. 11 through Mar. 19.\nPrivate and group lessons meet w
+ eekly.\nAges 4–18.\nFamilies must set up an observation before they regi
+ ster. Call 307-690-0974 or email michelle@musiclandjh.org. Scholarships ar
+ e available.\nSign-up: Call or email first.\nThis program takes One22 YES 
+ scholarships.\nThis provider offers its own financial aid.\nDetails and si
+ gn-up: https://www.musiclandjh.org\nFrom jacksonholecalendar.com/kids. Ple
+ ase confirm dates on the program's page.
+LOCATION:Center for the Arts studios
+URL:https://www.musiclandjh.org
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jhyb-winter@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Starts: Winter Skills 2027 basketball clinic (Jackson Hole Youth Ba
+ sketball)
+DESCRIPTION:Runs Jan. 12 through Feb. 18.\nTuesdays and Thursdays. Grades 1
+ –2 meet 3:45–4:45 PM\, and grades 3–5 meet 4:50–5:50 PM.\nGrades 1
+ –5.\nCost: $105.\nThe registration deadline is January 8. Financial assi
+ stance is available.\nSign-up: Online.\nThis program takes One22 YES schol
+ arships.\nThis provider offers its own financial aid.\nDetails and sign-up
+ : https://www.jhyb.org/clinics\nFrom jacksonholecalendar.com/kids. Please 
+ confirm dates on the program's page.
+LOCATION:Recreation Center gym
+URL:https://www.jhyb.org/clinics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jhcm-wed@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Starts: Wednesday Afterschool: Enchanted Earth (Jackson Hole Childr
+ en's Museum)
+DESCRIPTION:Runs Jan. 13 through Mar. 17.\nWednesdays\, 3:00–5:00 PM\nGra
+ des K–2.\nCost: $300.\nThe lottery runs December 4–11. Bus drop-off is
+  available. The museum lists the session as January 13 to March 18.\nSign-
+ up: Lottery.\nThis program takes One22 YES scholarships.\nDetails and sign
+ -up: https://www.jhchildrensmuseum.org/afterschool-program\nFrom jacksonho
+ lecalendar.com/kids. Please confirm dates on the program's page.
+LOCATION:The Idea Box\, 105 Mercill Ave.\, Jackson
+URL:https://www.jhchildrensmuseum.org/afterschool-program
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jhyb-wilson@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Starts: Wilson Winter Skills 2027 basketball clinic (Jackson Hole Y
+ outh Basketball)
+DESCRIPTION:Runs Jan. 13 through Mar. 17.\nWednesdays. Grades 1–2 meet 3:
+ 15–4:15 PM\, and grades 3–5 meet 4:20–5:20 PM.\nGrades 1–5.\nCost:
+  $90.\nThe registration deadline is January 8. Financial assistance is ava
+ ilable.\nSign-up: Online.\nThis program takes One22 YES scholarships.\nThi
+ s provider offers its own financial aid.\nDetails and sign-up: https://www
+ .jhyb.org/clinics\nFrom jacksonholecalendar.com/kids. Please confirm dates
+  on the program's page.
+LOCATION:Wilson School gym
+URL:https://www.jhyb.org/clinics
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jhcm-thu@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Starts: Thursday Afterschool: Enchanted Earth (Jackson Hole Childre
+ n's Museum)
+DESCRIPTION:Runs Jan. 14 through Mar. 18.\nThursdays\, 3:00–5:00 PM\nGrad
+ es 2–5.\nCost: $300.\nThe lottery runs December 4–11. Bus drop-off is 
+ available. The museum lists the session as January 13 to March 18.\nSign-u
+ p: Lottery.\nThis program takes One22 YES scholarships.\nDetails and sign-
+ up: https://www.jhchildrensmuseum.org/afterschool-program\nFrom jacksonhol
+ ecalendar.com/kids. Please confirm dates on the program's page.
+LOCATION:The Idea Box\, 105 Mercill Ave.\, Jackson
+URL:https://www.jhchildrensmuseum.org/afterschool-program
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:prec-jan15@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:No School Adventure Day (Teton County/Jackson Parks and Recreation)
+DESCRIPTION:The day runs 8:30 AM–5:00 PM.\nPre-K–grade 5.\nCost: $55 a 
+ day.\nRegistration opens December 28 at 12:00 PM.\nSign-up: First come\, f
+ irst served.\nThis program takes One22 YES scholarships.\nDetails and sign
+ -up: https://secure.rec1.com/WY/teton-county-wy/catalog\nFrom jacksonholec
+ alendar.com/kids. Please confirm dates on the program's page.
+LOCATION:Davey Jackson Elementary School
+URL:https://tetoncountywy.gov/2816/No-School-Adventure-Days
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:prec-jan18@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:No School Adventure Day (Teton County/Jackson Parks and Recreation)
+DESCRIPTION:The day runs 8:30 AM–5:00 PM.\nPre-K–grade 5.\nCost: $55 a 
+ day.\nRegistration opens December 28 at 12:00 PM.\nSign-up: First come\, f
+ irst served.\nThis program takes One22 YES scholarships.\nDetails and sign
+ -up: https://secure.rec1.com/WY/teton-county-wy/catalog\nFrom jacksonholec
+ alendar.com/kids. Please confirm dates on the program's page.
+LOCATION:Davey Jackson Elementary School
+URL:https://tetoncountywy.gov/2816/No-School-Adventure-Days
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:prec-feb-reg@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;TZID=America/Denver:20270125T120000
+DTEND;TZID=America/Denver:20270125T123000
+SUMMARY:Registration opens for the February 12 and February 15 Adventure Da
+ ys (Teton County/Jackson Parks and Recreation)
+DESCRIPTION:Pre-K–grade 5.\nCost: $55 a day.\nRegistration is first come\
+ , first served\, and each day is a separate sign-up.\nSign-up: First come\
+ , first served.\nThis program takes One22 YES scholarships.\nDetails and s
+ ign-up: https://secure.rec1.com/WY/teton-county-wy/catalog\nFrom jacksonho
+ lecalendar.com/kids. Please confirm dates on the program's page.
+LOCATION:Davey Jackson Elementary School
+URL:https://tetoncountywy.gov/2816/No-School-Adventure-Days
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tss-summer-reg@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Registration opens for 2027 summer camps (Teton Science Schools)
+DESCRIPTION:Grades 1–12.\nDay camps serve grades 1–7 at the Jackson Cam
+ pus. Overnight camps serve grades 6–12. Camp weeks and prices are not po
+ sted yet.\nSign-up: Online.\nThis program takes One22 YES scholarships.\nD
+ etails and sign-up: https://www.tetonscience.org/summer-camp/\nFrom jackso
+ nholecalendar.com/kids. Please confirm dates on the program's page.
+URL:https://www.tetonscience.org/summer-camp/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:prec-feb12@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:No School Adventure Day (Teton County/Jackson Parks and Recreation)
+DESCRIPTION:The day runs 8:30 AM–5:00 PM.\nPre-K–grade 5.\nCost: $55 a 
+ day.\nRegistration opens January 25 at 12:00 PM.\nSign-up: First come\, fi
+ rst served.\nThis program takes One22 YES scholarships.\nDetails and sign-
+ up: https://secure.rec1.com/WY/teton-county-wy/catalog\nFrom jacksonholeca
+ lendar.com/kids. Please confirm dates on the program's page.
+LOCATION:Davey Jackson Elementary School
+URL:https://tetoncountywy.gov/2816/No-School-Adventure-Days
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:prec-feb15@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:No School Adventure Day (Teton County/Jackson Parks and Recreation)
+DESCRIPTION:The day runs 8:30 AM–5:00 PM.\nPre-K–grade 5.\nCost: $55 a 
+ day.\nRegistration opens January 25 at 12:00 PM.\nSign-up: First come\, fi
+ rst served.\nThis program takes One22 YES scholarships.\nDetails and sign-
+ up: https://secure.rec1.com/WY/teton-county-wy/catalog\nFrom jacksonholeca
+ lendar.com/kids. Please confirm dates on the program's page.
+LOCATION:Davey Jackson Elementary School
+URL:https://tetoncountywy.gov/2816/No-School-Adventure-Days
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:prec-climb3-reg@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;TZID=America/Denver:20270222T080000
+DTEND;TZID=America/Denver:20270222T083000
+SUMMARY:Registration opens for Climbing Club\, Session 3 (Teton County/Jack
+ son Parks and Recreation)
+DESCRIPTION:Session 3 runs April 6 through May 13. The page does not list g
+ rades or price.\nSign-up: First come\, first served.\nThis program takes O
+ ne22 YES scholarships.\nDetails and sign-up: https://secure.rec1.com/WY/te
+ ton-county-wy/catalog\nFrom jacksonholecalendar.com/kids. Please confirm d
+ ates on the program's page.
+LOCATION:Recreation Center climbing gym
+URL:https://tetoncountywy.gov/2832/Climbing-Club
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:prec-springbreak-reg@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;TZID=America/Denver:20270222T120000
+DTEND;TZID=America/Denver:20270222T123000
+SUMMARY:Registration opens for Spring Break Adventure Days (Teton County/Ja
+ ckson Parks and Recreation)
+DESCRIPTION:Pre-K–grade 5.\nCost: $55 a day.\nThe camp days are March 22
+ –26 and March 29–April 2. Each day is a separate sign-up.\nSign-up: Fi
+ rst come\, first served.\nThis program takes One22 YES scholarships.\nDeta
+ ils and sign-up: https://secure.rec1.com/WY/teton-county-wy/catalog\nFrom 
+ jacksonholecalendar.com/kids. Please confirm dates on the program's page.
+LOCATION:Davey Jackson Elementary School
+URL:https://tetoncountywy.gov/2816/No-School-Adventure-Days
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tms-adventures-in-sound-12-spring@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Starts: Adventures in Sound\, spring session (Teton Music School)
+DESCRIPTION:Runs Mar. 1 through May. 29.\nWednesdays\nGrades 1–2.\nCost: 
+ $415.\nThe dates and price come from the Expanded Learning Collective dire
+ ctory. Class times are not listed there\, so check with the school.\nSign-
+ up: Online.\nThis program takes One22 YES scholarships.\nThis provider off
+ ers its own financial aid.\nDetails and sign-up: https://www.tetonmusicsch
+ ool.org/register\nFrom jacksonholecalendar.com/kids. Please confirm dates 
+ on the program's page.
+URL:https://www.tetonmusicschool.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tms-group-uke-12-spring@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Starts: Group Uke\, spring session (Teton Music School)
+DESCRIPTION:Runs Mar. 1 through May. 29.\nThursdays\nGrades 1–2.\nCost: $
+ 385.\nThe dates and price come from the Expanded Learning Collective direc
+ tory. Class times are not listed there\, so check with the school.\nSign-u
+ p: Online.\nThis program takes One22 YES scholarships.\nThis provider offe
+ rs its own financial aid.\nDetails and sign-up: https://www.tetonmusicscho
+ ol.org/register\nFrom jacksonholecalendar.com/kids. Please confirm dates o
+ n the program's page.
+URL:https://www.tetonmusicschool.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jhmr-spring@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Starts: Kids Ranch seasonal ski and snowboard programs\, Spring Bre
+ ak Session (Jackson Hole Mountain Resort)
+DESCRIPTION:Runs Mar. 17 through Apr. 4.\nScouts (ages 3–4) meet Wednesda
+ y\, Saturday\, or Sunday. Rangers (ages 5–7) and Teton Village Racers an
+ d Riders (ages 8–14) meet Saturday. Sessions run 9:00 AM–3:00 PM.\nAge
+ s 3–14.\nCost: $550.\nLunch is included. A season pass is not included.\
+ nSign-up: Online.\nDetails and sign-up: https://www.jacksonhole.com/mounta
+ in-sports-school/kids-seasonal-programs\nFrom jacksonholecalendar.com/kids
+ . Please confirm dates on the program's page.
+LOCATION:Teton Village
+URL:https://www.jacksonhole.com/mountain-sports-school/kids-seasonal-progra
+ ms
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:prec-springbreak@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270403
+SUMMARY:Spring Break Adventure Days (Teton County/Jackson Parks and Recreat
+ ion)
+DESCRIPTION:March 22–26 and March 29–April 2. The day runs 8:30 AM–5:
+ 00 PM.\nPre-K–grade 5.\nCost: $55 a day.\nRegistration opens February 22
+  at 12:00 PM. Each day is a separate sign-up.\nSign-up: First come\, first
+  served.\nThis program takes One22 YES scholarships.\nDetails and sign-up:
+  https://secure.rec1.com/WY/teton-county-wy/catalog\nFrom jacksonholecalen
+ dar.com/kids. Please confirm dates on the program's page.
+LOCATION:Davey Jackson Elementary School
+URL:https://tetoncountywy.gov/2816/No-School-Adventure-Days
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:prec-kidsclub3@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:Starts: Kids Club afterschool program\, Session 3 (Teton County/Jac
+ kson Parks and Recreation)
+DESCRIPTION:Runs Apr. 5 through Jun. 11.\nMonday–Friday on regular school
+  days\, 3:05–5:30 PM\nElementary students.\nSpots are assigned by lotter
+ y. The registration day for this session is not posted\, so check with Par
+ ks and Recreation.\nSign-up: Lottery.\nThis program takes One22 YES schola
+ rships.\nDetails and sign-up: https://secure.rec1.com/WY/teton-county-wy/c
+ atalog\nFrom jacksonholecalendar.com/kids. Please confirm dates on the pro
+ gram's page.
+LOCATION:Davey Jackson Elementary School gym
+URL:https://tetoncountywy.gov/2764/Kids-Club
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:prec-apr-reg@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;TZID=America/Denver:20270405T120000
+DTEND;TZID=America/Denver:20270405T123000
+SUMMARY:Registration opens for the April 23 Adventure Day (Teton County/Jac
+ kson Parks and Recreation)
+DESCRIPTION:Pre-K–grade 5.\nCost: $55 a day.\nRegistration is first come\
+ , first served.\nSign-up: First come\, first served.\nThis program takes O
+ ne22 YES scholarships.\nDetails and sign-up: https://secure.rec1.com/WY/te
+ ton-county-wy/catalog\nFrom jacksonholecalendar.com/kids. Please confirm d
+ ates on the program's page.
+LOCATION:Davey Jackson Elementary School
+URL:https://tetoncountywy.gov/2816/No-School-Adventure-Days
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:prec-climb3@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Starts: Climbing Club\, Session 3 (Teton County/Jackson Parks and R
+ ecreation)
+DESCRIPTION:Runs Apr. 6 through May. 13.\nTuesdays and Thursdays on regular
+  school days\, 3:05–5:30 PM\nThe page does not list grades or price.\nSi
+ gn-up: First come\, first served.\nThis program takes One22 YES scholarshi
+ ps.\nDetails and sign-up: https://secure.rec1.com/WY/teton-county-wy/catal
+ og\nFrom jacksonholecalendar.com/kids. Please confirm dates on the program
+ 's page.
+LOCATION:Recreation Center climbing gym
+URL:https://tetoncountywy.gov/2832/Climbing-Club
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rad-spanish-spring@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Starts: Spanish Club\, spring session (Radical Minds Academy)
+DESCRIPTION:Runs Apr. 6 through Jun. 8.\nTuesdays\, 3:30–4:30 PM\nGrades 
+ K–2.\nCost: $550.\nSign-up: Online.\nThis provider offers its own financ
+ ial aid.\nDetails and sign-up: https://www.radicalmindsacademy.org/after-s
+ chool-spring\nFrom jacksonholecalendar.com/kids. Please confirm dates on t
+ he program's page.
+LOCATION:62 S. Redmond St.\, Jackson
+URL:https://www.radicalmindsacademy.org/after-school-spring
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rad-robotics-explorers-spring@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Starts: Robotics Explorers\, spring session (Radical Minds Academy)
+DESCRIPTION:Runs Apr. 6 through Jun. 8.\nTuesdays\, 3:30–4:30 PM\nGrades 
+ K–2.\nCost: $600.\nSign-up: Online.\nThis provider offers its own financ
+ ial aid.\nDetails and sign-up: https://www.radicalmindsacademy.org/after-s
+ chool-spring\nFrom jacksonholecalendar.com/kids. Please confirm dates on t
+ he program's page.
+LOCATION:62 S. Redmond St.\, Jackson
+URL:https://www.radicalmindsacademy.org/after-school-spring
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rad-brain-spring@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:Starts: Brain Games Club\, spring session (Radical Minds Academy)
+DESCRIPTION:Runs Apr. 7 through Jun. 9.\nWednesdays\, 3:30–4:30 PM\nGrade
+ s K–5.\nCost: $400.\nSign-up: Online.\nThis provider offers its own fina
+ ncial aid.\nDetails and sign-up: https://www.radicalmindsacademy.org/after
+ -school-spring\nFrom jacksonholecalendar.com/kids. Please confirm dates on
+  the program's page.
+LOCATION:62 S. Redmond St.\, Jackson
+URL:https://www.radicalmindsacademy.org/after-school-spring
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rad-robotics-innovators-spring@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:Starts: Robotics Innovators\, spring session (Radical Minds Academy
+ )
+DESCRIPTION:Runs Apr. 8 through Jun. 10.\nThursdays\, 3:30–4:30 PM\nGrade
+ s K–2.\nCost: $600.\nSign-up: Online.\nThis provider offers its own fina
+ ncial aid.\nDetails and sign-up: https://www.radicalmindsacademy.org/after
+ -school-spring\nFrom jacksonholecalendar.com/kids. Please confirm dates on
+  the program's page.
+LOCATION:62 S. Redmond St.\, Jackson
+URL:https://www.radicalmindsacademy.org/after-school-spring
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rad-college-app@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Starts: College Application Course (Radical Minds Academy)
+DESCRIPTION:Runs Apr. 15 through May. 20.\nThursdays\, 5:00–6:00 PM\nCost
+ : $660.\nThe page does not list grades.\nSign-up: Online.\nThis provider o
+ ffers its own financial aid.\nDetails and sign-up: https://www.radicalmind
+ sacademy.org/after-school-spring\nFrom jacksonholecalendar.com/kids. Pleas
+ e confirm dates on the program's page.
+LOCATION:62 S. Redmond St.\, Jackson
+URL:https://www.radicalmindsacademy.org/after-school-spring
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:prec-apr23@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:No School Adventure Day (Teton County/Jackson Parks and Recreation)
+DESCRIPTION:The day runs 8:30 AM–5:00 PM.\nPre-K–grade 5.\nCost: $55 a 
+ day.\nRegistration opens April 5 at 12:00 PM.\nSign-up: First come\, first
+  served.\nThis program takes One22 YES scholarships.\nDetails and sign-up:
+  https://secure.rec1.com/WY/teton-county-wy/catalog\nFrom jacksonholecalen
+ dar.com/kids. Please confirm dates on the program's page.
+LOCATION:Davey Jackson Elementary School
+URL:https://tetoncountywy.gov/2816/No-School-Adventure-Days
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

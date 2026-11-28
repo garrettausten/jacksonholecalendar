@@ -1,0 +1,207 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//jacksonholecalendar.com//Kids Programs//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JH Kids: 10th grade\, Financial aid
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:tms-rock-bands-program-612-winter@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Starts: Rock Bands Program\, winter session (Teton Music School)
+DESCRIPTION:Runs Jan. 4 through Feb. 27.\nTuesdays\nGrades 6–12.\nCost: $
+ 495.\nThe dates and price come from the Expanded Learning Collective direc
+ tory. Class times are not listed there\, so check with the school.\nSign-u
+ p: Online.\nThis program takes One22 YES scholarships.\nThis provider offe
+ rs its own financial aid.\nDetails and sign-up: https://www.tetonmusicscho
+ ol.org/register\nFrom jacksonholecalendar.com/kids. Please confirm dates o
+ n the program's page.
+URL:https://www.tetonmusicschool.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rad-act-am@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Starts: ACT Comprehensive Prep (7:30 AM section) (Radical Minds Aca
+ demy)
+DESCRIPTION:Runs Jan. 5 through Mar. 9.\nTuesdays\, 7:30–8:30 AM\nGrades 
+ 10–12.\nCost: $1\,560.\nThis course has two sections\, and this is one o
+ f them.\nSign-up: Online.\nThis provider offers its own financial aid.\nDe
+ tails and sign-up: https://www.radicalmindsacademy.org/after-school-winter
+ \nFrom jacksonholecalendar.com/kids. Please confirm dates on the program's
+  page.
+LOCATION:62 S. Redmond St.\, Jackson
+URL:https://www.radicalmindsacademy.org/after-school-winter
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rad-act-pm@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Starts: ACT Comprehensive Prep (5:00 PM section) (Radical Minds Aca
+ demy)
+DESCRIPTION:Runs Jan. 5 through Mar. 9.\nTuesdays\, 5:00–6:00 PM\nGrades 
+ 10–12.\nCost: $1\,560.\nThis course has two sections\, and this is one o
+ f them.\nSign-up: Online.\nThis provider offers its own financial aid.\nDe
+ tails and sign-up: https://www.radicalmindsacademy.org/after-school-winter
+ \nFrom jacksonholecalendar.com/kids. Please confirm dates on the program's
+  page.
+LOCATION:62 S. Redmond St.\, Jackson
+URL:https://www.radicalmindsacademy.org/after-school-winter
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rad-sat-215@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Starts: SAT Prep Comprehensive (2:15 PM section) (Radical Minds Aca
+ demy)
+DESCRIPTION:Runs Jan. 6 through Mar. 3.\nWednesdays\, 2:15–3:15 PM\nGrade
+ s 10–12.\nCost: $1\,404.\nThis course has two sections\, and this is one
+  of them.\nSign-up: Online.\nThis provider offers its own financial aid.\n
+ Details and sign-up: https://www.radicalmindsacademy.org/after-school-wint
+ er\nFrom jacksonholecalendar.com/kids. Please confirm dates on the program
+ 's page.
+URL:https://www.radicalmindsacademy.org/after-school-winter
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rad-sat-500@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Starts: SAT Prep Comprehensive (5:00 PM section) (Radical Minds Aca
+ demy)
+DESCRIPTION:Runs Jan. 6 through Mar. 3.\nWednesdays\, 5:00–6:00 PM\nGrade
+ s 10–12.\nCost: $1\,404.\nThis course has two sections\, and this is one
+  of them.\nSign-up: Online.\nThis provider offers its own financial aid.\n
+ Details and sign-up: https://www.radicalmindsacademy.org/after-school-wint
+ er\nFrom jacksonholecalendar.com/kids. Please confirm dates on the program
+ 's page.
+URL:https://www.radicalmindsacademy.org/after-school-winter
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:musicland-winter@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Starts: Winter Suzuki violin\, piano\, and cello classes (MusicLand
+ )
+DESCRIPTION:Runs Jan. 11 through Mar. 19.\nPrivate and group lessons meet w
+ eekly.\nAges 4–18.\nFamilies must set up an observation before they regi
+ ster. Call 307-690-0974 or email michelle@musiclandjh.org. Scholarships ar
+ e available.\nSign-up: Call or email first.\nThis program takes One22 YES 
+ scholarships.\nThis provider offers its own financial aid.\nDetails and si
+ gn-up: https://www.musiclandjh.org\nFrom jacksonholecalendar.com/kids. Ple
+ ase confirm dates on the program's page.
+LOCATION:Center for the Arts studios
+URL:https://www.musiclandjh.org
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tms-rock-bands-program-612-spring@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Starts: Rock Bands Program\, spring session (Teton Music School)
+DESCRIPTION:Runs Mar. 1 through May. 29.\nTuesdays\nGrades 6–12.\nCost: $
+ 695.\nThe dates and price come from the Expanded Learning Collective direc
+ tory. Class times are not listed there\, so check with the school.\nSign-u
+ p: Online.\nThis program takes One22 YES scholarships.\nThis provider offe
+ rs its own financial aid.\nDetails and sign-up: https://www.tetonmusicscho
+ ol.org/register\nFrom jacksonholecalendar.com/kids. Please confirm dates o
+ n the program's page.
+URL:https://www.tetonmusicschool.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rad-act-spring-am@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Starts: ACT Comprehensive Prep\, spring session (7:30 AM section) (
+ Radical Minds Academy)
+DESCRIPTION:Runs Apr. 6 through Jun. 8.\nTuesdays\, 7:30–8:30 AM\nGrades 
+ 10–12.\nCost: $1\,560.\nThe course prepares students for the June 12 ACT
+ . This course has two sections\, and this is one of them.\nSign-up: Online
+ .\nThis provider offers its own financial aid.\nDetails and sign-up: https
+ ://www.radicalmindsacademy.org/after-school-spring\nFrom jacksonholecalend
+ ar.com/kids. Please confirm dates on the program's page.
+LOCATION:62 S. Redmond St.\, Jackson
+URL:https://www.radicalmindsacademy.org/after-school-spring
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rad-act-spring-pm@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Starts: ACT Comprehensive Prep\, spring session (5:00 PM section) (
+ Radical Minds Academy)
+DESCRIPTION:Runs Apr. 6 through Jun. 8.\nTuesdays\, 5:00–6:00 PM\nGrades 
+ 10–12.\nCost: $1\,560.\nThe course prepares students for the June 12 ACT
+ . This course has two sections\, and this is one of them.\nSign-up: Online
+ .\nThis provider offers its own financial aid.\nDetails and sign-up: https
+ ://www.radicalmindsacademy.org/after-school-spring\nFrom jacksonholecalend
+ ar.com/kids. Please confirm dates on the program's page.
+LOCATION:62 S. Redmond St.\, Jackson
+URL:https://www.radicalmindsacademy.org/after-school-spring
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rad-sat-spring-215@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:Starts: SAT Prep Comprehensive\, spring session (2:15 PM section) (
+ Radical Minds Academy)
+DESCRIPTION:Runs Apr. 7 through Jun. 2.\nWednesdays\, 2:15–3:15 PM\nGrade
+ s 10–12.\nCost: $1\,404.\nThe course prepares students for the June 5 SA
+ T. This course has two sections\, and this is one of them.\nSign-up: Onlin
+ e.\nThis provider offers its own financial aid.\nDetails and sign-up: http
+ s://www.radicalmindsacademy.org/after-school-spring\nFrom jacksonholecalen
+ dar.com/kids. Please confirm dates on the program's page.
+URL:https://www.radicalmindsacademy.org/after-school-spring
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rad-sat-spring-500@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:Starts: SAT Prep Comprehensive\, spring session (5:00 PM section) (
+ Radical Minds Academy)
+DESCRIPTION:Runs Apr. 7 through Jun. 2.\nWednesdays\, 5:00–6:00 PM\nGrade
+ s 10–12.\nCost: $1\,404.\nThe course prepares students for the June 5 SA
+ T. This course has two sections\, and this is one of them.\nSign-up: Onlin
+ e.\nThis provider offers its own financial aid.\nDetails and sign-up: http
+ s://www.radicalmindsacademy.org/after-school-spring\nFrom jacksonholecalen
+ dar.com/kids. Please confirm dates on the program's page.
+URL:https://www.radicalmindsacademy.org/after-school-spring
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rad-college-app@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Starts: College Application Course (Radical Minds Academy)
+DESCRIPTION:Runs Apr. 15 through May. 20.\nThursdays\, 5:00–6:00 PM\nCost
+ : $660.\nThe page does not list grades.\nSign-up: Online.\nThis provider o
+ ffers its own financial aid.\nDetails and sign-up: https://www.radicalmind
+ sacademy.org/after-school-spring\nFrom jacksonholecalendar.com/kids. Pleas
+ e confirm dates on the program's page.
+LOCATION:62 S. Redmond St.\, Jackson
+URL:https://www.radicalmindsacademy.org/after-school-spring
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

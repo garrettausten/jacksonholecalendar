@@ -1,0 +1,75 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//jacksonholecalendar.com//Kids Programs//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JH Kids: 6th grade\, Music and dance
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:dw-spring@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Spring 2027 dance classes begin (Dancers' Workshop)
+DESCRIPTION:Ages 18 months–18.\nSpring registration is already open. The 
+ class schedule is on the Dancers' Workshop site.\nSign-up: Online.\nThis p
+ rogram takes One22 YES scholarships.\nDetails and sign-up: https://www.dwj
+ h.org/school\nFrom jacksonholecalendar.com/kids. Please confirm dates on t
+ he program's page.
+LOCATION:Center for the Arts
+URL:https://www.dwjh.org/school
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tms-rock-bands-program-612-winter@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Starts: Rock Bands Program\, winter session (Teton Music School)
+DESCRIPTION:Runs Jan. 4 through Feb. 27.\nTuesdays\nGrades 6–12.\nCost: $
+ 495.\nThe dates and price come from the Expanded Learning Collective direc
+ tory. Class times are not listed there\, so check with the school.\nSign-u
+ p: Online.\nThis program takes One22 YES scholarships.\nThis provider offe
+ rs its own financial aid.\nDetails and sign-up: https://www.tetonmusicscho
+ ol.org/register\nFrom jacksonholecalendar.com/kids. Please confirm dates o
+ n the program's page.
+URL:https://www.tetonmusicschool.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:musicland-winter@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Starts: Winter Suzuki violin\, piano\, and cello classes (MusicLand
+ )
+DESCRIPTION:Runs Jan. 11 through Mar. 19.\nPrivate and group lessons meet w
+ eekly.\nAges 4–18.\nFamilies must set up an observation before they regi
+ ster. Call 307-690-0974 or email michelle@musiclandjh.org. Scholarships ar
+ e available.\nSign-up: Call or email first.\nThis program takes One22 YES 
+ scholarships.\nThis provider offers its own financial aid.\nDetails and si
+ gn-up: https://www.musiclandjh.org\nFrom jacksonholecalendar.com/kids. Ple
+ ase confirm dates on the program's page.
+LOCATION:Center for the Arts studios
+URL:https://www.musiclandjh.org
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tms-rock-bands-program-612-spring@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Starts: Rock Bands Program\, spring session (Teton Music School)
+DESCRIPTION:Runs Mar. 1 through May. 29.\nTuesdays\nGrades 6–12.\nCost: $
+ 695.\nThe dates and price come from the Expanded Learning Collective direc
+ tory. Class times are not listed there\, so check with the school.\nSign-u
+ p: Online.\nThis program takes One22 YES scholarships.\nThis provider offe
+ rs its own financial aid.\nDetails and sign-up: https://www.tetonmusicscho
+ ol.org/register\nFrom jacksonholecalendar.com/kids. Please confirm dates o
+ n the program's page.
+URL:https://www.tetonmusicschool.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

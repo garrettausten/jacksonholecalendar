@@ -1,0 +1,182 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//jacksonholecalendar.com//Kids Programs//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JH Kids: 6th grade\, Academics
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:rad-study@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Starts: Study Sphere (Radical Minds Academy)
+DESCRIPTION:Runs Jan. 4 through Mar. 17.\nMondays and/or Wednesdays\, 4:30
+ –5:30 PM\nGrades 4–8.\nCost: $387 for Mondays\, $473 for Wednesdays.\n
+ Sign-up: Online.\nThis provider offers its own financial aid.\nDetails and
+  sign-up: https://www.radicalmindsacademy.org/after-school-winter\nFrom ja
+ cksonholecalendar.com/kids. Please confirm dates on the program's page.
+LOCATION:62 S. Redmond St.\, Jackson
+URL:https://www.radicalmindsacademy.org/after-school-winter
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rad-day-english@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Starts: Daytime English class (Radical Minds Academy)
+DESCRIPTION:Runs Jan. 4 through Jun. 14.\nMondays and Wednesdays\, 8:30–1
+ 0:00 AM\nGrades 5–8.\nCost: $1\,800 for the semester\, or $360 a month.\
+ nRadAcad membership is required. Paying for the semester by January 1 take
+ s 5% off\, and the Wyoming ESA is accepted. There are no classes on Januar
+ y 18\, February 15\, or May 31\, or during spring break.\nSign-up: Members
+ hip required.\nThis provider offers its own financial aid.\nDetails and si
+ gn-up: https://www.radicalmindsacademy.org/daytime-spring\nFrom jacksonhol
+ ecalendar.com/kids. Please confirm dates on the program's page.
+LOCATION:62 S. Redmond St.\, Jackson
+URL:https://www.radicalmindsacademy.org/daytime-spring
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rad-day-science@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Starts: Daytime Science: Exploring a Multidimensional World (Radica
+ l Minds Academy)
+DESCRIPTION:Runs Jan. 4 through Jun. 14.\nMondays and Wednesdays\, 10:15–
+ 11:45 AM\nGrades 5–8.\nCost: $1\,800 for the semester\, or $360 a month.
+ \nRadAcad membership is required. Paying for the semester by January 1 tak
+ es 5% off\, and the Wyoming ESA is accepted. There are no classes on Janua
+ ry 18\, February 15\, or May 31\, or during spring break.\nSign-up: Member
+ ship required.\nThis provider offers its own financial aid.\nDetails and s
+ ign-up: https://www.radicalmindsacademy.org/daytime-spring\nFrom jacksonho
+ lecalendar.com/kids. Please confirm dates on the program's page.
+LOCATION:62 S. Redmond St.\, Jackson
+URL:https://www.radicalmindsacademy.org/daytime-spring
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rad-day-spanish@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Starts: Daytime Differentiated Spanish class (Radical Minds Academy
+ )
+DESCRIPTION:Runs Jan. 4 through Jun. 14.\nMondays and Wednesdays. The class
+  meets 2:00–3:30 PM through March 17 and 12:30–2:00 PM from April 5.\n
+ Grades 5–8.\nCost: $1\,800 for the semester\, or $360 a month.\nRadAcad 
+ membership is required. Paying for the semester by January 1 takes 5% off\
+ , and the Wyoming ESA is accepted. There are no classes on January 18\, Fe
+ bruary 15\, or May 31\, or during spring break.\nSign-up: Membership requi
+ red.\nThis provider offers its own financial aid.\nDetails and sign-up: ht
+ tps://www.radicalmindsacademy.org/daytime-spring\nFrom jacksonholecalendar
+ .com/kids. Please confirm dates on the program's page.
+LOCATION:62 S. Redmond St.\, Jackson
+URL:https://www.radicalmindsacademy.org/daytime-spring
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rad-day-community@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Starts: Community Club (Radical Minds Academy)
+DESCRIPTION:Runs Jan. 4 through Jun. 14.\nMondays\, 12:30–2:00 PM\, and T
+ uesdays\, 2:00–3:30 PM\nGrades 5–8.\nCost: $1\,800 for the semester\, 
+ or $360 a month.\nStudents create and run a nonprofit that benefits Jackso
+ n. RadAcad membership is required. Paying for the semester by January 1 ta
+ kes 5% off\, and the Wyoming ESA is accepted. There are no classes on Janu
+ ary 18\, February 15\, or May 31\, or during spring break.\nSign-up: Membe
+ rship required.\nThis provider offers its own financial aid.\nDetails and 
+ sign-up: https://www.radicalmindsacademy.org/daytime-spring\nFrom jacksonh
+ olecalendar.com/kids. Please confirm dates on the program's page.
+LOCATION:62 S. Redmond St.\, Jackson
+URL:https://www.radicalmindsacademy.org/daytime-spring
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rad-money@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Starts: Money Matters! Club (Radical Minds Academy)
+DESCRIPTION:Runs Jan. 5 through Mar. 16.\nTuesdays\, 4:30–5:30 PM\nGrades
+  6–8.\nCost: $583.\nSign-up: Online.\nThis provider offers its own finan
+ cial aid.\nDetails and sign-up: https://www.radicalmindsacademy.org/after-
+ school-winter\nFrom jacksonholecalendar.com/kids. Please confirm dates on 
+ the program's page.
+LOCATION:62 S. Redmond St.\, Jackson
+URL:https://www.radicalmindsacademy.org/after-school-winter
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rad-day-math@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Starts: Daytime Mastery Math (Radical Minds Academy)
+DESCRIPTION:Runs Jan. 5 through Jun. 15.\nTuesdays and Thursdays\, 10:15–
+ 11:45 AM\nGrades 5–8.\nCost: $1\,800 for the semester\, or $360 a month.
+ \nRadAcad membership is required. Paying for the semester by January 1 tak
+ es 5% off\, and the Wyoming ESA is accepted. There are no classes on Janua
+ ry 18\, February 15\, or May 31\, or during spring break.\nSign-up: Member
+ ship required.\nThis provider offers its own financial aid.\nDetails and s
+ ign-up: https://www.radicalmindsacademy.org/daytime-spring\nFrom jacksonho
+ lecalendar.com/kids. Please confirm dates on the program's page.
+LOCATION:62 S. Redmond St.\, Jackson
+URL:https://www.radicalmindsacademy.org/daytime-spring
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tlc-spark@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Starts: Middle School SPARK clubs\, Winter 2027 (Teton Literacy Cen
+ ter)
+DESCRIPTION:Runs Jan. 12 through Apr. 29.\nMonday–Wednesday\, 4:00–5:15
+  PM. Monday is Games Around the World\, Tuesday is Study Club\, and Wednes
+ day is SPARK Art Club.\nGrades 6–8.\nCost: Free.\nThe form says the sess
+ ion runs through the week of April 29. An application does not guarantee a
+  spot.\nSign-up: Online application.\nDetails and sign-up: https://form.jo
+ tform.com/262147369982167\nFrom jacksonholecalendar.com/kids. Please confi
+ rm dates on the program's page.
+LOCATION:Teton Literacy Center or Jackson Hole High School
+URL:https://www.tetonliteracy.org/afterschool-clubs.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rad-study-spring@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:Starts: Study Sphere\, spring session (Radical Minds Academy)
+DESCRIPTION:Runs Apr. 5 through Jun. 9.\nMondays and/or Wednesdays\, 4:30
+ –5:30 PM\nGrades 4–8.\nCost: $500.\nSign-up: Online.\nThis provider of
+ fers its own financial aid.\nDetails and sign-up: https://www.radicalminds
+ academy.org/after-school-spring\nFrom jacksonholecalendar.com/kids. Please
+  confirm dates on the program's page.
+LOCATION:62 S. Redmond St.\, Jackson
+URL:https://www.radicalmindsacademy.org/after-school-spring
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rad-math-spring@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Starts: Problem Solved! Math Club (Radical Minds Academy)
+DESCRIPTION:Runs Apr. 6 through Jun. 8.\nTuesdays\, 4:30–5:30 PM\nGrades 
+ 4–8.\nCost: $530.\nSign-up: Online.\nThis provider offers its own financ
+ ial aid.\nDetails and sign-up: https://www.radicalmindsacademy.org/after-s
+ chool-spring\nFrom jacksonholecalendar.com/kids. Please confirm dates on t
+ he program's page.
+LOCATION:62 S. Redmond St.\, Jackson
+URL:https://www.radicalmindsacademy.org/after-school-spring
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

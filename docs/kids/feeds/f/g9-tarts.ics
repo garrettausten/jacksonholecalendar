@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//jacksonholecalendar.com//Kids Programs//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JH Kids: 9th grade\, Arts
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:aa-mon-wheel-throwing-612@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Starts: After School Art: Wheel Throwing (Art Association of Jackso
+ n Hole)
+DESCRIPTION:Runs Jan. 4 through Mar. 15.\nMondays\, 4:00–6:00 PM\nGrades 
+ 6–12.\nCost: $477.\nEnrollment opened November 11.\nSign-up: Online.\nTh
+ is program takes One22 YES scholarships.\nDetails and sign-up: https://art
+ association.org/youth-art-classes-jackson-wy/\nFrom jacksonholecalendar.co
+ m/kids. Please confirm dates on the program's page.
+LOCATION:Art Association studios\, Center for the Arts\, 240 S. Glenwood St
+ .
+URL:https://artassociation.org/youth-art-classes-jackson-wy/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-tue-build-a-portfolio-612@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Starts: After School Art: Build a Portfolio (Art Association of Jac
+ kson Hole)
+DESCRIPTION:Runs Jan. 5 through Mar. 16.\nTuesdays\, 4:00–6:00 PM\nGrades
+  6–12.\nCost: $550.\nEnrollment opened November 11.\nSign-up: Online.\nT
+ his program takes One22 YES scholarships.\nDetails and sign-up: https://ar
+ tassociation.org/youth-art-classes-jackson-wy/\nFrom jacksonholecalendar.c
+ om/kids. Please confirm dates on the program's page.
+LOCATION:Art Association studios\, Center for the Arts\, 240 S. Glenwood St
+ .
+URL:https://artassociation.org/youth-art-classes-jackson-wy/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//jacksonholecalendar.com//Kids Programs//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JH Kids: 9th grade\, Test prep and college
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:rad-college-app@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Starts: College Application Course (Radical Minds Academy)
+DESCRIPTION:Runs Apr. 15 through May. 20.\nThursdays\, 5:00–6:00 PM\nCost
+ : $660.\nThe page does not list grades.\nSign-up: Online.\nThis provider o
+ ffers its own financial aid.\nDetails and sign-up: https://www.radicalmind
+ sacademy.org/after-school-spring\nFrom jacksonholecalendar.com/kids. Pleas
+ e confirm dates on the program's page.
+LOCATION:62 S. Redmond St.\, Jackson
+URL:https://www.radicalmindsacademy.org/after-school-spring
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

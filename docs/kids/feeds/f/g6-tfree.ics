@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//jacksonholecalendar.com//Kids Programs//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JH Kids: 6th grade\, Free
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:tlc-spark@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Starts: Middle School SPARK clubs\, Winter 2027 (Teton Literacy Cen
+ ter)
+DESCRIPTION:Runs Jan. 12 through Apr. 29.\nMonday–Wednesday\, 4:00–5:15
+  PM. Monday is Games Around the World\, Tuesday is Study Club\, and Wednes
+ day is SPARK Art Club.\nGrades 6–8.\nCost: Free.\nThe form says the sess
+ ion runs through the week of April 29. An application does not guarantee a
+  spot.\nSign-up: Online application.\nDetails and sign-up: https://form.jo
+ tform.com/262147369982167\nFrom jacksonholecalendar.com/kids. Please confi
+ rm dates on the program's page.
+LOCATION:Teton Literacy Center or Jackson Hole High School
+URL:https://www.tetonliteracy.org/afterschool-clubs.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

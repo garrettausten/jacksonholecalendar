@@ -4,7 +4,7 @@
 Outputs docs/index.html (home), docs/kids/index.html, docs/kids/feeds/*.ics, docs/kids/e/<id>.ics, docs/CNAME. GitHub Pages serves the docs folder.
 Run: python3 build.py
 """
-import json, os, datetime, pathlib, sys
+import json, os, re, datetime, pathlib, sys
 
 ROOT = pathlib.Path(__file__).parent
 SITE = ROOT / "docs"
@@ -113,6 +113,31 @@ def vcal(name, events, stamp):
         out += fold(l)
     return "\r\n".join(out) + "\r\n"
 
+TOPICS = ["Academics", "Arts", "Financial aid", "Free", "Homeschool", "Music and dance", "School-day care",
+          "Sports and outdoors", "STEM", "Test prep and college", "YES scholarship"]
+GRADES = list(range(-1, 13))
+
+def tslug(t):
+    return re.sub(r"[^a-z0-9]+", "-", t.lower()).strip("-")
+
+def gslug(g):
+    return "any" if g is None else "pk" if g == -1 else "k" if g == 0 else str(g)
+
+def gname(g):
+    if g == -1: return "Pre-K"
+    if g == 0: return "Kindergarten"
+    return f"{g}{'st' if g == 1 else 'nd' if g == 2 else 'rd' if g == 3 else 'th'} grade"
+
+def filtered(evs, g, t):
+    """Match the page's Grade and Topic filters. No-school days have their own feed."""
+    out = []
+    for e in evs:
+        if e["cat"] == "noschool": continue
+        if g is not None and e.get("gmin") is not None and not (e["gmin"] <= g <= e["gmax"]): continue
+        if t is not None and t not in e.get("tags", []): continue
+        out.append(e)
+    return out
+
 def validate(data):
     ids, errs = set(), []
     for e in data["events"]:
@@ -140,6 +165,18 @@ def main():
     for slug, (name, cat) in FEEDS.items():
         sel = [e for e in evs if cat is None or e["cat"] == cat]
         (KIDS / "feeds" / f"{slug}.ics").write_text(vcal(name, sel, stamp), encoding="utf-8", newline="")
+    fdir = KIDS / "feeds" / "f"
+    fdir.mkdir(parents=True, exist_ok=True)
+    made = set()
+    for g in [None] + GRADES:
+        for t in [None] + TOPICS:
+            if g is None and t is None: continue
+            name = "JH Kids: " + ", ".join(x for x in (gname(g) if g is not None else "", t or "") if x)
+            p = fdir / f"g{gslug(g)}-t{tslug(t) if t else 'any'}.ics"
+            p.write_text(vcal(name, filtered(evs, g, t), stamp), encoding="utf-8", newline="")
+            made.add(p.name)
+    for p in fdir.glob("*.ics"):
+        if p.name not in made: p.unlink()
     keep = set()
     for e in evs:
         p = KIDS / "e" / f"{e['id']}.ics"
@@ -160,7 +197,7 @@ def main():
     home = fill((ROOT / "home_template.html").read_text(encoding="utf-8"), "home")
     (SITE / "index.html").write_text(home.replace("__DATA__", json.dumps(slim, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")), encoding="utf-8")
     (SITE / "CNAME").write_text(DOMAIN + "\n")
-    print(f"built {len(evs)} events, {len(FEEDS)} feeds")
+    print(f"built {len(evs)} events, {len(FEEDS)} feeds, {len(made)} filter feeds")
 
 if __name__ == "__main__":
     main()

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//jacksonholecalendar.com//Kids Programs//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JH Kids: 11th grade\, Academics
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:tlc-hs@jacksonholecalendar.com
+DTSTAMP:20261128T205910Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Starts: High School College and Career Groups\, Winter 2027 (Teton 
+ Literacy Center)
+DESCRIPTION:Runs Jan. 12 through Apr. 29.\n5:30–6:30 PM\nGrades 9–12.\n
+ Cost: Free.\nThe form lists a Monday group and a Thursday group but also s
+ ays high school programs meet on Mondays\, so please confirm the day with 
+ Teton Literacy Center.\nSign-up: Online application.\nDetails and sign-up:
+  https://form.jotform.com/262147369982167\nFrom jacksonholecalendar.com/ki
+ ds. Please confirm dates on the program's page.
+URL:https://www.tetonliteracy.org/afterschool-clubs.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
