@@ -177,6 +177,8 @@ Do not set `aid` from a directory, a news story or a flyer. A provider that only
 
 On November 28, 2026 these providers were marked: Radical Minds Academy (through the RadAcad Foundation, radacadfoundation.org), the Ski and Snowboard Club, Youth Basketball, MusicLand and Teton Music School. Parks and Rec and Jackson Hole Mountain Resort say nothing about aid on their program pages. The Art Association, Dancers' Workshop, the Children's Museum and the Lacrosse Club still need a check.
 
+The owner confirmed this on November 28, 2026: Teton Tutors takes YES scholarships, so a listing whose provider is Teton Tutors gets the One22 ribbon. Radical Minds Academy does not take YES scholarships. Its aid comes from the RadAcad Foundation, so its listings get the gold "Financial aid" ribbon only.
+
 ### 4.14 Everything else
 
 Work through the remaining rows in `sources.csv` with a plain fetch. For each one, read the page, find the current session, and follow the sign-up link.
