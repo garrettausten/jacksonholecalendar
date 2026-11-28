@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//jacksonholecalendar.com//Kids Programs//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jackson Hole Calendar
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:rad-day-community@jacksonholecalendar.com
+DTSTAMP:20261128T033626Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Starts: Community Club (Radical Minds Academy)
+DESCRIPTION:Runs Jan. 4 through Jun. 14.\nMondays\, 12:30–2:00 PM\, and T
+ uesdays\, 2:00–3:30 PM\nGrades 5–8.\nCost: $1\,800 for the semester\, 
+ or $360 a month.\nStudents create and run a nonprofit that benefits Jackso
+ n. RadAcad membership is required. Paying for the semester by January 1 ta
+ kes 5% off\, and the Wyoming ESA is accepted. There are no classes on Janu
+ ary 18\, February 15\, or May 31\, or during spring break.\nSign-up: Membe
+ rship required.\nDetails and sign-up: https://www.radicalmindsacademy.org/
+ daytime-spring\nFrom jacksonholecalendar.com/kids. Please confirm dates on
+  the program's page.
+LOCATION:62 S. Redmond St.\, Jackson
+URL:https://www.radicalmindsacademy.org/daytime-spring
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

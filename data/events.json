@@ -2145,6 +2145,133 @@
     "YES scholarship"
    ],
    "yes": true
+  },
+  {
+   "id": "rad-day-english",
+   "cat": "club",
+   "title": "Daytime English class",
+   "provider": "Radical Minds Academy",
+   "start": "2027-01-04",
+   "end": "2027-06-14",
+   "when": "Mondays and Wednesdays, 8:30–10:00 AM",
+   "ages": "Grades 5–8",
+   "gmin": 5,
+   "gmax": 8,
+   "cost": "$1,800 for the semester, or $360 a month",
+   "location": "62 S. Redmond St., Jackson",
+   "signup": "Membership required",
+   "note": "RadAcad membership is required. Paying for the semester by January 1 takes 5% off, and the Wyoming ESA is accepted. There are no classes on January 18, February 15, or May 31, or during spring break.",
+   "tags": [
+    "Academics",
+    "Homeschool"
+   ],
+   "url": "https://www.radicalmindsacademy.org/daytime-spring"
+  },
+  {
+   "id": "rad-day-science",
+   "cat": "club",
+   "title": "Daytime Science: Exploring a Multidimensional World",
+   "provider": "Radical Minds Academy",
+   "start": "2027-01-04",
+   "end": "2027-06-14",
+   "when": "Mondays and Wednesdays, 10:15–11:45 AM",
+   "ages": "Grades 5–8",
+   "gmin": 5,
+   "gmax": 8,
+   "cost": "$1,800 for the semester, or $360 a month",
+   "location": "62 S. Redmond St., Jackson",
+   "signup": "Membership required",
+   "note": "RadAcad membership is required. Paying for the semester by January 1 takes 5% off, and the Wyoming ESA is accepted. There are no classes on January 18, February 15, or May 31, or during spring break.",
+   "tags": [
+    "Academics",
+    "Homeschool",
+    "STEM"
+   ],
+   "url": "https://www.radicalmindsacademy.org/daytime-spring"
+  },
+  {
+   "id": "rad-day-spanish",
+   "cat": "club",
+   "title": "Daytime Differentiated Spanish class",
+   "provider": "Radical Minds Academy",
+   "start": "2027-01-04",
+   "end": "2027-06-14",
+   "when": "Mondays and Wednesdays. The class meets 2:00–3:30 PM through March 17 and 12:30–2:00 PM from April 5.",
+   "ages": "Grades 5–8",
+   "gmin": 5,
+   "gmax": 8,
+   "cost": "$1,800 for the semester, or $360 a month",
+   "location": "62 S. Redmond St., Jackson",
+   "signup": "Membership required",
+   "note": "RadAcad membership is required. Paying for the semester by January 1 takes 5% off, and the Wyoming ESA is accepted. There are no classes on January 18, February 15, or May 31, or during spring break.",
+   "tags": [
+    "Academics",
+    "Homeschool"
+   ],
+   "url": "https://www.radicalmindsacademy.org/daytime-spring"
+  },
+  {
+   "id": "rad-day-math",
+   "cat": "club",
+   "title": "Daytime Mastery Math",
+   "provider": "Radical Minds Academy",
+   "start": "2027-01-05",
+   "end": "2027-06-15",
+   "when": "Tuesdays and Thursdays, 10:15–11:45 AM",
+   "ages": "Grades 5–8",
+   "gmin": 5,
+   "gmax": 8,
+   "cost": "$1,800 for the semester, or $360 a month",
+   "location": "62 S. Redmond St., Jackson",
+   "signup": "Membership required",
+   "note": "RadAcad membership is required. Paying for the semester by January 1 takes 5% off, and the Wyoming ESA is accepted. There are no classes on January 18, February 15, or May 31, or during spring break.",
+   "tags": [
+    "Academics",
+    "Homeschool"
+   ],
+   "url": "https://www.radicalmindsacademy.org/daytime-spring"
+  },
+  {
+   "id": "rad-day-pe",
+   "cat": "club",
+   "title": "Daytime PE class",
+   "provider": "Radical Minds Academy",
+   "start": "2027-01-05",
+   "end": "2027-06-15",
+   "when": "Tuesdays and Thursdays, 12:30–2:00 PM",
+   "ages": "Grades 5–8",
+   "gmin": 5,
+   "gmax": 8,
+   "cost": "$1,800 for the semester, or $360 a month",
+   "location": "62 S. Redmond St., Jackson",
+   "signup": "Membership required",
+   "note": "RadAcad membership is required. Paying for the semester by January 1 takes 5% off, and the Wyoming ESA is accepted. There are no classes on January 18, February 15, or May 31, or during spring break.",
+   "tags": [
+    "Homeschool",
+    "Sports and outdoors"
+   ],
+   "url": "https://www.radicalmindsacademy.org/daytime-spring"
+  },
+  {
+   "id": "rad-day-community",
+   "cat": "club",
+   "title": "Community Club",
+   "provider": "Radical Minds Academy",
+   "start": "2027-01-04",
+   "end": "2027-06-14",
+   "when": "Mondays, 12:30–2:00 PM, and Tuesdays, 2:00–3:30 PM",
+   "ages": "Grades 5–8",
+   "gmin": 5,
+   "gmax": 8,
+   "cost": "$1,800 for the semester, or $360 a month",
+   "location": "62 S. Redmond St., Jackson",
+   "signup": "Membership required",
+   "note": "Students create and run a nonprofit that benefits Jackson. RadAcad membership is required. Paying for the semester by January 1 takes 5% off, and the Wyoming ESA is accepted. There are no classes on January 18, February 15, or May 31, or during spring break.",
+   "tags": [
+    "Academics",
+    "Homeschool"
+   ],
+   "url": "https://www.radicalmindsacademy.org/daytime-spring"
   }
  ],
  "watch": [

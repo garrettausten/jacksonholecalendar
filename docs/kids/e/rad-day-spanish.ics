@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//jacksonholecalendar.com//Kids Programs//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jackson Hole Calendar
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:rad-day-spanish@jacksonholecalendar.com
+DTSTAMP:20261128T033626Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Starts: Daytime Differentiated Spanish class (Radical Minds Academy
+ )
+DESCRIPTION:Runs Jan. 4 through Jun. 14.\nMondays and Wednesdays. The class
+  meets 2:00–3:30 PM through March 17 and 12:30–2:00 PM from April 5.\n
+ Grades 5–8.\nCost: $1\,800 for the semester\, or $360 a month.\nRadAcad 
+ membership is required. Paying for the semester by January 1 takes 5% off\
+ , and the Wyoming ESA is accepted. There are no classes on January 18\, Fe
+ bruary 15\, or May 31\, or during spring break.\nSign-up: Membership requi
+ red.\nDetails and sign-up: https://www.radicalmindsacademy.org/daytime-spr
+ ing\nFrom jacksonholecalendar.com/kids. Please confirm dates on the progra
+ m's page.
+LOCATION:62 S. Redmond St.\, Jackson
+URL:https://www.radicalmindsacademy.org/daytime-spring
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
