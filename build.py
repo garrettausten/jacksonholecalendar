@@ -5,6 +5,7 @@ Outputs docs/index.html (home), docs/kids/index.html, docs/kids/feeds/*.ics, doc
 Run: python3 build.py
 """
 import json, os, re, datetime, pathlib, sys
+import seo
 
 ROOT = pathlib.Path(__file__).parent
 SITE = ROOT / "docs"
@@ -198,14 +199,18 @@ def main():
     sky = (ROOT / "sky.js").read_text(encoding="utf-8")
     scene = lambda n: (ROOT / f"scene_{n}.svg").read_text(encoding="utf-8")
     fill = lambda s, n: s.replace("__STYLE__", style).replace("__HERO__", hero.replace("__SCENE__", scene(n))).replace("__SKY__", sky)
+    meta = seo.write_all(SITE, data, evs, style)
+    if (ROOT / "og.png").exists(): (SITE / "og.png").write_bytes((ROOT / "og.png").read_bytes())
     html = fill((ROOT / "template.html").read_text(encoding="utf-8"), "kids")
+    html = html.replace("__HEAD__", meta["kids_head"]).replace("__STATIC__", meta["static"]).replace("__LINKS__", meta["links"])
     payload = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     (KIDS / "index.html").write_text(html.replace("__DATA__", payload), encoding="utf-8")
     slim = [{k: e[k] for k in ("cat", "reg", "title", "provider", "start", "end") if k in e} for e in evs]
     home = fill((ROOT / "home_template.html").read_text(encoding="utf-8"), "home")
+    home = home.replace("__HEAD__", meta["home_head"])
     (SITE / "index.html").write_text(home.replace("__DATA__", json.dumps(slim, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")), encoding="utf-8")
     (SITE / "CNAME").write_text(DOMAIN + "\n")
-    print(f"built {len(evs)} events, {len(FEEDS)} feeds, {len(made)} filter feeds")
+    print(f"built {len(evs)} events, {len(FEEDS)} feeds, {len(made)} filter feeds, {meta['pages']} search pages")
 
 if __name__ == "__main__":
     main()

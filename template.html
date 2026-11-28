@@ -3,8 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kids' Programs in Jackson Hole</title>
-<meta name="description" content="Kids' clubs, camps, sign-up dates, and no-school days in Jackson, Wyoming, in one calendar you can add to your own.">
+__HEAD__
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Zilla+Slab:wght@600;700&display=swap" rel="stylesheet">
@@ -64,7 +63,7 @@ __HERO__
       <button type="button" class="view" data-view="list" aria-pressed="true">List</button>
       <button type="button" class="view" data-view="month" aria-pressed="false">Month</button>
     </div>
-    <div id="agenda"></div>
+    <div id="agenda">__STATIC__</div>
     <div id="month" hidden></div>
   </section>
 
@@ -81,6 +80,11 @@ __HERO__
     <ul class="watch" id="watch"></ul>
   </section>
 
+  <section aria-labelledby="browse-h">
+    <h2 id="browse-h">Browse the calendar</h2>
+    __LINKS__
+  </section>
+
   <footer>
     <p>Every listing comes from the program's own website and links back to it. Dates change, so please confirm on the program's page before you plan around one.</p>
     <p>Programs with the One22 "YES scholarship" ribbon are partners in One22's <a href="https://one22jh.org/get-help/youth-enrichment-scholarships/">Youth Enrichment Scholarships</a>. One22's page shows which seasons each partner covers and how to apply.</p>
@@ -95,6 +99,7 @@ __HERO__
   var DATA = JSON.parse(document.getElementById('data').textContent);
   var SITE = 'jacksonholecalendar.com';
   var LIVE = location.hostname.replace(/^www\./,'') === SITE;
+  var PAGES = LIVE || location.protocol==='file:';
   function kindOf(e){return e.cat!=='registration'?e.cat:e.reg==='opens'?'registration':'deadline';}
   var KIND = {registration:'Sign-up opens', deadline:'Sign-up deadline', club:'Club or class', camp:'Camp', noschool:'School calendar'};
   var MON = ['January','February','March','April','May','June','July','August','September','October','November','December'];
@@ -204,8 +209,8 @@ __HERO__
     var thru = e.end ? '<span class="thru">through<br>'+short(e.end)+'</span>' : '';
     return '<li class="ev'+(nr?' rib'+nr:'')+'" id="'+e.id+'" data-cat="'+kindOf(e)+'">'
       +'<div class="date"><span class="dow">'+DOW[x.getDay()]+'</span><span class="day">'+x.getDate()+'</span>'+thru+pic(e)+'</div>'
-      +'<div class="body"><span class="kind">'+(e.reg==='other'?'Sign-up date':KIND[kindOf(e)])+'</span>'+(nr?'<div class="ribs">'+(e.yes?YES:'')+(e.aid?'<a class="rb aid" href="'+esc(e.aid_url||e.url)+'" title="This provider offers its own financial aid."><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M8 14.2 2.3 8.6a3.4 3.4 0 0 1 4.8-4.8l.9.9.9-.9a3.4 3.4 0 0 1 4.8 4.8z" fill="currentColor"/></svg>Financial aid</a>':'')+'</div>':'')+'<h3>'+esc(e.title)+'</h3>'
-      +(e.cat==='noschool'?'':'<span class="prov">'+esc(e.provider)+'</span>')
+      +'<div class="body"><span class="kind">'+(e.reg==='other'?'Sign-up date':KIND[kindOf(e)])+'</span>'+(nr?'<div class="ribs">'+(e.yes?YES:'')+(e.aid?'<a class="rb aid" href="'+esc(e.aid_url||e.url)+'" title="This provider offers its own financial aid."><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M8 14.2 2.3 8.6a3.4 3.4 0 0 1 4.8-4.8l.9.9.9-.9a3.4 3.4 0 0 1 4.8 4.8z" fill="currentColor"/></svg>Financial aid</a>':'')+'</div>':'')+'<h3>'+(PAGES?'<a class="t" href="p/'+e.id+'/">'+esc(e.title)+'</a>':esc(e.title))+'</h3>'
+      +(e.cat==='noschool'?'':'<span class="prov">'+(PAGES?'<a class="pv" href="org/'+tslug(e.provider)+'/">'+esc(e.provider)+'</a>':esc(e.provider))+'</span>')
       +(facts.length?'<ul class="facts">'+facts.map(function(f){return '<li>'+esc(f)+'</li>';}).join('')+'</ul>':'')
       +(e.when?'<p class="when">'+esc(e.when)+'</p>':'')
       +(e.note?'<p class="note">'+esc(e.note)+'</p>':'')

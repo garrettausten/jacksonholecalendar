@@ -49,6 +49,8 @@ The site has features that only work when the crawl fills in certain fields. Fil
 | Gold "Financial aid" ribbon | `aid`, `aid_url` and the "Financial aid" tag. See section 4.13. |
 | One listing per section | A separate listing for each meeting time of a course, with the time in the title. |
 
+| Search pages | Every listing gets its own page at `/kids/p/<id>/`, every provider gets one at `/kids/org/<name>/`, and every topic gets one at `/kids/topic/<topic>/`. The build writes them, along with `sitemap.xml`. The crawl must keep each `id` the same from one crawl to the next, because the `id` is the page's address. |
+
 Three more things keep these features honest.
 
 - **The list of topics lives in two places.** It is in the Topic menu in `template.html` and in `TOPICS` in `build.py`. Change both together, or the subscribe button will point at a calendar that does not exist.
@@ -57,7 +59,20 @@ Three more things keep these features honest.
 
 - **Opening dates come first.** The owner decided on November 28, 2026 that most families care about the day sign-up opens, not the day it closes. The site shows openings by default. Deadlines sit behind their own "Sign-up deadlines" button and their own calendar, and the grade and topic calendars leave them out. Always record the opening date when a page gives one. Start each title with the action, such as "Registration opens for", "Lottery closes for" or "Registration deadline for", so the kind is plain to a reader.
 
-### 2.2 Keep these directions current
+### 2.2 Rules for search engines
+
+The site is built so that Google can read every listing. These rules keep that working.
+
+- **Never change the `id` of a listing that is still running.** Google has saved that address. A changed `id` makes a dead link. When a new session starts, give it a new `id` and leave the old one alone until it ends.
+- **Write titles the way a parent would search.** Use the program's real name, and add what it is when the name does not say. "Rockchuck Racers" is fine as a title, but the note should say that it is a ski program.
+- **Spell the provider's name the same way every time.** The provider page is built from the name. "JH Ski Club" and "Jackson Hole Ski and Snowboard Club" would make two pages.
+- **Fill in the location.** Google only shows an event in its event listings when the event has a place. Write the building and the street address when the page gives them.
+- **Write each note in complete, plain sentences.** The note appears on the program's page, and the first sentences on a page become the search result.
+- **Set `checked` in `data/events.json` to the date of the crawl.** The sitemap tells Google that every page changed on that date.
+- **Do not copy a provider's description.** Write the facts in new words. Google ranks copied text lower, and the words belong to the provider.
+- **After each crawl, look at Google Search Console** if the owner has set it up. Fix any page it reports as an error.
+
+### 2.3 Keep these directions current
 
 Every time the site gains a feature, ask what the crawl has to collect or check to keep that feature working, and write it into this file in the same sitting. Do the same when the owner corrects a listing: turn the correction into a rule here, so the next crawl does not repeat the mistake.
 
