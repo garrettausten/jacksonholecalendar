@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:prec-winterbreak-reg@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;TZID=America/Denver:20261130T120000
 DTEND;TZID=America/Denver:20261130T123000
 SUMMARY:Registration opens for Winter Break Adventure Days (Teton County/Ja

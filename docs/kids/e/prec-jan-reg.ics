@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:prec-jan-reg@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;TZID=America/Denver:20261228T120000
 DTEND;TZID=America/Denver:20261228T123000
 SUMMARY:Registration opens for the January 15 and January 18 Adventure Days

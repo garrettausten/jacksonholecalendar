@@ -9,17 +9,17 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:jhsc-rockchuck@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Starts: Rockchuck Racers (Jackson Hole Ski and Snowboard Club)
 DESCRIPTION:Runs Jan. 2 through Mar. 13.\nSaturdays\, 9:00 AM–2:00 PM\nAg
  es 6–11.\nCost: $1\,650.\nThe page does not give a registration deadline
- . A payment plan and need-based scholarships are available.\nSign-up: Onli
- ne.\nThis program takes One22 YES scholarships.\nThis provider offers its 
- own financial aid.\nDetails and sign-up: https://jhski.skiclubpro.team/reg
- istration/321/start\nFrom jacksonholecalendar.com/kids. Please confirm dat
- es on the program's page.
+ . A payment plan is available. For students in grade 8 and younger who liv
+ e in Teton County\, need-based help comes through One22's YES scholarships
+ .\nSign-up: Online.\nThis program takes One22 YES scholarships.\nDetails a
+ nd sign-up: https://jhski.skiclubpro.team/registration/321/start\nFrom jac
+ ksonholecalendar.com/kids. Please confirm dates on the program's page.
 LOCATION:Snow King Mountain
 URL:https://jhskiclub.org/program/alpine/rockchuck-racers
 TRANSP:TRANSPARENT

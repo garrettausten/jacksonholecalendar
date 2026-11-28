@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:jhlax-indoor-hs-1201@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Winter Indoor Games\, high school night (Jackson Hole Lacrosse Club
@@ -26,7 +26,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jhmr-early@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Starts: Kids Ranch seasonal ski and snowboard programs\, Early Seas
@@ -45,7 +45,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jhsc-nordic-dev@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Starts: Nordic Development Team\, winter season (Jackson Hole Ski a
@@ -53,18 +53,19 @@ SUMMARY:Starts: Nordic Development Team\, winter season (Jackson Hole Ski a
 DESCRIPTION:Runs Dec. 7 through Mar. 17.\nMondays and Wednesdays\, 3:45–5
  :15 PM. On-snow practice starts December 7\, or earlier if there is snow.\
  nGrades 4–5 (recommended).\nCost: $1\,800 for winter only\, plus a $50 t
- rail pass.\nThe page does not say whether registration is still open. Need
- -based scholarships are available.\nSign-up: Online.\nThis program takes O
- ne22 YES scholarships.\nThis provider offers its own financial aid.\nDetai
- ls and sign-up: https://jhski.skiclubpro.team/registration/290/start\nFrom
-  jacksonholecalendar.com/kids. Please confirm dates on the program's page.
+ rail pass.\nThe page does not say whether registration is still open. For 
+ students in grade 8 and younger who live in Teton County\, need-based help
+  comes through One22's YES scholarships.\nSign-up: Online.\nThis program t
+ akes One22 YES scholarships.\nDetails and sign-up: https://jhski.skiclubpr
+ o.team/registration/290/start\nFrom jacksonholecalendar.com/kids. Please c
+ onfirm dates on the program's page.
 LOCATION:Trail Creek Ranch\, Wilson
 URL:https://jhskiclub.org/programs/development-team
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jhlax-indoor-youth-1208@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Winter Indoor Games\, youth night (Jackson Hole Lacrosse Club)
@@ -81,7 +82,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jhlax-indoor-hs-1215@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Winter Indoor Games\, high school night (Jackson Hole Lacrosse Club
@@ -98,24 +99,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jhsc-rockchuck@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Starts: Rockchuck Racers (Jackson Hole Ski and Snowboard Club)
 DESCRIPTION:Runs Jan. 2 through Mar. 13.\nSaturdays\, 9:00 AM–2:00 PM\nAg
  es 6–11.\nCost: $1\,650.\nThe page does not give a registration deadline
- . A payment plan and need-based scholarships are available.\nSign-up: Onli
- ne.\nThis program takes One22 YES scholarships.\nThis provider offers its 
- own financial aid.\nDetails and sign-up: https://jhski.skiclubpro.team/reg
- istration/321/start\nFrom jacksonholecalendar.com/kids. Please confirm dat
- es on the program's page.
+ . A payment plan is available. For students in grade 8 and younger who liv
+ e in Teton County\, need-based help comes through One22's YES scholarships
+ .\nSign-up: Online.\nThis program takes One22 YES scholarships.\nDetails a
+ nd sign-up: https://jhski.skiclubpro.team/registration/321/start\nFrom jac
+ ksonholecalendar.com/kids. Please confirm dates on the program's page.
 LOCATION:Snow King Mountain
 URL:https://jhskiclub.org/program/alpine/rockchuck-racers
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dw-spring@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Spring 2027 dance classes begin (Dancers' Workshop)
@@ -130,7 +131,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:prec-kidsclub2@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: Kids Club afterschool program\, Session 2 (Teton County/Jac
@@ -151,7 +152,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-study@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: Study Sphere (Radical Minds Academy)
@@ -166,7 +167,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-homeschool-robotics@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: Robotics for Homeschoolers (Radical Minds Academy)
@@ -183,7 +184,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aa-mon-under-the-sea-k2@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: After School Art: Under the Sea (Art Association of Jackson
@@ -200,7 +201,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aa-mon-3d-sculpture-k2@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: After School Art: 3D Sculpture (Art Association of Jackson 
@@ -217,7 +218,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aa-mon-maps-mazes-and-puzzles-35@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: After School Art: Maps\, Mazes and Puzzles (Art Association
@@ -234,7 +235,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aa-mon-wheel-throwing-612@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: After School Art: Wheel Throwing (Art Association of Jackso
@@ -251,7 +252,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tms-adventures-in-sound-12-winter@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: Adventures in Sound\, winter session (Teton Music School)
@@ -267,7 +268,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tms-bluegrass-junior-jam-35-winter@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: Bluegrass Junior Jam\, winter session (Teton Music School)
@@ -283,7 +284,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tms-youth-choir-35-winter@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: Youth Choir\, winter session (Teton Music School)
@@ -299,7 +300,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tms-group-uke-35-winter@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: Group Uke\, winter session (Teton Music School)
@@ -315,7 +316,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tms-group-uke-12-winter@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: Group Uke\, winter session (Teton Music School)
@@ -331,7 +332,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tms-bucket-band-35-winter@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: Bucket Band\, winter session (Teton Music School)
@@ -347,7 +348,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tms-rock-band-prep-35-winter@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: Rock Band Prep\, winter session (Teton Music School)
@@ -363,7 +364,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tms-rock-bands-program-612-winter@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: Rock Bands Program\, winter session (Teton Music School)
@@ -379,7 +380,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jhsc-lollipopper@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: Nordic Lollipopper Team (Jackson Hole Ski and Snowboard Clu
@@ -387,36 +388,36 @@ SUMMARY:Starts: Nordic Lollipopper Team (Jackson Hole Ski and Snowboard Clu
 DESCRIPTION:Runs Jan. 4 through Mar. 17.\nOne day a week\, 3:45–5:15 PM. 
  Families choose Monday\, Tuesday\, or Wednesday at registration.\nGrades K
  –1.\nCost: $560\, plus a $50 trail pass.\nAn equipment lease is availabl
- e for $140. Need-based scholarships are available.\nSign-up: Online.\nThis
-  program takes One22 YES scholarships.\nThis provider offers its own finan
- cial aid.\nDetails and sign-up: https://jhski.skiclubpro.team/registration
- \nFrom jacksonholecalendar.com/kids. Please confirm dates on the program's
-  page.
+ e for $140. For students in grade 8 and younger who live in Teton County\,
+  need-based help comes through One22's YES scholarships.\nSign-up: Online.
+ \nThis program takes One22 YES scholarships.\nDetails and sign-up: https:/
+ /jhski.skiclubpro.team/registration\nFrom jacksonholecalendar.com/kids. Pl
+ ease confirm dates on the program's page.
 LOCATION:Trail Creek Nordic Center\, Wilson
 URL:https://jhskiclub.org/programs/lollipopper-team
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jhsc-teewinot@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: Nordic Teewinot Team (Jackson Hole Ski and Snowboard Club)
 DESCRIPTION:Runs Jan. 4 through Mar. 18.\nMondays and Wednesdays\, or Tuesd
  ays and Thursdays\, 3:45–5:15 PM\nGrades 2–3 (recommended).\nCost: $92
  5\, plus a $50 trail pass and a work deposit.\nThe page does not give a re
- gistration deadline. Need-based scholarships are available.\nSign-up: Onli
- ne.\nThis program takes One22 YES scholarships.\nThis provider offers its 
- own financial aid.\nDetails and sign-up: https://jhski.skiclubpro.team/reg
- istration/290/start\nFrom jacksonholecalendar.com/kids. Please confirm dat
- es on the program's page.
+ gistration deadline. For students in grade 8 and younger who live in Teton
+  County\, need-based help comes through One22's YES scholarships.\nSign-up
+ : Online.\nThis program takes One22 YES scholarships.\nDetails and sign-up
+ : https://jhski.skiclubpro.team/registration/290/start\nFrom jacksonholeca
+ lendar.com/kids. Please confirm dates on the program's page.
 LOCATION:Trail Creek Ranch\, Wilson
 URL:https://jhskiclub.org/programs/teewinot-team
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-day-english@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: Daytime English class (Radical Minds Academy)
@@ -434,7 +435,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-day-science@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: Daytime Science: Exploring a Multidimensional World (Radica
@@ -453,7 +454,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-day-spanish@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: Daytime Differentiated Spanish class (Radical Minds Academy
@@ -473,7 +474,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-day-community@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: Community Club (Radical Minds Academy)
@@ -492,7 +493,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:prec-climb2@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Starts: Climbing Club\, Session 2 (Teton County/Jackson Parks and R
@@ -509,7 +510,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-spanish@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Starts: Spanish Club (Radical Minds Academy)
@@ -524,7 +525,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-robotics-explorers@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Starts: Robotics Explorers Club (Radical Minds Academy)
@@ -539,7 +540,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-money@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Starts: Money Matters! Club (Radical Minds Academy)
@@ -554,7 +555,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-act-am@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Starts: ACT Comprehensive Prep (7:30 AM section) (Radical Minds Aca
@@ -571,7 +572,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-act-pm@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Starts: ACT Comprehensive Prep (5:00 PM section) (Radical Minds Aca
@@ -588,7 +589,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aa-tue-handbuilding-projects-k2@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Starts: After School Art: Handbuilding Projects (Art Association of
@@ -605,7 +606,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aa-tue-sculpture-35@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Starts: After School Art: Sculpture (Art Association of Jackson Hol
@@ -622,7 +623,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aa-tue-art-around-the-world-35@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Starts: After School Art: Art Around the World (Art Association of 
@@ -639,7 +640,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aa-tue-build-a-portfolio-612@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Starts: After School Art: Build a Portfolio (Art Association of Jac
@@ -656,7 +657,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-day-math@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Starts: Daytime Mastery Math (Radical Minds Academy)
@@ -674,7 +675,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-day-pe@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Starts: Daytime PE class (Radical Minds Academy)
@@ -692,7 +693,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-brain@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Starts: Brain Games Club (Radical Minds Academy)
@@ -707,7 +708,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-sat-215@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Starts: SAT Prep Comprehensive (2:15 PM section) (Radical Minds Aca
@@ -723,7 +724,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-sat-500@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Starts: SAT Prep Comprehensive (5:00 PM section) (Radical Minds Aca
@@ -739,7 +740,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jhmr-9week@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Starts: Kids Ranch seasonal ski and snowboard programs\, 9-Week Ses
@@ -759,7 +760,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aa-wed-stamps-and-patterns-k2@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Starts: After School Art: Stamps and Patterns (Art Association of J
@@ -776,7 +777,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aa-wed-nature-and-animals-k2@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Starts: After School Art: Nature and Animals (Art Association of Ja
@@ -793,7 +794,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aa-wed-elements-of-art-35@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Starts: After School Art: Elements of Art (Art Association of Jacks
@@ -810,7 +811,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aa-wed-wheel-throwing-35@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Starts: After School Art: Wheel Throwing (Art Association of Jackso
@@ -827,7 +828,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-robotics-innovators@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Starts: Robotics Innovators Club (Radical Minds Academy)
@@ -842,7 +843,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aa-thu-clay-creations-prek@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Starts: After School Art: Clay Creations! (Art Association of Jacks
@@ -859,7 +860,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aa-thu-handbuilding-projects-k2@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Starts: After School Art: Handbuilding Projects (Art Association of
@@ -876,7 +877,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aa-thu-dinosaurs-k2@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Starts: After School Art: Dinosaurs! (Art Association of Jackson Ho
@@ -893,7 +894,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aa-thu-beyond-the-canvas-35@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Starts: After School Art: Beyond the Canvas (Art Association of Jac
@@ -910,7 +911,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aa-thu-the-studio-lab-35@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Starts: After School Art: The Studio Lab (Art Association of Jackso
@@ -927,7 +928,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tlc-winter-clubs@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Starts: Winter 2027 Afterschool Clubs (Teton Literacy Center)
@@ -943,7 +944,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:musicland-winter@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Starts: Winter Suzuki violin\, piano\, and cello classes (MusicLand
@@ -961,7 +962,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tlc-spark@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Starts: Middle School SPARK clubs\, Winter 2027 (Teton Literacy Cen
@@ -979,7 +980,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tlc-hs@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Starts: High School College and Career Groups\, Winter 2027 (Teton 
@@ -995,7 +996,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jhyb-winter@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Starts: Winter Skills 2027 basketball clinic (Jackson Hole Youth Ba
@@ -1013,7 +1014,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jhcm-wed@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Starts: Wednesday Afterschool: Enchanted Earth (Jackson Hole Childr
@@ -1030,7 +1031,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jhyb-wilson@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Starts: Wilson Winter Skills 2027 basketball clinic (Jackson Hole Y
@@ -1048,7 +1049,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jhcm-thu@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Starts: Thursday Afterschool: Enchanted Earth (Jackson Hole Childre
@@ -1065,7 +1066,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tms-adventures-in-sound-12-spring@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Starts: Adventures in Sound\, spring session (Teton Music School)
@@ -1081,7 +1082,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tms-bluegrass-junior-jam-35-spring@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Starts: Bluegrass Junior Jam\, spring session (Teton Music School)
@@ -1097,7 +1098,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tms-youth-choir-35-spring@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Starts: Youth Choir\, spring session (Teton Music School)
@@ -1113,7 +1114,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tms-group-uke-35-spring@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Starts: Group Uke\, spring session (Teton Music School)
@@ -1129,7 +1130,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tms-group-uke-12-spring@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Starts: Group Uke\, spring session (Teton Music School)
@@ -1145,7 +1146,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tms-bucket-band-35-spring@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Starts: Bucket Band\, spring session (Teton Music School)
@@ -1161,7 +1162,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tms-rock-band-prep-35-spring@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Starts: Rock Band Prep\, spring session (Teton Music School)
@@ -1177,7 +1178,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tms-rock-bands-program-612-spring@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Starts: Rock Bands Program\, spring session (Teton Music School)
@@ -1193,7 +1194,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jhmr-spring@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:Starts: Kids Ranch seasonal ski and snowboard programs\, Spring Bre
@@ -1212,7 +1213,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:prec-kidsclub3@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270406
 SUMMARY:Starts: Kids Club afterschool program\, Session 3 (Teton County/Jac
@@ -1230,7 +1231,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-study-spring@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270406
 SUMMARY:Starts: Study Sphere\, spring session (Radical Minds Academy)
@@ -1245,7 +1246,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:prec-climb3@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:Starts: Climbing Club\, Session 3 (Teton County/Jackson Parks and R
@@ -1262,7 +1263,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-spanish-spring@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:Starts: Spanish Club\, spring session (Radical Minds Academy)
@@ -1277,7 +1278,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-robotics-explorers-spring@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:Starts: Robotics Explorers\, spring session (Radical Minds Academy)
@@ -1292,7 +1293,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-math-spring@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:Starts: Problem Solved! Math Club (Radical Minds Academy)
@@ -1307,7 +1308,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-act-spring-am@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:Starts: ACT Comprehensive Prep\, spring session (7:30 AM section) (
@@ -1324,7 +1325,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-act-spring-pm@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:Starts: ACT Comprehensive Prep\, spring session (5:00 PM section) (
@@ -1341,7 +1342,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-brain-spring@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:Starts: Brain Games Club\, spring session (Radical Minds Academy)
@@ -1356,7 +1357,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-sat-spring-215@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:Starts: SAT Prep Comprehensive\, spring session (2:15 PM section) (
@@ -1372,7 +1373,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-sat-spring-500@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:Starts: SAT Prep Comprehensive\, spring session (5:00 PM section) (
@@ -1388,7 +1389,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-robotics-innovators-spring@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:Starts: Robotics Innovators\, spring session (Radical Minds Academy
@@ -1404,7 +1405,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-college-app@jacksonholecalendar.com
-DTSTAMP:20261128T204343Z
+DTSTAMP:20261128T204855Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:Starts: College Application Course (Radical Minds Academy)

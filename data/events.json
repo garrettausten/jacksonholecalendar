@@ -1385,17 +1385,14 @@
    "cost": "$1,800 for winter only, plus a $50 trail pass",
    "location": "Trail Creek Ranch, Wilson",
    "signup": "Online",
-   "note": "The page does not say whether registration is still open. Need-based scholarships are available.",
+   "note": "The page does not say whether registration is still open. For students in grade 8 and younger who live in Teton County, need-based help comes through One22's YES scholarships.",
    "url": "https://jhskiclub.org/programs/development-team",
    "signup_url": "https://jhski.skiclubpro.team/registration/290/start",
    "tags": [
     "Sports and outdoors",
-    "YES scholarship",
-    "Financial aid"
+    "YES scholarship"
    ],
-   "yes": true,
-   "aid": true,
-   "aid_url": "https://jhskiclub.org/need-based-scholarships"
+   "yes": true
   },
   {
    "id": "aa-mon-under-the-sea-k2",
@@ -2192,17 +2189,14 @@
    "cost": "$560, plus a $50 trail pass",
    "location": "Trail Creek Nordic Center, Wilson",
    "signup": "Online",
-   "note": "An equipment lease is available for $140. Need-based scholarships are available.",
+   "note": "An equipment lease is available for $140. For students in grade 8 and younger who live in Teton County, need-based help comes through One22's YES scholarships.",
    "url": "https://jhskiclub.org/programs/lollipopper-team",
    "signup_url": "https://jhski.skiclubpro.team/registration",
    "tags": [
     "Sports and outdoors",
-    "YES scholarship",
-    "Financial aid"
+    "YES scholarship"
    ],
-   "yes": true,
-   "aid": true,
-   "aid_url": "https://jhskiclub.org/need-based-scholarships"
+   "yes": true
   },
   {
    "id": "jhsc-teewinot",
@@ -2218,17 +2212,14 @@
    "cost": "$925, plus a $50 trail pass and a work deposit",
    "location": "Trail Creek Ranch, Wilson",
    "signup": "Online",
-   "note": "The page does not give a registration deadline. Need-based scholarships are available.",
+   "note": "The page does not give a registration deadline. For students in grade 8 and younger who live in Teton County, need-based help comes through One22's YES scholarships.",
    "url": "https://jhskiclub.org/programs/teewinot-team",
    "signup_url": "https://jhski.skiclubpro.team/registration/290/start",
    "tags": [
     "Sports and outdoors",
-    "YES scholarship",
-    "Financial aid"
+    "YES scholarship"
    ],
-   "yes": true,
-   "aid": true,
-   "aid_url": "https://jhskiclub.org/need-based-scholarships"
+   "yes": true
   },
   {
    "id": "jhsc-rockchuck",
@@ -2244,17 +2235,14 @@
    "cost": "$1,650",
    "location": "Snow King Mountain",
    "signup": "Online",
-   "note": "The page does not give a registration deadline. A payment plan and need-based scholarships are available.",
+   "note": "The page does not give a registration deadline. A payment plan is available. For students in grade 8 and younger who live in Teton County, need-based help comes through One22's YES scholarships.",
    "url": "https://jhskiclub.org/program/alpine/rockchuck-racers",
    "signup_url": "https://jhski.skiclubpro.team/registration/321/start",
    "tags": [
     "Sports and outdoors",
-    "YES scholarship",
-    "Financial aid"
+    "YES scholarship"
    ],
-   "yes": true,
-   "aid": true,
-   "aid_url": "https://jhskiclub.org/need-based-scholarships"
+   "yes": true
   },
   {
    "id": "prec-kidsclub2-lottery",

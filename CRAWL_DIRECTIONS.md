@@ -175,7 +175,11 @@ Some providers give their own scholarships or reduced fees, apart from One22. Wh
 
 Do not set `aid` from a directory, a news story or a flyer. A provider that only points families to One22 gets the YES ribbon and not this one.
 
-On November 28, 2026 these providers were marked: Radical Minds Academy (through the RadAcad Foundation, radacadfoundation.org), the Ski and Snowboard Club, Youth Basketball, MusicLand and Teton Music School. Parks and Rec and Jackson Hole Mountain Resort say nothing about aid on their program pages. The Art Association, Dancers' Workshop, the Children's Museum and the Lacrosse Club still need a check.
+On November 28, 2026 these providers were marked: Radical Minds Academy (through the RadAcad Foundation, radacadfoundation.org), Youth Basketball, MusicLand and Teton Music School. Parks and Rec and Jackson Hole Mountain Resort say nothing about aid on their program pages. The Art Association, Dancers' Workshop, the Children's Museum and the Lacrosse Club still need a check.
+
+The Ski and Snowboard Club needs care. Its scholarship page is `https://jhskiclub.org/node/24144`. The older address, `/need-based-scholarships`, shows 2024 dates. The club's own fund is only for high school athletes, athletes who attend school outside Teton County, and a few competition teams. Students in grade 8 and younger who live in Teton County go through One22. So a club listing for grade 8 and younger gets the One22 ribbon only, and a high school or competition team listing gets the gold ribbon with that page as `aid_url`.
+
+**Read who the aid is for.** A provider can have a scholarship fund that does not cover every program. Give a listing the gold ribbon only when the fund covers the ages in that listing. Open the `aid_url` on every crawl and make sure it loads and shows current dates.
 
 The owner confirmed this on November 28, 2026: Teton Tutors takes YES scholarships, so a listing whose provider is Teton Tutors gets the One22 ribbon. Radical Minds Academy does not take YES scholarships. Its aid comes from the RadAcad Foundation, so its listings get the gold "Financial aid" ribbon only.
 
