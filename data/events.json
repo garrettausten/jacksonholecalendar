@@ -382,13 +382,13 @@
    ]
   },
   {
-   "id": "rad-act",
+   "id": "rad-act-am",
    "cat": "club",
-   "title": "ACT Comprehensive Prep",
+   "title": "ACT Comprehensive Prep (7:30 AM section)",
    "provider": "Radical Minds Academy",
    "start": "2027-01-05",
    "end": "2027-03-09",
-   "when": "Tuesdays, 7:30–8:30 AM or 5:00–6:00 PM",
+   "when": "Tuesdays, 7:30–8:30 AM",
    "ages": "Grades 10–12",
    "gmin": 10,
    "gmax": 12,
@@ -398,7 +398,28 @@
    "signup": "Online",
    "tags": [
     "Test prep and college"
-   ]
+   ],
+   "note": "This course has two sections, and this is one of them."
+  },
+  {
+   "id": "rad-act-pm",
+   "cat": "club",
+   "title": "ACT Comprehensive Prep (5:00 PM section)",
+   "provider": "Radical Minds Academy",
+   "start": "2027-01-05",
+   "end": "2027-03-09",
+   "when": "Tuesdays, 5:00–6:00 PM",
+   "ages": "Grades 10–12",
+   "gmin": 10,
+   "gmax": 12,
+   "cost": "$1,560",
+   "location": "62 S. Redmond St., Jackson",
+   "url": "https://www.radicalmindsacademy.org/after-school-winter",
+   "signup": "Online",
+   "tags": [
+    "Test prep and college"
+   ],
+   "note": "This course has two sections, and this is one of them."
   },
   {
    "id": "rad-brain",
@@ -420,18 +441,37 @@
    ]
   },
   {
-   "id": "rad-sat",
+   "id": "rad-sat-215",
    "cat": "club",
-   "title": "SAT Prep Comprehensive",
+   "title": "SAT Prep Comprehensive (2:15 PM section)",
    "provider": "Radical Minds Academy",
    "start": "2027-01-06",
    "end": "2027-03-03",
-   "when": "Wednesdays, 2:15–3:15 PM or 5:00–6:00 PM",
+   "when": "Wednesdays, 2:15–3:15 PM",
    "ages": "Grades 10–12",
    "gmin": 10,
    "gmax": 12,
    "cost": "$1,404",
-   "note": "The two sessions meet in different places. The sign-up page lists each location.",
+   "note": "This course has two sections, and this is one of them.",
+   "url": "https://www.radicalmindsacademy.org/after-school-winter",
+   "signup": "Online",
+   "tags": [
+    "Test prep and college"
+   ]
+  },
+  {
+   "id": "rad-sat-500",
+   "cat": "club",
+   "title": "SAT Prep Comprehensive (5:00 PM section)",
+   "provider": "Radical Minds Academy",
+   "start": "2027-01-06",
+   "end": "2027-03-03",
+   "when": "Wednesdays, 5:00–6:00 PM",
+   "ages": "Grades 10–12",
+   "gmin": 10,
+   "gmax": 12,
+   "cost": "$1,404",
+   "note": "This course has two sections, and this is one of them.",
    "url": "https://www.radicalmindsacademy.org/after-school-winter",
    "signup": "Online",
    "tags": [
@@ -940,19 +980,39 @@
    ]
   },
   {
-   "id": "rad-act-spring",
+   "id": "rad-act-spring-am",
    "cat": "club",
-   "title": "ACT Comprehensive Prep, spring session",
+   "title": "ACT Comprehensive Prep, spring session (7:30 AM section)",
    "provider": "Radical Minds Academy",
    "start": "2027-04-06",
    "end": "2027-06-08",
-   "when": "Tuesdays, 7:30–8:30 AM or 5:00–6:00 PM",
+   "when": "Tuesdays, 7:30–8:30 AM",
    "ages": "Grades 10–12",
    "gmin": 10,
    "gmax": 12,
    "cost": "$1,560",
    "location": "62 S. Redmond St., Jackson",
-   "note": "The course prepares students for the June 12 ACT.",
+   "note": "The course prepares students for the June 12 ACT. This course has two sections, and this is one of them.",
+   "url": "https://www.radicalmindsacademy.org/after-school-spring",
+   "signup": "Online",
+   "tags": [
+    "Test prep and college"
+   ]
+  },
+  {
+   "id": "rad-act-spring-pm",
+   "cat": "club",
+   "title": "ACT Comprehensive Prep, spring session (5:00 PM section)",
+   "provider": "Radical Minds Academy",
+   "start": "2027-04-06",
+   "end": "2027-06-08",
+   "when": "Tuesdays, 5:00–6:00 PM",
+   "ages": "Grades 10–12",
+   "gmin": 10,
+   "gmax": 12,
+   "cost": "$1,560",
+   "location": "62 S. Redmond St., Jackson",
+   "note": "The course prepares students for the June 12 ACT. This course has two sections, and this is one of them.",
    "url": "https://www.radicalmindsacademy.org/after-school-spring",
    "signup": "Online",
    "tags": [
@@ -979,18 +1039,37 @@
    ]
   },
   {
-   "id": "rad-sat-spring",
+   "id": "rad-sat-spring-215",
    "cat": "club",
-   "title": "SAT Prep Comprehensive, spring session",
+   "title": "SAT Prep Comprehensive, spring session (2:15 PM section)",
    "provider": "Radical Minds Academy",
    "start": "2027-04-07",
    "end": "2027-06-02",
-   "when": "Wednesdays, 2:15–3:15 PM or 5:00–6:00 PM",
+   "when": "Wednesdays, 2:15–3:15 PM",
    "ages": "Grades 10–12",
    "gmin": 10,
    "gmax": 12,
    "cost": "$1,404",
-   "note": "The course prepares students for the June 5 SAT. The two sessions meet in different places, and the sign-up page lists each location.",
+   "note": "The course prepares students for the June 5 SAT. This course has two sections, and this is one of them.",
+   "url": "https://www.radicalmindsacademy.org/after-school-spring",
+   "signup": "Online",
+   "tags": [
+    "Test prep and college"
+   ]
+  },
+  {
+   "id": "rad-sat-spring-500",
+   "cat": "club",
+   "title": "SAT Prep Comprehensive, spring session (5:00 PM section)",
+   "provider": "Radical Minds Academy",
+   "start": "2027-04-07",
+   "end": "2027-06-02",
+   "when": "Wednesdays, 5:00–6:00 PM",
+   "ages": "Grades 10–12",
+   "gmin": 10,
+   "gmax": 12,
+   "cost": "$1,404",
+   "note": "The course prepares students for the June 5 SAT. This course has two sections, and this is one of them.",
    "url": "https://www.radicalmindsacademy.org/after-school-spring",
    "signup": "Online",
    "tags": [

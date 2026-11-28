@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//jacksonholecalendar.com//Kids Programs//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jackson Hole Calendar
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:rad-sat-500@jacksonholecalendar.com
+DTSTAMP:20261128T034055Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Starts: SAT Prep Comprehensive (5:00 PM section) (Radical Minds Aca
+ demy)
+DESCRIPTION:Runs Jan. 6 through Mar. 3.\nWednesdays\, 5:00–6:00 PM\nGrade
+ s 10–12.\nCost: $1\,404.\nThis course has two sections\, and this is one
+  of them.\nSign-up: Online.\nDetails and sign-up: https://www.radicalminds
+ academy.org/after-school-winter\nFrom jacksonholecalendar.com/kids. Please
+  confirm dates on the program's page.
+URL:https://www.radicalmindsacademy.org/after-school-winter
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

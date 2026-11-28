@@ -181,6 +181,7 @@ Work through the remaining rows in `sources.csv` with a plain fetch. For each on
 - **Record how sign-up works.** Lotteries, first-come releases at a set hour, and "email us first" are common here. A parent needs to know which one applies.
 - **Never submit a form.** The crawler reads pages and follows links. It does not fill in or send anything.
 - **Keep the source link on every listing.** A parent should be able to check the original page.
+- **List each section as its own program.** When a course is offered at two times, such as a morning and an evening section, those are two sections of one course. Make one listing for each section, and put the section's time in the title. Do not merge them into one listing, and do not describe them as meeting in different places unless the page says so in plain words.
 - **Do not guess a date from a pattern.** A page that says "second Tuesdays" or "six-week sessions" without dates goes in the "Not posted yet" list.
 - **Skip programs whose sign-up has closed.** Travel teams that already held tryouts and seasons that are under way with registration closed do not help a parent.
 - **Crawl gently.** Once a week is enough for most sources. Peachjar and the Parks and Rec pages are worth a check twice a week in August, November and March, when sessions open.
