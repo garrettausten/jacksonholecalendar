@@ -9,14 +9,15 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:rad-robotics-innovators@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Starts: Robotics Innovators Club (Radical Minds Academy)
 DESCRIPTION:Runs Jan. 7 through Mar. 18.\nThursdays\, 3:30–4:30 PM\nGrade
- s K–2.\nCost: $660.\nSign-up: Online.\nDetails and sign-up: https://www.
- radicalmindsacademy.org/after-school-winter\nFrom jacksonholecalendar.com/
- kids. Please confirm dates on the program's page.
+ s K–2.\nCost: $660.\nSign-up: Online.\nThis provider offers its own fina
+ ncial aid.\nDetails and sign-up: https://www.radicalmindsacademy.org/after
+ -school-winter\nFrom jacksonholecalendar.com/kids. Please confirm dates on
+  the program's page.
 LOCATION:62 S. Redmond St.\, Jackson
 URL:https://www.radicalmindsacademy.org/after-school-winter
 TRANSP:TRANSPARENT

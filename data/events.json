@@ -281,8 +281,11 @@
    "url": "https://www.radicalmindsacademy.org/after-school-winter",
    "signup": "Online",
    "tags": [
-    "Academics"
-   ]
+    "Academics",
+    "Financial aid"
+   ],
+   "aid": true,
+   "aid_url": "https://radacadfoundation.org"
   },
   {
    "id": "rad-homeschool-robotics",
@@ -302,8 +305,11 @@
    "signup": "Online",
    "tags": [
     "Homeschool",
-    "STEM"
-   ]
+    "STEM",
+    "Financial aid"
+   ],
+   "aid": true,
+   "aid_url": "https://radacadfoundation.org"
   },
   {
    "id": "prec-climb2",
@@ -340,8 +346,11 @@
    "url": "https://www.radicalmindsacademy.org/after-school-winter",
    "signup": "Online",
    "tags": [
-    "Academics"
-   ]
+    "Academics",
+    "Financial aid"
+   ],
+   "aid": true,
+   "aid_url": "https://radacadfoundation.org"
   },
   {
    "id": "rad-robotics-explorers",
@@ -359,8 +368,11 @@
    "url": "https://www.radicalmindsacademy.org/after-school-winter",
    "signup": "Online",
    "tags": [
-    "STEM"
-   ]
+    "STEM",
+    "Financial aid"
+   ],
+   "aid": true,
+   "aid_url": "https://radacadfoundation.org"
   },
   {
    "id": "rad-money",
@@ -378,8 +390,11 @@
    "url": "https://www.radicalmindsacademy.org/after-school-winter",
    "signup": "Online",
    "tags": [
-    "Academics"
-   ]
+    "Academics",
+    "Financial aid"
+   ],
+   "aid": true,
+   "aid_url": "https://radacadfoundation.org"
   },
   {
    "id": "rad-act-am",
@@ -397,9 +412,12 @@
    "url": "https://www.radicalmindsacademy.org/after-school-winter",
    "signup": "Online",
    "tags": [
-    "Test prep and college"
+    "Test prep and college",
+    "Financial aid"
    ],
-   "note": "This course has two sections, and this is one of them."
+   "note": "This course has two sections, and this is one of them.",
+   "aid": true,
+   "aid_url": "https://radacadfoundation.org"
   },
   {
    "id": "rad-act-pm",
@@ -417,9 +435,12 @@
    "url": "https://www.radicalmindsacademy.org/after-school-winter",
    "signup": "Online",
    "tags": [
-    "Test prep and college"
+    "Test prep and college",
+    "Financial aid"
    ],
-   "note": "This course has two sections, and this is one of them."
+   "note": "This course has two sections, and this is one of them.",
+   "aid": true,
+   "aid_url": "https://radacadfoundation.org"
   },
   {
    "id": "rad-brain",
@@ -437,8 +458,11 @@
    "url": "https://www.radicalmindsacademy.org/after-school-winter",
    "signup": "Online",
    "tags": [
-    "Academics"
-   ]
+    "Academics",
+    "Financial aid"
+   ],
+   "aid": true,
+   "aid_url": "https://radacadfoundation.org"
   },
   {
    "id": "rad-sat-215",
@@ -456,8 +480,11 @@
    "url": "https://www.radicalmindsacademy.org/after-school-winter",
    "signup": "Online",
    "tags": [
-    "Test prep and college"
-   ]
+    "Test prep and college",
+    "Financial aid"
+   ],
+   "aid": true,
+   "aid_url": "https://radacadfoundation.org"
   },
   {
    "id": "rad-sat-500",
@@ -475,8 +502,11 @@
    "url": "https://www.radicalmindsacademy.org/after-school-winter",
    "signup": "Online",
    "tags": [
-    "Test prep and college"
-   ]
+    "Test prep and college",
+    "Financial aid"
+   ],
+   "aid": true,
+   "aid_url": "https://radacadfoundation.org"
   },
   {
    "id": "jhmr-9week",
@@ -514,8 +544,11 @@
    "url": "https://www.radicalmindsacademy.org/after-school-winter",
    "signup": "Online",
    "tags": [
-    "STEM"
-   ]
+    "STEM",
+    "Financial aid"
+   ],
+   "aid": true,
+   "aid_url": "https://radacadfoundation.org"
   },
   {
    "id": "tlc-winter-clubs",
@@ -919,8 +952,11 @@
    "url": "https://www.radicalmindsacademy.org/after-school-spring",
    "signup": "Online",
    "tags": [
-    "Academics"
-   ]
+    "Academics",
+    "Financial aid"
+   ],
+   "aid": true,
+   "aid_url": "https://radacadfoundation.org"
   },
   {
    "id": "rad-spanish-spring",
@@ -938,8 +974,11 @@
    "url": "https://www.radicalmindsacademy.org/after-school-spring",
    "signup": "Online",
    "tags": [
-    "Academics"
-   ]
+    "Academics",
+    "Financial aid"
+   ],
+   "aid": true,
+   "aid_url": "https://radacadfoundation.org"
   },
   {
    "id": "rad-robotics-explorers-spring",
@@ -957,8 +996,11 @@
    "url": "https://www.radicalmindsacademy.org/after-school-spring",
    "signup": "Online",
    "tags": [
-    "STEM"
-   ]
+    "STEM",
+    "Financial aid"
+   ],
+   "aid": true,
+   "aid_url": "https://radacadfoundation.org"
   },
   {
    "id": "rad-math-spring",
@@ -976,8 +1018,11 @@
    "url": "https://www.radicalmindsacademy.org/after-school-spring",
    "signup": "Online",
    "tags": [
-    "Academics"
-   ]
+    "Academics",
+    "Financial aid"
+   ],
+   "aid": true,
+   "aid_url": "https://radacadfoundation.org"
   },
   {
    "id": "rad-act-spring-am",
@@ -996,8 +1041,11 @@
    "url": "https://www.radicalmindsacademy.org/after-school-spring",
    "signup": "Online",
    "tags": [
-    "Test prep and college"
-   ]
+    "Test prep and college",
+    "Financial aid"
+   ],
+   "aid": true,
+   "aid_url": "https://radacadfoundation.org"
   },
   {
    "id": "rad-act-spring-pm",
@@ -1016,8 +1064,11 @@
    "url": "https://www.radicalmindsacademy.org/after-school-spring",
    "signup": "Online",
    "tags": [
-    "Test prep and college"
-   ]
+    "Test prep and college",
+    "Financial aid"
+   ],
+   "aid": true,
+   "aid_url": "https://radacadfoundation.org"
   },
   {
    "id": "rad-brain-spring",
@@ -1035,8 +1086,11 @@
    "url": "https://www.radicalmindsacademy.org/after-school-spring",
    "signup": "Online",
    "tags": [
-    "Academics"
-   ]
+    "Academics",
+    "Financial aid"
+   ],
+   "aid": true,
+   "aid_url": "https://radacadfoundation.org"
   },
   {
    "id": "rad-sat-spring-215",
@@ -1054,8 +1108,11 @@
    "url": "https://www.radicalmindsacademy.org/after-school-spring",
    "signup": "Online",
    "tags": [
-    "Test prep and college"
-   ]
+    "Test prep and college",
+    "Financial aid"
+   ],
+   "aid": true,
+   "aid_url": "https://radacadfoundation.org"
   },
   {
    "id": "rad-sat-spring-500",
@@ -1073,8 +1130,11 @@
    "url": "https://www.radicalmindsacademy.org/after-school-spring",
    "signup": "Online",
    "tags": [
-    "Test prep and college"
-   ]
+    "Test prep and college",
+    "Financial aid"
+   ],
+   "aid": true,
+   "aid_url": "https://radacadfoundation.org"
   },
   {
    "id": "rad-robotics-innovators-spring",
@@ -1092,8 +1152,11 @@
    "url": "https://www.radicalmindsacademy.org/after-school-spring",
    "signup": "Online",
    "tags": [
-    "STEM"
-   ]
+    "STEM",
+    "Financial aid"
+   ],
+   "aid": true,
+   "aid_url": "https://radacadfoundation.org"
   },
   {
    "id": "rad-college-app",
@@ -1109,8 +1172,11 @@
    "url": "https://www.radicalmindsacademy.org/after-school-spring",
    "signup": "Online",
    "tags": [
-    "Test prep and college"
-   ]
+    "Test prep and college",
+    "Financial aid"
+   ],
+   "aid": true,
+   "aid_url": "https://radacadfoundation.org"
   },
   {
    "id": "jhcm-lottery-open",
@@ -1164,9 +1230,11 @@
    "url": "https://www.jhyb.org/clinics",
    "tags": [
     "Sports and outdoors",
-    "YES scholarship"
+    "YES scholarship",
+    "Financial aid"
    ],
-   "yes": true
+   "yes": true,
+   "aid": true
   },
   {
    "id": "jhcm-wed",
@@ -1273,9 +1341,11 @@
    "url": "https://www.jhyb.org/clinics",
    "tags": [
     "Sports and outdoors",
-    "YES scholarship"
+    "YES scholarship",
+    "Financial aid"
    ],
-   "yes": true
+   "yes": true,
+   "aid": true
   },
   {
    "id": "jhyb-wilson",
@@ -1295,9 +1365,11 @@
    "url": "https://www.jhyb.org/clinics",
    "tags": [
     "Sports and outdoors",
-    "YES scholarship"
+    "YES scholarship",
+    "Financial aid"
    ],
-   "yes": true
+   "yes": true,
+   "aid": true
   },
   {
    "id": "jhsc-nordic-dev",
@@ -1318,9 +1390,12 @@
    "signup_url": "https://jhski.skiclubpro.team/registration/290/start",
    "tags": [
     "Sports and outdoors",
-    "YES scholarship"
+    "YES scholarship",
+    "Financial aid"
    ],
-   "yes": true
+   "yes": true,
+   "aid": true,
+   "aid_url": "https://jhskiclub.org/need-based-scholarships"
   },
   {
    "id": "aa-mon-under-the-sea-k2",
@@ -1713,9 +1788,11 @@
    "url": "https://www.musiclandjh.org",
    "tags": [
     "Music and dance",
-    "YES scholarship"
+    "YES scholarship",
+    "Financial aid"
    ],
-   "yes": true
+   "yes": true,
+   "aid": true
   },
   {
    "id": "tms-adventures-in-sound-12-winter",
@@ -1735,9 +1812,11 @@
    "signup_url": "https://www.tetonmusicschool.org/register",
    "tags": [
     "Music and dance",
-    "YES scholarship"
+    "YES scholarship",
+    "Financial aid"
    ],
-   "yes": true
+   "yes": true,
+   "aid": true
   },
   {
    "id": "tms-adventures-in-sound-12-spring",
@@ -1757,9 +1836,11 @@
    "signup_url": "https://www.tetonmusicschool.org/register",
    "tags": [
     "Music and dance",
-    "YES scholarship"
+    "YES scholarship",
+    "Financial aid"
    ],
-   "yes": true
+   "yes": true,
+   "aid": true
   },
   {
    "id": "tms-bluegrass-junior-jam-35-winter",
@@ -1779,9 +1860,11 @@
    "signup_url": "https://www.tetonmusicschool.org/register",
    "tags": [
     "Music and dance",
-    "YES scholarship"
+    "YES scholarship",
+    "Financial aid"
    ],
-   "yes": true
+   "yes": true,
+   "aid": true
   },
   {
    "id": "tms-bluegrass-junior-jam-35-spring",
@@ -1801,9 +1884,11 @@
    "signup_url": "https://www.tetonmusicschool.org/register",
    "tags": [
     "Music and dance",
-    "YES scholarship"
+    "YES scholarship",
+    "Financial aid"
    ],
-   "yes": true
+   "yes": true,
+   "aid": true
   },
   {
    "id": "tms-youth-choir-35-winter",
@@ -1823,9 +1908,11 @@
    "signup_url": "https://www.tetonmusicschool.org/register",
    "tags": [
     "Music and dance",
-    "YES scholarship"
+    "YES scholarship",
+    "Financial aid"
    ],
-   "yes": true
+   "yes": true,
+   "aid": true
   },
   {
    "id": "tms-youth-choir-35-spring",
@@ -1845,9 +1932,11 @@
    "signup_url": "https://www.tetonmusicschool.org/register",
    "tags": [
     "Music and dance",
-    "YES scholarship"
+    "YES scholarship",
+    "Financial aid"
    ],
-   "yes": true
+   "yes": true,
+   "aid": true
   },
   {
    "id": "tms-group-uke-35-winter",
@@ -1867,9 +1956,11 @@
    "signup_url": "https://www.tetonmusicschool.org/register",
    "tags": [
     "Music and dance",
-    "YES scholarship"
+    "YES scholarship",
+    "Financial aid"
    ],
-   "yes": true
+   "yes": true,
+   "aid": true
   },
   {
    "id": "tms-group-uke-35-spring",
@@ -1889,9 +1980,11 @@
    "signup_url": "https://www.tetonmusicschool.org/register",
    "tags": [
     "Music and dance",
-    "YES scholarship"
+    "YES scholarship",
+    "Financial aid"
    ],
-   "yes": true
+   "yes": true,
+   "aid": true
   },
   {
    "id": "tms-group-uke-12-winter",
@@ -1911,9 +2004,11 @@
    "signup_url": "https://www.tetonmusicschool.org/register",
    "tags": [
     "Music and dance",
-    "YES scholarship"
+    "YES scholarship",
+    "Financial aid"
    ],
-   "yes": true
+   "yes": true,
+   "aid": true
   },
   {
    "id": "tms-group-uke-12-spring",
@@ -1933,9 +2028,11 @@
    "signup_url": "https://www.tetonmusicschool.org/register",
    "tags": [
     "Music and dance",
-    "YES scholarship"
+    "YES scholarship",
+    "Financial aid"
    ],
-   "yes": true
+   "yes": true,
+   "aid": true
   },
   {
    "id": "tms-bucket-band-35-winter",
@@ -1955,9 +2052,11 @@
    "signup_url": "https://www.tetonmusicschool.org/register",
    "tags": [
     "Music and dance",
-    "YES scholarship"
+    "YES scholarship",
+    "Financial aid"
    ],
-   "yes": true
+   "yes": true,
+   "aid": true
   },
   {
    "id": "tms-bucket-band-35-spring",
@@ -1977,9 +2076,11 @@
    "signup_url": "https://www.tetonmusicschool.org/register",
    "tags": [
     "Music and dance",
-    "YES scholarship"
+    "YES scholarship",
+    "Financial aid"
    ],
-   "yes": true
+   "yes": true,
+   "aid": true
   },
   {
    "id": "tms-rock-band-prep-35-winter",
@@ -1999,9 +2100,11 @@
    "signup_url": "https://www.tetonmusicschool.org/register",
    "tags": [
     "Music and dance",
-    "YES scholarship"
+    "YES scholarship",
+    "Financial aid"
    ],
-   "yes": true
+   "yes": true,
+   "aid": true
   },
   {
    "id": "tms-rock-band-prep-35-spring",
@@ -2021,9 +2124,11 @@
    "signup_url": "https://www.tetonmusicschool.org/register",
    "tags": [
     "Music and dance",
-    "YES scholarship"
+    "YES scholarship",
+    "Financial aid"
    ],
-   "yes": true
+   "yes": true,
+   "aid": true
   },
   {
    "id": "tms-rock-bands-program-612-winter",
@@ -2043,9 +2148,11 @@
    "signup_url": "https://www.tetonmusicschool.org/register",
    "tags": [
     "Music and dance",
-    "YES scholarship"
+    "YES scholarship",
+    "Financial aid"
    ],
-   "yes": true
+   "yes": true,
+   "aid": true
   },
   {
    "id": "tms-rock-bands-program-612-spring",
@@ -2065,9 +2172,11 @@
    "signup_url": "https://www.tetonmusicschool.org/register",
    "tags": [
     "Music and dance",
-    "YES scholarship"
+    "YES scholarship",
+    "Financial aid"
    ],
-   "yes": true
+   "yes": true,
+   "aid": true
   },
   {
    "id": "jhsc-lollipopper",
@@ -2088,9 +2197,12 @@
    "signup_url": "https://jhski.skiclubpro.team/registration",
    "tags": [
     "Sports and outdoors",
-    "YES scholarship"
+    "YES scholarship",
+    "Financial aid"
    ],
-   "yes": true
+   "yes": true,
+   "aid": true,
+   "aid_url": "https://jhskiclub.org/need-based-scholarships"
   },
   {
    "id": "jhsc-teewinot",
@@ -2111,9 +2223,12 @@
    "signup_url": "https://jhski.skiclubpro.team/registration/290/start",
    "tags": [
     "Sports and outdoors",
-    "YES scholarship"
+    "YES scholarship",
+    "Financial aid"
    ],
-   "yes": true
+   "yes": true,
+   "aid": true,
+   "aid_url": "https://jhskiclub.org/need-based-scholarships"
   },
   {
    "id": "jhsc-rockchuck",
@@ -2134,9 +2249,12 @@
    "signup_url": "https://jhski.skiclubpro.team/registration/321/start",
    "tags": [
     "Sports and outdoors",
-    "YES scholarship"
+    "YES scholarship",
+    "Financial aid"
    ],
-   "yes": true
+   "yes": true,
+   "aid": true,
+   "aid_url": "https://jhskiclub.org/need-based-scholarships"
   },
   {
    "id": "prec-kidsclub2-lottery",
@@ -2242,9 +2360,12 @@
    "note": "RadAcad membership is required. Paying for the semester by January 1 takes 5% off, and the Wyoming ESA is accepted. There are no classes on January 18, February 15, or May 31, or during spring break.",
    "tags": [
     "Academics",
-    "Homeschool"
+    "Homeschool",
+    "Financial aid"
    ],
-   "url": "https://www.radicalmindsacademy.org/daytime-spring"
+   "url": "https://www.radicalmindsacademy.org/daytime-spring",
+   "aid": true,
+   "aid_url": "https://radacadfoundation.org"
   },
   {
    "id": "rad-day-science",
@@ -2264,9 +2385,12 @@
    "tags": [
     "Academics",
     "Homeschool",
-    "STEM"
+    "STEM",
+    "Financial aid"
    ],
-   "url": "https://www.radicalmindsacademy.org/daytime-spring"
+   "url": "https://www.radicalmindsacademy.org/daytime-spring",
+   "aid": true,
+   "aid_url": "https://radacadfoundation.org"
   },
   {
    "id": "rad-day-spanish",
@@ -2285,9 +2409,12 @@
    "note": "RadAcad membership is required. Paying for the semester by January 1 takes 5% off, and the Wyoming ESA is accepted. There are no classes on January 18, February 15, or May 31, or during spring break.",
    "tags": [
     "Academics",
-    "Homeschool"
+    "Homeschool",
+    "Financial aid"
    ],
-   "url": "https://www.radicalmindsacademy.org/daytime-spring"
+   "url": "https://www.radicalmindsacademy.org/daytime-spring",
+   "aid": true,
+   "aid_url": "https://radacadfoundation.org"
   },
   {
    "id": "rad-day-math",
@@ -2306,9 +2433,12 @@
    "note": "RadAcad membership is required. Paying for the semester by January 1 takes 5% off, and the Wyoming ESA is accepted. There are no classes on January 18, February 15, or May 31, or during spring break.",
    "tags": [
     "Academics",
-    "Homeschool"
+    "Homeschool",
+    "Financial aid"
    ],
-   "url": "https://www.radicalmindsacademy.org/daytime-spring"
+   "url": "https://www.radicalmindsacademy.org/daytime-spring",
+   "aid": true,
+   "aid_url": "https://radacadfoundation.org"
   },
   {
    "id": "rad-day-pe",
@@ -2327,9 +2457,12 @@
    "note": "RadAcad membership is required. Paying for the semester by January 1 takes 5% off, and the Wyoming ESA is accepted. There are no classes on January 18, February 15, or May 31, or during spring break.",
    "tags": [
     "Homeschool",
-    "Sports and outdoors"
+    "Sports and outdoors",
+    "Financial aid"
    ],
-   "url": "https://www.radicalmindsacademy.org/daytime-spring"
+   "url": "https://www.radicalmindsacademy.org/daytime-spring",
+   "aid": true,
+   "aid_url": "https://radacadfoundation.org"
   },
   {
    "id": "rad-day-community",
@@ -2348,9 +2481,12 @@
    "note": "Students create and run a nonprofit that benefits Jackson. RadAcad membership is required. Paying for the semester by January 1 takes 5% off, and the Wyoming ESA is accepted. There are no classes on January 18, February 15, or May 31, or during spring break.",
    "tags": [
     "Academics",
-    "Homeschool"
+    "Homeschool",
+    "Financial aid"
    ],
-   "url": "https://www.radicalmindsacademy.org/daytime-spring"
+   "url": "https://www.radicalmindsacademy.org/daytime-spring",
+   "aid": true,
+   "aid_url": "https://radacadfoundation.org"
   }
  ],
  "watch": [

@@ -9,14 +9,15 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:rad-brain@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Starts: Brain Games Club (Radical Minds Academy)
 DESCRIPTION:Runs Jan. 6 through Mar. 17.\nWednesdays\, 3:30–4:30 PM\nGrad
- es K–5.\nCost: $440.\nSign-up: Online.\nDetails and sign-up: https://www
- .radicalmindsacademy.org/after-school-winter\nFrom jacksonholecalendar.com
- /kids. Please confirm dates on the program's page.
+ es K–5.\nCost: $440.\nSign-up: Online.\nThis provider offers its own fin
+ ancial aid.\nDetails and sign-up: https://www.radicalmindsacademy.org/afte
+ r-school-winter\nFrom jacksonholecalendar.com/kids. Please confirm dates o
+ n the program's page.
 LOCATION:62 S. Redmond St.\, Jackson
 URL:https://www.radicalmindsacademy.org/after-school-winter
 TRANSP:TRANSPARENT

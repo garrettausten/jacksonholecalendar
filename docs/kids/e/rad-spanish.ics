@@ -9,14 +9,15 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:rad-spanish@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Starts: Spanish Club (Radical Minds Academy)
 DESCRIPTION:Runs Jan. 5 through Mar. 16.\nTuesdays\, 3:30–4:30 PM\nGrades
-  K–2.\nCost: $605.\nSign-up: Online.\nDetails and sign-up: https://www.r
- adicalmindsacademy.org/after-school-winter\nFrom jacksonholecalendar.com/k
- ids. Please confirm dates on the program's page.
+  K–2.\nCost: $605.\nSign-up: Online.\nThis provider offers its own finan
+ cial aid.\nDetails and sign-up: https://www.radicalmindsacademy.org/after-
+ school-winter\nFrom jacksonholecalendar.com/kids. Please confirm dates on 
+ the program's page.
 LOCATION:62 S. Redmond St.\, Jackson
 URL:https://www.radicalmindsacademy.org/after-school-winter
 TRANSP:TRANSPARENT

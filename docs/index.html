@@ -128,11 +128,16 @@ footer p{max-width:68ch;margin:0 0 8px}
 
 
 
-.yes{position:absolute;top:8px;right:0;display:inline-flex;align-items:center;gap:7px;padding:4px 10px 4px 20px;background:#fff;color:#2c5aa0;font-size:.78rem;font-weight:700;line-height:1.2;text-decoration:none;white-space:nowrap;clip-path:polygon(0 0,100% 0,100% 100%,0 100%,10px 50%);filter:drop-shadow(0 1px 0 #7aaef3) drop-shadow(0 -1px 0 #7aaef3)}
-.yes img{display:block;height:20px;width:auto}
-.yes:hover{text-decoration:underline}
-.has-yes .body{padding-top:44px}
-@media (min-width:640px){.has-yes .body{padding-top:12px}.has-yes .kind{padding-right:200px}}
+
+.ribs{position:absolute;top:8px;right:0;display:flex;flex-direction:column;align-items:flex-end;gap:5px}
+.rb{display:inline-flex;align-items:center;gap:7px;padding:4px 10px 4px 20px;min-height:28px;font-size:.78rem;font-weight:700;line-height:1.2;text-decoration:none;white-space:nowrap;clip-path:polygon(0 0,100% 0,100% 100%,0 100%,10px 50%)}
+.rb:hover{text-decoration:underline}
+.rb.yes{background:#fff;color:#2c5aa0;filter:drop-shadow(0 1px 0 #7aaef3) drop-shadow(0 -1px 0 #7aaef3)}
+.rb.yes img{display:block;height:20px;width:auto}
+.rb.aid{background:var(--yes-bg);color:var(--yes);filter:drop-shadow(0 1px 0 var(--yes-line))}
+.rib1 .body{padding-top:44px}
+.rib2 .body{padding-top:77px}
+@media (min-width:640px){.rib1 .body,.rib2 .body{padding-top:12px}.rib1 .kind,.rib2 .kind{padding-right:200px}.rib2 h3{padding-right:200px}}
 </style>
 <style>
 .cal{display:grid;grid-template-columns:1fr;gap:0;background:var(--surface);border:1px solid var(--line);border-top:6px solid var(--club);border-radius:6px;padding:20px 22px;text-decoration:none}

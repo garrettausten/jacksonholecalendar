@@ -9,16 +9,17 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:tms-bluegrass-junior-jam-35-spring@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Starts: Bluegrass Junior Jam\, spring session (Teton Music School)
 DESCRIPTION:Runs Mar. 1 through May. 29.\nMondays\nGrades 3–5.\nCost: $41
  5.\nThe dates and price come from the Expanded Learning Collective directo
  ry. Class times are not listed there\, so check with the school.\nSign-up:
-  Online.\nThis program takes One22 YES scholarships.\nDetails and sign-up:
-  https://www.tetonmusicschool.org/register\nFrom jacksonholecalendar.com/k
- ids. Please confirm dates on the program's page.
+  Online.\nThis program takes One22 YES scholarships.\nThis provider offers
+  its own financial aid.\nDetails and sign-up: https://www.tetonmusicschool
+ .org/register\nFrom jacksonholecalendar.com/kids. Please confirm dates on 
+ the program's page.
 URL:https://www.tetonmusicschool.org/
 TRANSP:TRANSPARENT
 END:VEVENT

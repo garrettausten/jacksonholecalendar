@@ -169,7 +169,15 @@ These partners are not in `sources.csv` yet and need a row each: Ascend Academic
 
 The partner table is also a good check on a provider's real web address. It was reported to give tetontutors.org, axisgymnastics.com, jacksonholekayakclub.org and mountainbiketetons.org. One22 has two more pages to read, one for extracurricular options and one for summer camp scholarships.
 
-### 4.13 Everything else
+### 4.13 Providers' own financial aid
+
+Some providers give their own scholarships or reduced fees, apart from One22. When a provider's own page or sign-up form says so in plain words, set the listing's `aid` field to true and add the "Financial aid" tag. If the provider has a page for it, put that address in `aid_url`. The site then shows a gold "Financial aid" ribbon.
+
+Do not set `aid` from a directory, a news story or a flyer. A provider that only points families to One22 gets the YES ribbon and not this one.
+
+On November 28, 2026 these providers were marked: Radical Minds Academy (through the RadAcad Foundation, radacadfoundation.org), the Ski and Snowboard Club, Youth Basketball, MusicLand and Teton Music School. Parks and Rec and Jackson Hole Mountain Resort say nothing about aid on their program pages. The Art Association, Dancers' Workshop, the Children's Museum and the Lacrosse Club still need a check.
+
+### 4.14 Everything else
 
 Work through the remaining rows in `sources.csv` with a plain fetch. For each one, read the page, find the current session, and follow the sign-up link.
 
@@ -182,6 +190,7 @@ Work through the remaining rows in `sources.csv` with a plain fetch. For each on
 - **Never submit a form.** The crawler reads pages and follows links. It does not fill in or send anything.
 - **Keep the source link on every listing.** A parent should be able to check the original page.
 - **List each section as its own program.** When a course is offered at two times, such as a morning and an evening section, those are two sections of one course. Make one listing for each section, and put the section's time in the title. Do not merge them into one listing, and do not describe them as meeting in different places unless the page says so in plain words.
+- **Check scholarships on every crawl, for every provider.** Look for two things. First, check whether the provider is in One22's YES partner table (section 4.12). Second, read the provider's own program page, its sign-up form, and any page called scholarships, financial aid or tuition assistance, and check whether the provider gives aid of its own (section 4.13). Record both answers for each listing. Remove a ribbon when the page that supported it no longer says so.
 - **Do not guess a date from a pattern.** A page that says "second Tuesdays" or "six-week sessions" without dates goes in the "Not posted yet" list.
 - **Skip programs whose sign-up has closed.** Travel teams that already held tryouts and seasons that are under way with registration closed do not help a parent.
 - **Crawl gently.** Once a week is enough for most sources. Peachjar and the Parks and Rec pages are worth a check twice a week in August, November and March, when sessions open.

@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:jhlax-indoor-hs-1201@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Winter Indoor Games\, high school night (Jackson Hole Lacrosse Club
@@ -26,7 +26,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jhmr-early@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Starts: Kids Ranch seasonal ski and snowboard programs\, Early Seas
@@ -45,7 +45,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jhsc-nordic-dev@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Starts: Nordic Development Team\, winter season (Jackson Hole Ski a
@@ -55,16 +55,16 @@ DESCRIPTION:Runs Dec. 7 through Mar. 17.\nMondays and Wednesdays\, 3:45–5
  nGrades 4–5 (recommended).\nCost: $1\,800 for winter only\, plus a $50 t
  rail pass.\nThe page does not say whether registration is still open. Need
  -based scholarships are available.\nSign-up: Online.\nThis program takes O
- ne22 YES scholarships.\nDetails and sign-up: https://jhski.skiclubpro.team
- /registration/290/start\nFrom jacksonholecalendar.com/kids. Please confirm
-  dates on the program's page.
+ ne22 YES scholarships.\nThis provider offers its own financial aid.\nDetai
+ ls and sign-up: https://jhski.skiclubpro.team/registration/290/start\nFrom
+  jacksonholecalendar.com/kids. Please confirm dates on the program's page.
 LOCATION:Trail Creek Ranch\, Wilson
 URL:https://jhskiclub.org/programs/development-team
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jhlax-indoor-youth-1208@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Winter Indoor Games\, youth night (Jackson Hole Lacrosse Club)
@@ -81,7 +81,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jhlax-indoor-hs-1215@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Winter Indoor Games\, high school night (Jackson Hole Lacrosse Club
@@ -98,23 +98,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jhsc-rockchuck@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Starts: Rockchuck Racers (Jackson Hole Ski and Snowboard Club)
 DESCRIPTION:Runs Jan. 2 through Mar. 13.\nSaturdays\, 9:00 AM–2:00 PM\nAg
  es 6–11.\nCost: $1\,650.\nThe page does not give a registration deadline
  . A payment plan and need-based scholarships are available.\nSign-up: Onli
- ne.\nThis program takes One22 YES scholarships.\nDetails and sign-up: http
- s://jhski.skiclubpro.team/registration/321/start\nFrom jacksonholecalendar
- .com/kids. Please confirm dates on the program's page.
+ ne.\nThis program takes One22 YES scholarships.\nThis provider offers its 
+ own financial aid.\nDetails and sign-up: https://jhski.skiclubpro.team/reg
+ istration/321/start\nFrom jacksonholecalendar.com/kids. Please confirm dat
+ es on the program's page.
 LOCATION:Snow King Mountain
 URL:https://jhskiclub.org/program/alpine/rockchuck-racers
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dw-spring@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Spring 2027 dance classes begin (Dancers' Workshop)
@@ -129,7 +130,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:prec-kidsclub2@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: Kids Club afterschool program\, Session 2 (Teton County/Jac
@@ -150,38 +151,39 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-study@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: Study Sphere (Radical Minds Academy)
 DESCRIPTION:Runs Jan. 4 through Mar. 17.\nMondays and/or Wednesdays\, 4:30
  –5:30 PM\nGrades 4–8.\nCost: $387 for Mondays\, $473 for Wednesdays.\n
- Sign-up: Online.\nDetails and sign-up: https://www.radicalmindsacademy.org
- /after-school-winter\nFrom jacksonholecalendar.com/kids. Please confirm da
- tes on the program's page.
+ Sign-up: Online.\nThis provider offers its own financial aid.\nDetails and
+  sign-up: https://www.radicalmindsacademy.org/after-school-winter\nFrom ja
+ cksonholecalendar.com/kids. Please confirm dates on the program's page.
 LOCATION:62 S. Redmond St.\, Jackson
 URL:https://www.radicalmindsacademy.org/after-school-winter
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-homeschool-robotics@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: Robotics for Homeschoolers (Radical Minds Academy)
 DESCRIPTION:Runs Jan. 4 through Mar. 15.\nMondays\, 2:00–3:30 PM\nGrades 
  K–8.\nCost: $220 (free for RadAcad members).\nYounger students use LEGO 
  SPIKE Essential\, and older students use LEGO SPIKE Prime. Any experience 
- level is welcome.\nSign-up: Online.\nDetails and sign-up: https://www.radi
- calmindsacademy.org/daytime-clubs\nFrom jacksonholecalendar.com/kids. Plea
- se confirm dates on the program's page.
+ level is welcome.\nSign-up: Online.\nThis provider offers its own financia
+ l aid.\nDetails and sign-up: https://www.radicalmindsacademy.org/daytime-c
+ lubs\nFrom jacksonholecalendar.com/kids. Please confirm dates on the progr
+ am's page.
 LOCATION:62 S. Redmond St.\, Jackson
 URL:https://www.radicalmindsacademy.org/daytime-clubs
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aa-mon-under-the-sea-k2@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: After School Art: Under the Sea (Art Association of Jackson
@@ -198,7 +200,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aa-mon-3d-sculpture-k2@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: After School Art: 3D Sculpture (Art Association of Jackson 
@@ -215,7 +217,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aa-mon-maps-mazes-and-puzzles-35@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: After School Art: Maps\, Mazes and Puzzles (Art Association
@@ -232,7 +234,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aa-mon-wheel-throwing-612@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: After School Art: Wheel Throwing (Art Association of Jackso
@@ -249,127 +251,135 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tms-adventures-in-sound-12-winter@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: Adventures in Sound\, winter session (Teton Music School)
 DESCRIPTION:Runs Jan. 4 through Feb. 27.\nWednesdays\nGrades 1–2.\nCost: 
  $225.\nThe dates and price come from the Expanded Learning Collective dire
  ctory. Class times are not listed there\, so check with the school.\nSign-
- up: Online.\nThis program takes One22 YES scholarships.\nDetails and sign-
- up: https://www.tetonmusicschool.org/register\nFrom jacksonholecalendar.co
- m/kids. Please confirm dates on the program's page.
+ up: Online.\nThis program takes One22 YES scholarships.\nThis provider off
+ ers its own financial aid.\nDetails and sign-up: https://www.tetonmusicsch
+ ool.org/register\nFrom jacksonholecalendar.com/kids. Please confirm dates 
+ on the program's page.
 URL:https://www.tetonmusicschool.org/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tms-bluegrass-junior-jam-35-winter@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: Bluegrass Junior Jam\, winter session (Teton Music School)
 DESCRIPTION:Runs Jan. 4 through Feb. 27.\nMondays\nGrades 3–5.\nCost: $22
  5.\nThe dates and price come from the Expanded Learning Collective directo
  ry. Class times are not listed there\, so check with the school.\nSign-up:
-  Online.\nThis program takes One22 YES scholarships.\nDetails and sign-up:
-  https://www.tetonmusicschool.org/register\nFrom jacksonholecalendar.com/k
- ids. Please confirm dates on the program's page.
+  Online.\nThis program takes One22 YES scholarships.\nThis provider offers
+  its own financial aid.\nDetails and sign-up: https://www.tetonmusicschool
+ .org/register\nFrom jacksonholecalendar.com/kids. Please confirm dates on 
+ the program's page.
 URL:https://www.tetonmusicschool.org/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tms-youth-choir-35-winter@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: Youth Choir\, winter session (Teton Music School)
 DESCRIPTION:Runs Jan. 4 through Feb. 27.\nWednesdays\nGrades 3–5.\nCost: 
  $295.\nThe dates and price come from the Expanded Learning Collective dire
  ctory. Class times are not listed there\, so check with the school.\nSign-
- up: Online.\nThis program takes One22 YES scholarships.\nDetails and sign-
- up: https://www.tetonmusicschool.org/register\nFrom jacksonholecalendar.co
- m/kids. Please confirm dates on the program's page.
+ up: Online.\nThis program takes One22 YES scholarships.\nThis provider off
+ ers its own financial aid.\nDetails and sign-up: https://www.tetonmusicsch
+ ool.org/register\nFrom jacksonholecalendar.com/kids. Please confirm dates 
+ on the program's page.
 URL:https://www.tetonmusicschool.org/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tms-group-uke-35-winter@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: Group Uke\, winter session (Teton Music School)
 DESCRIPTION:Runs Jan. 4 through Feb. 27.\nThursdays\nGrades 3–5.\nCost: $
  285.\nThe dates and price come from the Expanded Learning Collective direc
  tory. Class times are not listed there\, so check with the school.\nSign-u
- p: Online.\nThis program takes One22 YES scholarships.\nDetails and sign-u
- p: https://www.tetonmusicschool.org/register\nFrom jacksonholecalendar.com
- /kids. Please confirm dates on the program's page.
+ p: Online.\nThis program takes One22 YES scholarships.\nThis provider offe
+ rs its own financial aid.\nDetails and sign-up: https://www.tetonmusicscho
+ ol.org/register\nFrom jacksonholecalendar.com/kids. Please confirm dates o
+ n the program's page.
 URL:https://www.tetonmusicschool.org/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tms-group-uke-12-winter@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: Group Uke\, winter session (Teton Music School)
 DESCRIPTION:Runs Jan. 4 through Feb. 27.\nThursdays\nGrades 1–2.\nCost: $
  285.\nThe dates and price come from the Expanded Learning Collective direc
  tory. Class times are not listed there\, so check with the school.\nSign-u
- p: Online.\nThis program takes One22 YES scholarships.\nDetails and sign-u
- p: https://www.tetonmusicschool.org/register\nFrom jacksonholecalendar.com
- /kids. Please confirm dates on the program's page.
+ p: Online.\nThis program takes One22 YES scholarships.\nThis provider offe
+ rs its own financial aid.\nDetails and sign-up: https://www.tetonmusicscho
+ ol.org/register\nFrom jacksonholecalendar.com/kids. Please confirm dates o
+ n the program's page.
 URL:https://www.tetonmusicschool.org/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tms-bucket-band-35-winter@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: Bucket Band\, winter session (Teton Music School)
 DESCRIPTION:Runs Jan. 4 through Feb. 27.\nWednesdays\nGrades 3–5.\nCost: 
  $285.\nThe dates and price come from the Expanded Learning Collective dire
  ctory. Class times are not listed there\, so check with the school.\nSign-
- up: Online.\nThis program takes One22 YES scholarships.\nDetails and sign-
- up: https://www.tetonmusicschool.org/register\nFrom jacksonholecalendar.co
- m/kids. Please confirm dates on the program's page.
+ up: Online.\nThis program takes One22 YES scholarships.\nThis provider off
+ ers its own financial aid.\nDetails and sign-up: https://www.tetonmusicsch
+ ool.org/register\nFrom jacksonholecalendar.com/kids. Please confirm dates 
+ on the program's page.
 URL:https://www.tetonmusicschool.org/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tms-rock-band-prep-35-winter@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: Rock Band Prep\, winter session (Teton Music School)
 DESCRIPTION:Runs Jan. 4 through Feb. 27.\nTuesdays\nGrades 3–5.\nCost: $2
  95.\nThe dates and price come from the Expanded Learning Collective direct
  ory. Class times are not listed there\, so check with the school.\nSign-up
- : Online.\nThis program takes One22 YES scholarships.\nDetails and sign-up
- : https://www.tetonmusicschool.org/register\nFrom jacksonholecalendar.com/
- kids. Please confirm dates on the program's page.
+ : Online.\nThis program takes One22 YES scholarships.\nThis provider offer
+ s its own financial aid.\nDetails and sign-up: https://www.tetonmusicschoo
+ l.org/register\nFrom jacksonholecalendar.com/kids. Please confirm dates on
+  the program's page.
 URL:https://www.tetonmusicschool.org/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tms-rock-bands-program-612-winter@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: Rock Bands Program\, winter session (Teton Music School)
 DESCRIPTION:Runs Jan. 4 through Feb. 27.\nTuesdays\nGrades 6–12.\nCost: $
  495.\nThe dates and price come from the Expanded Learning Collective direc
  tory. Class times are not listed there\, so check with the school.\nSign-u
- p: Online.\nThis program takes One22 YES scholarships.\nDetails and sign-u
- p: https://www.tetonmusicschool.org/register\nFrom jacksonholecalendar.com
- /kids. Please confirm dates on the program's page.
+ p: Online.\nThis program takes One22 YES scholarships.\nThis provider offe
+ rs its own financial aid.\nDetails and sign-up: https://www.tetonmusicscho
+ ol.org/register\nFrom jacksonholecalendar.com/kids. Please confirm dates o
+ n the program's page.
 URL:https://www.tetonmusicschool.org/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jhsc-lollipopper@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: Nordic Lollipopper Team (Jackson Hole Ski and Snowboard Clu
@@ -378,16 +388,17 @@ DESCRIPTION:Runs Jan. 4 through Mar. 17.\nOne day a week\, 3:45–5:15 PM.
  Families choose Monday\, Tuesday\, or Wednesday at registration.\nGrades K
  –1.\nCost: $560\, plus a $50 trail pass.\nAn equipment lease is availabl
  e for $140. Need-based scholarships are available.\nSign-up: Online.\nThis
-  program takes One22 YES scholarships.\nDetails and sign-up: https://jhski
- .skiclubpro.team/registration\nFrom jacksonholecalendar.com/kids. Please c
- onfirm dates on the program's page.
+  program takes One22 YES scholarships.\nThis provider offers its own finan
+ cial aid.\nDetails and sign-up: https://jhski.skiclubpro.team/registration
+ \nFrom jacksonholecalendar.com/kids. Please confirm dates on the program's
+  page.
 LOCATION:Trail Creek Nordic Center\, Wilson
 URL:https://jhskiclub.org/programs/lollipopper-team
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jhsc-teewinot@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: Nordic Teewinot Team (Jackson Hole Ski and Snowboard Club)
@@ -395,16 +406,17 @@ DESCRIPTION:Runs Jan. 4 through Mar. 18.\nMondays and Wednesdays\, or Tuesd
  ays and Thursdays\, 3:45–5:15 PM\nGrades 2–3 (recommended).\nCost: $92
  5\, plus a $50 trail pass and a work deposit.\nThe page does not give a re
  gistration deadline. Need-based scholarships are available.\nSign-up: Onli
- ne.\nThis program takes One22 YES scholarships.\nDetails and sign-up: http
- s://jhski.skiclubpro.team/registration/290/start\nFrom jacksonholecalendar
- .com/kids. Please confirm dates on the program's page.
+ ne.\nThis program takes One22 YES scholarships.\nThis provider offers its 
+ own financial aid.\nDetails and sign-up: https://jhski.skiclubpro.team/reg
+ istration/290/start\nFrom jacksonholecalendar.com/kids. Please confirm dat
+ es on the program's page.
 LOCATION:Trail Creek Ranch\, Wilson
 URL:https://jhskiclub.org/programs/teewinot-team
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-day-english@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: Daytime English class (Radical Minds Academy)
@@ -413,16 +425,16 @@ DESCRIPTION:Runs Jan. 4 through Jun. 14.\nMondays and Wednesdays\, 8:30–1
  nRadAcad membership is required. Paying for the semester by January 1 take
  s 5% off\, and the Wyoming ESA is accepted. There are no classes on Januar
  y 18\, February 15\, or May 31\, or during spring break.\nSign-up: Members
- hip required.\nDetails and sign-up: https://www.radicalmindsacademy.org/da
- ytime-spring\nFrom jacksonholecalendar.com/kids. Please confirm dates on t
- he program's page.
+ hip required.\nThis provider offers its own financial aid.\nDetails and si
+ gn-up: https://www.radicalmindsacademy.org/daytime-spring\nFrom jacksonhol
+ ecalendar.com/kids. Please confirm dates on the program's page.
 LOCATION:62 S. Redmond St.\, Jackson
 URL:https://www.radicalmindsacademy.org/daytime-spring
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-day-science@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: Daytime Science: Exploring a Multidimensional World (Radica
@@ -432,16 +444,16 @@ DESCRIPTION:Runs Jan. 4 through Jun. 14.\nMondays and Wednesdays\, 10:15–
  \nRadAcad membership is required. Paying for the semester by January 1 tak
  es 5% off\, and the Wyoming ESA is accepted. There are no classes on Janua
  ry 18\, February 15\, or May 31\, or during spring break.\nSign-up: Member
- ship required.\nDetails and sign-up: https://www.radicalmindsacademy.org/d
- aytime-spring\nFrom jacksonholecalendar.com/kids. Please confirm dates on 
- the program's page.
+ ship required.\nThis provider offers its own financial aid.\nDetails and s
+ ign-up: https://www.radicalmindsacademy.org/daytime-spring\nFrom jacksonho
+ lecalendar.com/kids. Please confirm dates on the program's page.
 LOCATION:62 S. Redmond St.\, Jackson
 URL:https://www.radicalmindsacademy.org/daytime-spring
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-day-spanish@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: Daytime Differentiated Spanish class (Radical Minds Academy
@@ -452,16 +464,16 @@ DESCRIPTION:Runs Jan. 4 through Jun. 14.\nMondays and Wednesdays. The class
  membership is required. Paying for the semester by January 1 takes 5% off\
  , and the Wyoming ESA is accepted. There are no classes on January 18\, Fe
  bruary 15\, or May 31\, or during spring break.\nSign-up: Membership requi
- red.\nDetails and sign-up: https://www.radicalmindsacademy.org/daytime-spr
- ing\nFrom jacksonholecalendar.com/kids. Please confirm dates on the progra
- m's page.
+ red.\nThis provider offers its own financial aid.\nDetails and sign-up: ht
+ tps://www.radicalmindsacademy.org/daytime-spring\nFrom jacksonholecalendar
+ .com/kids. Please confirm dates on the program's page.
 LOCATION:62 S. Redmond St.\, Jackson
 URL:https://www.radicalmindsacademy.org/daytime-spring
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-day-community@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: Community Club (Radical Minds Academy)
@@ -471,16 +483,16 @@ DESCRIPTION:Runs Jan. 4 through Jun. 14.\nMondays\, 12:30–2:00 PM\, and T
  n. RadAcad membership is required. Paying for the semester by January 1 ta
  kes 5% off\, and the Wyoming ESA is accepted. There are no classes on Janu
  ary 18\, February 15\, or May 31\, or during spring break.\nSign-up: Membe
- rship required.\nDetails and sign-up: https://www.radicalmindsacademy.org/
- daytime-spring\nFrom jacksonholecalendar.com/kids. Please confirm dates on
-  the program's page.
+ rship required.\nThis provider offers its own financial aid.\nDetails and 
+ sign-up: https://www.radicalmindsacademy.org/daytime-spring\nFrom jacksonh
+ olecalendar.com/kids. Please confirm dates on the program's page.
 LOCATION:62 S. Redmond St.\, Jackson
 URL:https://www.radicalmindsacademy.org/daytime-spring
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:prec-climb2@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Starts: Climbing Club\, Session 2 (Teton County/Jackson Parks and R
@@ -497,81 +509,86 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-spanish@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Starts: Spanish Club (Radical Minds Academy)
 DESCRIPTION:Runs Jan. 5 through Mar. 16.\nTuesdays\, 3:30–4:30 PM\nGrades
-  K–2.\nCost: $605.\nSign-up: Online.\nDetails and sign-up: https://www.r
- adicalmindsacademy.org/after-school-winter\nFrom jacksonholecalendar.com/k
- ids. Please confirm dates on the program's page.
+  K–2.\nCost: $605.\nSign-up: Online.\nThis provider offers its own finan
+ cial aid.\nDetails and sign-up: https://www.radicalmindsacademy.org/after-
+ school-winter\nFrom jacksonholecalendar.com/kids. Please confirm dates on 
+ the program's page.
 LOCATION:62 S. Redmond St.\, Jackson
 URL:https://www.radicalmindsacademy.org/after-school-winter
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-robotics-explorers@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Starts: Robotics Explorers Club (Radical Minds Academy)
 DESCRIPTION:Runs Jan. 5 through Mar. 16.\nTuesdays\, 3:30–4:30 PM\nGrades
-  K–2.\nCost: $660.\nSign-up: Online.\nDetails and sign-up: https://www.r
- adicalmindsacademy.org/after-school-winter\nFrom jacksonholecalendar.com/k
- ids. Please confirm dates on the program's page.
+  K–2.\nCost: $660.\nSign-up: Online.\nThis provider offers its own finan
+ cial aid.\nDetails and sign-up: https://www.radicalmindsacademy.org/after-
+ school-winter\nFrom jacksonholecalendar.com/kids. Please confirm dates on 
+ the program's page.
 LOCATION:62 S. Redmond St.\, Jackson
 URL:https://www.radicalmindsacademy.org/after-school-winter
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-money@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Starts: Money Matters! Club (Radical Minds Academy)
 DESCRIPTION:Runs Jan. 5 through Mar. 16.\nTuesdays\, 4:30–5:30 PM\nGrades
-  6–8.\nCost: $583.\nSign-up: Online.\nDetails and sign-up: https://www.r
- adicalmindsacademy.org/after-school-winter\nFrom jacksonholecalendar.com/k
- ids. Please confirm dates on the program's page.
+  6–8.\nCost: $583.\nSign-up: Online.\nThis provider offers its own finan
+ cial aid.\nDetails and sign-up: https://www.radicalmindsacademy.org/after-
+ school-winter\nFrom jacksonholecalendar.com/kids. Please confirm dates on 
+ the program's page.
 LOCATION:62 S. Redmond St.\, Jackson
 URL:https://www.radicalmindsacademy.org/after-school-winter
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-act-am@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Starts: ACT Comprehensive Prep (7:30 AM section) (Radical Minds Aca
  demy)
 DESCRIPTION:Runs Jan. 5 through Mar. 9.\nTuesdays\, 7:30–8:30 AM\nGrades 
  10–12.\nCost: $1\,560.\nThis course has two sections\, and this is one o
- f them.\nSign-up: Online.\nDetails and sign-up: https://www.radicalmindsac
- ademy.org/after-school-winter\nFrom jacksonholecalendar.com/kids. Please c
- onfirm dates on the program's page.
+ f them.\nSign-up: Online.\nThis provider offers its own financial aid.\nDe
+ tails and sign-up: https://www.radicalmindsacademy.org/after-school-winter
+ \nFrom jacksonholecalendar.com/kids. Please confirm dates on the program's
+  page.
 LOCATION:62 S. Redmond St.\, Jackson
 URL:https://www.radicalmindsacademy.org/after-school-winter
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-act-pm@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Starts: ACT Comprehensive Prep (5:00 PM section) (Radical Minds Aca
  demy)
 DESCRIPTION:Runs Jan. 5 through Mar. 9.\nTuesdays\, 5:00–6:00 PM\nGrades 
  10–12.\nCost: $1\,560.\nThis course has two sections\, and this is one o
- f them.\nSign-up: Online.\nDetails and sign-up: https://www.radicalmindsac
- ademy.org/after-school-winter\nFrom jacksonholecalendar.com/kids. Please c
- onfirm dates on the program's page.
+ f them.\nSign-up: Online.\nThis provider offers its own financial aid.\nDe
+ tails and sign-up: https://www.radicalmindsacademy.org/after-school-winter
+ \nFrom jacksonholecalendar.com/kids. Please confirm dates on the program's
+  page.
 LOCATION:62 S. Redmond St.\, Jackson
 URL:https://www.radicalmindsacademy.org/after-school-winter
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aa-tue-handbuilding-projects-k2@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Starts: After School Art: Handbuilding Projects (Art Association of
@@ -588,7 +605,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aa-tue-sculpture-35@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Starts: After School Art: Sculpture (Art Association of Jackson Hol
@@ -605,7 +622,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aa-tue-art-around-the-world-35@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Starts: After School Art: Art Around the World (Art Association of 
@@ -622,7 +639,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aa-tue-build-a-portfolio-612@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Starts: After School Art: Build a Portfolio (Art Association of Jac
@@ -639,7 +656,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-day-math@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Starts: Daytime Mastery Math (Radical Minds Academy)
@@ -648,16 +665,16 @@ DESCRIPTION:Runs Jan. 5 through Jun. 15.\nTuesdays and Thursdays\, 10:15–
  \nRadAcad membership is required. Paying for the semester by January 1 tak
  es 5% off\, and the Wyoming ESA is accepted. There are no classes on Janua
  ry 18\, February 15\, or May 31\, or during spring break.\nSign-up: Member
- ship required.\nDetails and sign-up: https://www.radicalmindsacademy.org/d
- aytime-spring\nFrom jacksonholecalendar.com/kids. Please confirm dates on 
- the program's page.
+ ship required.\nThis provider offers its own financial aid.\nDetails and s
+ ign-up: https://www.radicalmindsacademy.org/daytime-spring\nFrom jacksonho
+ lecalendar.com/kids. Please confirm dates on the program's page.
 LOCATION:62 S. Redmond St.\, Jackson
 URL:https://www.radicalmindsacademy.org/daytime-spring
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-day-pe@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Starts: Daytime PE class (Radical Minds Academy)
@@ -666,60 +683,63 @@ DESCRIPTION:Runs Jan. 5 through Jun. 15.\nTuesdays and Thursdays\, 12:30–
  nRadAcad membership is required. Paying for the semester by January 1 take
  s 5% off\, and the Wyoming ESA is accepted. There are no classes on Januar
  y 18\, February 15\, or May 31\, or during spring break.\nSign-up: Members
- hip required.\nDetails and sign-up: https://www.radicalmindsacademy.org/da
- ytime-spring\nFrom jacksonholecalendar.com/kids. Please confirm dates on t
- he program's page.
+ hip required.\nThis provider offers its own financial aid.\nDetails and si
+ gn-up: https://www.radicalmindsacademy.org/daytime-spring\nFrom jacksonhol
+ ecalendar.com/kids. Please confirm dates on the program's page.
 LOCATION:62 S. Redmond St.\, Jackson
 URL:https://www.radicalmindsacademy.org/daytime-spring
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-brain@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Starts: Brain Games Club (Radical Minds Academy)
 DESCRIPTION:Runs Jan. 6 through Mar. 17.\nWednesdays\, 3:30–4:30 PM\nGrad
- es K–5.\nCost: $440.\nSign-up: Online.\nDetails and sign-up: https://www
- .radicalmindsacademy.org/after-school-winter\nFrom jacksonholecalendar.com
- /kids. Please confirm dates on the program's page.
+ es K–5.\nCost: $440.\nSign-up: Online.\nThis provider offers its own fin
+ ancial aid.\nDetails and sign-up: https://www.radicalmindsacademy.org/afte
+ r-school-winter\nFrom jacksonholecalendar.com/kids. Please confirm dates o
+ n the program's page.
 LOCATION:62 S. Redmond St.\, Jackson
 URL:https://www.radicalmindsacademy.org/after-school-winter
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-sat-215@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Starts: SAT Prep Comprehensive (2:15 PM section) (Radical Minds Aca
  demy)
 DESCRIPTION:Runs Jan. 6 through Mar. 3.\nWednesdays\, 2:15–3:15 PM\nGrade
  s 10–12.\nCost: $1\,404.\nThis course has two sections\, and this is one
-  of them.\nSign-up: Online.\nDetails and sign-up: https://www.radicalminds
- academy.org/after-school-winter\nFrom jacksonholecalendar.com/kids. Please
-  confirm dates on the program's page.
+  of them.\nSign-up: Online.\nThis provider offers its own financial aid.\n
+ Details and sign-up: https://www.radicalmindsacademy.org/after-school-wint
+ er\nFrom jacksonholecalendar.com/kids. Please confirm dates on the program
+ 's page.
 URL:https://www.radicalmindsacademy.org/after-school-winter
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-sat-500@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Starts: SAT Prep Comprehensive (5:00 PM section) (Radical Minds Aca
  demy)
 DESCRIPTION:Runs Jan. 6 through Mar. 3.\nWednesdays\, 5:00–6:00 PM\nGrade
  s 10–12.\nCost: $1\,404.\nThis course has two sections\, and this is one
-  of them.\nSign-up: Online.\nDetails and sign-up: https://www.radicalminds
- academy.org/after-school-winter\nFrom jacksonholecalendar.com/kids. Please
-  confirm dates on the program's page.
+  of them.\nSign-up: Online.\nThis provider offers its own financial aid.\n
+ Details and sign-up: https://www.radicalmindsacademy.org/after-school-wint
+ er\nFrom jacksonholecalendar.com/kids. Please confirm dates on the program
+ 's page.
 URL:https://www.radicalmindsacademy.org/after-school-winter
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jhmr-9week@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Starts: Kids Ranch seasonal ski and snowboard programs\, 9-Week Ses
@@ -739,7 +759,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aa-wed-stamps-and-patterns-k2@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Starts: After School Art: Stamps and Patterns (Art Association of J
@@ -756,7 +776,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aa-wed-nature-and-animals-k2@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Starts: After School Art: Nature and Animals (Art Association of Ja
@@ -773,7 +793,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aa-wed-elements-of-art-35@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Starts: After School Art: Elements of Art (Art Association of Jacks
@@ -790,7 +810,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aa-wed-wheel-throwing-35@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Starts: After School Art: Wheel Throwing (Art Association of Jackso
@@ -807,21 +827,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-robotics-innovators@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Starts: Robotics Innovators Club (Radical Minds Academy)
 DESCRIPTION:Runs Jan. 7 through Mar. 18.\nThursdays\, 3:30–4:30 PM\nGrade
- s K–2.\nCost: $660.\nSign-up: Online.\nDetails and sign-up: https://www.
- radicalmindsacademy.org/after-school-winter\nFrom jacksonholecalendar.com/
- kids. Please confirm dates on the program's page.
+ s K–2.\nCost: $660.\nSign-up: Online.\nThis provider offers its own fina
+ ncial aid.\nDetails and sign-up: https://www.radicalmindsacademy.org/after
+ -school-winter\nFrom jacksonholecalendar.com/kids. Please confirm dates on
+  the program's page.
 LOCATION:62 S. Redmond St.\, Jackson
 URL:https://www.radicalmindsacademy.org/after-school-winter
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aa-thu-clay-creations-prek@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Starts: After School Art: Clay Creations! (Art Association of Jacks
@@ -838,7 +859,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aa-thu-handbuilding-projects-k2@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Starts: After School Art: Handbuilding Projects (Art Association of
@@ -855,7 +876,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aa-thu-dinosaurs-k2@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Starts: After School Art: Dinosaurs! (Art Association of Jackson Ho
@@ -872,7 +893,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aa-thu-beyond-the-canvas-35@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Starts: After School Art: Beyond the Canvas (Art Association of Jac
@@ -889,7 +910,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aa-thu-the-studio-lab-35@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Starts: After School Art: The Studio Lab (Art Association of Jackso
@@ -906,7 +927,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tlc-winter-clubs@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Starts: Winter 2027 Afterschool Clubs (Teton Literacy Center)
@@ -922,7 +943,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:musicland-winter@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Starts: Winter Suzuki violin\, piano\, and cello classes (MusicLand
@@ -931,15 +952,16 @@ DESCRIPTION:Runs Jan. 11 through Mar. 19.\nPrivate and group lessons meet w
  eekly.\nAges 4–18.\nFamilies must set up an observation before they regi
  ster. Call 307-690-0974 or email michelle@musiclandjh.org. Scholarships ar
  e available.\nSign-up: Call or email first.\nThis program takes One22 YES 
- scholarships.\nDetails and sign-up: https://www.musiclandjh.org\nFrom jack
- sonholecalendar.com/kids. Please confirm dates on the program's page.
+ scholarships.\nThis provider offers its own financial aid.\nDetails and si
+ gn-up: https://www.musiclandjh.org\nFrom jacksonholecalendar.com/kids. Ple
+ ase confirm dates on the program's page.
 LOCATION:Center for the Arts studios
 URL:https://www.musiclandjh.org
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tlc-spark@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Starts: Middle School SPARK clubs\, Winter 2027 (Teton Literacy Cen
@@ -957,7 +979,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tlc-hs@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Starts: High School College and Career Groups\, Winter 2027 (Teton 
@@ -973,7 +995,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jhyb-winter@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Starts: Winter Skills 2027 basketball clinic (Jackson Hole Youth Ba
@@ -982,15 +1004,16 @@ DESCRIPTION:Runs Jan. 12 through Feb. 18.\nTuesdays and Thursdays. Grades 1
  –2 meet 3:45–4:45 PM\, and grades 3–5 meet 4:50–5:50 PM.\nGrades 1
  –5.\nCost: $105.\nThe registration deadline is January 8. Financial assi
  stance is available.\nSign-up: Online.\nThis program takes One22 YES schol
- arships.\nDetails and sign-up: https://www.jhyb.org/clinics\nFrom jacksonh
- olecalendar.com/kids. Please confirm dates on the program's page.
+ arships.\nThis provider offers its own financial aid.\nDetails and sign-up
+ : https://www.jhyb.org/clinics\nFrom jacksonholecalendar.com/kids. Please 
+ confirm dates on the program's page.
 LOCATION:Recreation Center gym
 URL:https://www.jhyb.org/clinics
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jhcm-wed@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Starts: Wednesday Afterschool: Enchanted Earth (Jackson Hole Childr
@@ -1007,7 +1030,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jhyb-wilson@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Starts: Wilson Winter Skills 2027 basketball clinic (Jackson Hole Y
@@ -1015,16 +1038,17 @@ SUMMARY:Starts: Wilson Winter Skills 2027 basketball clinic (Jackson Hole Y
 DESCRIPTION:Runs Jan. 13 through Mar. 17.\nWednesdays. Grades 1–2 meet 3:
  15–4:15 PM\, and grades 3–5 meet 4:20–5:20 PM.\nGrades 1–5.\nCost:
   $90.\nThe registration deadline is January 8. Financial assistance is ava
- ilable.\nSign-up: Online.\nThis program takes One22 YES scholarships.\nDet
- ails and sign-up: https://www.jhyb.org/clinics\nFrom jacksonholecalendar.c
- om/kids. Please confirm dates on the program's page.
+ ilable.\nSign-up: Online.\nThis program takes One22 YES scholarships.\nThi
+ s provider offers its own financial aid.\nDetails and sign-up: https://www
+ .jhyb.org/clinics\nFrom jacksonholecalendar.com/kids. Please confirm dates
+  on the program's page.
 LOCATION:Wilson School gym
 URL:https://www.jhyb.org/clinics
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jhcm-thu@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Starts: Thursday Afterschool: Enchanted Earth (Jackson Hole Childre
@@ -1041,127 +1065,135 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tms-adventures-in-sound-12-spring@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Starts: Adventures in Sound\, spring session (Teton Music School)
 DESCRIPTION:Runs Mar. 1 through May. 29.\nWednesdays\nGrades 1–2.\nCost: 
  $415.\nThe dates and price come from the Expanded Learning Collective dire
  ctory. Class times are not listed there\, so check with the school.\nSign-
- up: Online.\nThis program takes One22 YES scholarships.\nDetails and sign-
- up: https://www.tetonmusicschool.org/register\nFrom jacksonholecalendar.co
- m/kids. Please confirm dates on the program's page.
+ up: Online.\nThis program takes One22 YES scholarships.\nThis provider off
+ ers its own financial aid.\nDetails and sign-up: https://www.tetonmusicsch
+ ool.org/register\nFrom jacksonholecalendar.com/kids. Please confirm dates 
+ on the program's page.
 URL:https://www.tetonmusicschool.org/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tms-bluegrass-junior-jam-35-spring@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Starts: Bluegrass Junior Jam\, spring session (Teton Music School)
 DESCRIPTION:Runs Mar. 1 through May. 29.\nMondays\nGrades 3–5.\nCost: $41
  5.\nThe dates and price come from the Expanded Learning Collective directo
  ry. Class times are not listed there\, so check with the school.\nSign-up:
-  Online.\nThis program takes One22 YES scholarships.\nDetails and sign-up:
-  https://www.tetonmusicschool.org/register\nFrom jacksonholecalendar.com/k
- ids. Please confirm dates on the program's page.
+  Online.\nThis program takes One22 YES scholarships.\nThis provider offers
+  its own financial aid.\nDetails and sign-up: https://www.tetonmusicschool
+ .org/register\nFrom jacksonholecalendar.com/kids. Please confirm dates on 
+ the program's page.
 URL:https://www.tetonmusicschool.org/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tms-youth-choir-35-spring@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Starts: Youth Choir\, spring session (Teton Music School)
 DESCRIPTION:Runs Mar. 1 through May. 29.\nWednesdays\nGrades 3–5.\nCost: 
  $415.\nThe dates and price come from the Expanded Learning Collective dire
  ctory. Class times are not listed there\, so check with the school.\nSign-
- up: Online.\nThis program takes One22 YES scholarships.\nDetails and sign-
- up: https://www.tetonmusicschool.org/register\nFrom jacksonholecalendar.co
- m/kids. Please confirm dates on the program's page.
+ up: Online.\nThis program takes One22 YES scholarships.\nThis provider off
+ ers its own financial aid.\nDetails and sign-up: https://www.tetonmusicsch
+ ool.org/register\nFrom jacksonholecalendar.com/kids. Please confirm dates 
+ on the program's page.
 URL:https://www.tetonmusicschool.org/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tms-group-uke-35-spring@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Starts: Group Uke\, spring session (Teton Music School)
 DESCRIPTION:Runs Mar. 1 through May. 29.\nThursdays\nGrades 3–5.\nCost: $
  385.\nThe dates and price come from the Expanded Learning Collective direc
  tory. Class times are not listed there\, so check with the school.\nSign-u
- p: Online.\nThis program takes One22 YES scholarships.\nDetails and sign-u
- p: https://www.tetonmusicschool.org/register\nFrom jacksonholecalendar.com
- /kids. Please confirm dates on the program's page.
+ p: Online.\nThis program takes One22 YES scholarships.\nThis provider offe
+ rs its own financial aid.\nDetails and sign-up: https://www.tetonmusicscho
+ ol.org/register\nFrom jacksonholecalendar.com/kids. Please confirm dates o
+ n the program's page.
 URL:https://www.tetonmusicschool.org/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tms-group-uke-12-spring@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Starts: Group Uke\, spring session (Teton Music School)
 DESCRIPTION:Runs Mar. 1 through May. 29.\nThursdays\nGrades 1–2.\nCost: $
  385.\nThe dates and price come from the Expanded Learning Collective direc
  tory. Class times are not listed there\, so check with the school.\nSign-u
- p: Online.\nThis program takes One22 YES scholarships.\nDetails and sign-u
- p: https://www.tetonmusicschool.org/register\nFrom jacksonholecalendar.com
- /kids. Please confirm dates on the program's page.
+ p: Online.\nThis program takes One22 YES scholarships.\nThis provider offe
+ rs its own financial aid.\nDetails and sign-up: https://www.tetonmusicscho
+ ol.org/register\nFrom jacksonholecalendar.com/kids. Please confirm dates o
+ n the program's page.
 URL:https://www.tetonmusicschool.org/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tms-bucket-band-35-spring@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Starts: Bucket Band\, spring session (Teton Music School)
 DESCRIPTION:Runs Mar. 1 through May. 29.\nWednesdays\nGrades 3–5.\nCost: 
  $385.\nThe dates and price come from the Expanded Learning Collective dire
  ctory. Class times are not listed there\, so check with the school.\nSign-
- up: Online.\nThis program takes One22 YES scholarships.\nDetails and sign-
- up: https://www.tetonmusicschool.org/register\nFrom jacksonholecalendar.co
- m/kids. Please confirm dates on the program's page.
+ up: Online.\nThis program takes One22 YES scholarships.\nThis provider off
+ ers its own financial aid.\nDetails and sign-up: https://www.tetonmusicsch
+ ool.org/register\nFrom jacksonholecalendar.com/kids. Please confirm dates 
+ on the program's page.
 URL:https://www.tetonmusicschool.org/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tms-rock-band-prep-35-spring@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Starts: Rock Band Prep\, spring session (Teton Music School)
 DESCRIPTION:Runs Mar. 1 through May. 29.\nTuesdays\nGrades 3–5.\nCost: $4
  15.\nThe dates and price come from the Expanded Learning Collective direct
  ory. Class times are not listed there\, so check with the school.\nSign-up
- : Online.\nThis program takes One22 YES scholarships.\nDetails and sign-up
- : https://www.tetonmusicschool.org/register\nFrom jacksonholecalendar.com/
- kids. Please confirm dates on the program's page.
+ : Online.\nThis program takes One22 YES scholarships.\nThis provider offer
+ s its own financial aid.\nDetails and sign-up: https://www.tetonmusicschoo
+ l.org/register\nFrom jacksonholecalendar.com/kids. Please confirm dates on
+  the program's page.
 URL:https://www.tetonmusicschool.org/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tms-rock-bands-program-612-spring@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Starts: Rock Bands Program\, spring session (Teton Music School)
 DESCRIPTION:Runs Mar. 1 through May. 29.\nTuesdays\nGrades 6–12.\nCost: $
  695.\nThe dates and price come from the Expanded Learning Collective direc
  tory. Class times are not listed there\, so check with the school.\nSign-u
- p: Online.\nThis program takes One22 YES scholarships.\nDetails and sign-u
- p: https://www.tetonmusicschool.org/register\nFrom jacksonholecalendar.com
- /kids. Please confirm dates on the program's page.
+ p: Online.\nThis program takes One22 YES scholarships.\nThis provider offe
+ rs its own financial aid.\nDetails and sign-up: https://www.tetonmusicscho
+ ol.org/register\nFrom jacksonholecalendar.com/kids. Please confirm dates o
+ n the program's page.
 URL:https://www.tetonmusicschool.org/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jhmr-spring@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:Starts: Kids Ranch seasonal ski and snowboard programs\, Spring Bre
@@ -1180,7 +1212,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:prec-kidsclub3@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270406
 SUMMARY:Starts: Kids Club afterschool program\, Session 3 (Teton County/Jac
@@ -1198,21 +1230,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-study-spring@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270406
 SUMMARY:Starts: Study Sphere\, spring session (Radical Minds Academy)
 DESCRIPTION:Runs Apr. 5 through Jun. 9.\nMondays and/or Wednesdays\, 4:30
- –5:30 PM\nGrades 4–8.\nCost: $500.\nSign-up: Online.\nDetails and sign
- -up: https://www.radicalmindsacademy.org/after-school-spring\nFrom jackson
- holecalendar.com/kids. Please confirm dates on the program's page.
+ –5:30 PM\nGrades 4–8.\nCost: $500.\nSign-up: Online.\nThis provider of
+ fers its own financial aid.\nDetails and sign-up: https://www.radicalminds
+ academy.org/after-school-spring\nFrom jacksonholecalendar.com/kids. Please
+  confirm dates on the program's page.
 LOCATION:62 S. Redmond St.\, Jackson
 URL:https://www.radicalmindsacademy.org/after-school-spring
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:prec-climb3@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:Starts: Climbing Club\, Session 3 (Teton County/Jackson Parks and R
@@ -1229,49 +1262,52 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-spanish-spring@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:Starts: Spanish Club\, spring session (Radical Minds Academy)
 DESCRIPTION:Runs Apr. 6 through Jun. 8.\nTuesdays\, 3:30–4:30 PM\nGrades 
- K–2.\nCost: $550.\nSign-up: Online.\nDetails and sign-up: https://www.ra
- dicalmindsacademy.org/after-school-spring\nFrom jacksonholecalendar.com/ki
- ds. Please confirm dates on the program's page.
+ K–2.\nCost: $550.\nSign-up: Online.\nThis provider offers its own financ
+ ial aid.\nDetails and sign-up: https://www.radicalmindsacademy.org/after-s
+ chool-spring\nFrom jacksonholecalendar.com/kids. Please confirm dates on t
+ he program's page.
 LOCATION:62 S. Redmond St.\, Jackson
 URL:https://www.radicalmindsacademy.org/after-school-spring
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-robotics-explorers-spring@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:Starts: Robotics Explorers\, spring session (Radical Minds Academy)
 DESCRIPTION:Runs Apr. 6 through Jun. 8.\nTuesdays\, 3:30–4:30 PM\nGrades 
- K–2.\nCost: $600.\nSign-up: Online.\nDetails and sign-up: https://www.ra
- dicalmindsacademy.org/after-school-spring\nFrom jacksonholecalendar.com/ki
- ds. Please confirm dates on the program's page.
+ K–2.\nCost: $600.\nSign-up: Online.\nThis provider offers its own financ
+ ial aid.\nDetails and sign-up: https://www.radicalmindsacademy.org/after-s
+ chool-spring\nFrom jacksonholecalendar.com/kids. Please confirm dates on t
+ he program's page.
 LOCATION:62 S. Redmond St.\, Jackson
 URL:https://www.radicalmindsacademy.org/after-school-spring
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-math-spring@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:Starts: Problem Solved! Math Club (Radical Minds Academy)
 DESCRIPTION:Runs Apr. 6 through Jun. 8.\nTuesdays\, 4:30–5:30 PM\nGrades 
- 4–8.\nCost: $530.\nSign-up: Online.\nDetails and sign-up: https://www.ra
- dicalmindsacademy.org/after-school-spring\nFrom jacksonholecalendar.com/ki
- ds. Please confirm dates on the program's page.
+ 4–8.\nCost: $530.\nSign-up: Online.\nThis provider offers its own financ
+ ial aid.\nDetails and sign-up: https://www.radicalmindsacademy.org/after-s
+ chool-spring\nFrom jacksonholecalendar.com/kids. Please confirm dates on t
+ he program's page.
 LOCATION:62 S. Redmond St.\, Jackson
 URL:https://www.radicalmindsacademy.org/after-school-spring
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-act-spring-am@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:Starts: ACT Comprehensive Prep\, spring session (7:30 AM section) (
@@ -1279,16 +1315,16 @@ SUMMARY:Starts: ACT Comprehensive Prep\, spring session (7:30 AM section) (
 DESCRIPTION:Runs Apr. 6 through Jun. 8.\nTuesdays\, 7:30–8:30 AM\nGrades 
  10–12.\nCost: $1\,560.\nThe course prepares students for the June 12 ACT
  . This course has two sections\, and this is one of them.\nSign-up: Online
- .\nDetails and sign-up: https://www.radicalmindsacademy.org/after-school-s
- pring\nFrom jacksonholecalendar.com/kids. Please confirm dates on the prog
- ram's page.
+ .\nThis provider offers its own financial aid.\nDetails and sign-up: https
+ ://www.radicalmindsacademy.org/after-school-spring\nFrom jacksonholecalend
+ ar.com/kids. Please confirm dates on the program's page.
 LOCATION:62 S. Redmond St.\, Jackson
 URL:https://www.radicalmindsacademy.org/after-school-spring
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-act-spring-pm@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:Starts: ACT Comprehensive Prep\, spring session (5:00 PM section) (
@@ -1296,30 +1332,31 @@ SUMMARY:Starts: ACT Comprehensive Prep\, spring session (5:00 PM section) (
 DESCRIPTION:Runs Apr. 6 through Jun. 8.\nTuesdays\, 5:00–6:00 PM\nGrades 
  10–12.\nCost: $1\,560.\nThe course prepares students for the June 12 ACT
  . This course has two sections\, and this is one of them.\nSign-up: Online
- .\nDetails and sign-up: https://www.radicalmindsacademy.org/after-school-s
- pring\nFrom jacksonholecalendar.com/kids. Please confirm dates on the prog
- ram's page.
+ .\nThis provider offers its own financial aid.\nDetails and sign-up: https
+ ://www.radicalmindsacademy.org/after-school-spring\nFrom jacksonholecalend
+ ar.com/kids. Please confirm dates on the program's page.
 LOCATION:62 S. Redmond St.\, Jackson
 URL:https://www.radicalmindsacademy.org/after-school-spring
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-brain-spring@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:Starts: Brain Games Club\, spring session (Radical Minds Academy)
 DESCRIPTION:Runs Apr. 7 through Jun. 9.\nWednesdays\, 3:30–4:30 PM\nGrade
- s K–5.\nCost: $400.\nSign-up: Online.\nDetails and sign-up: https://www.
- radicalmindsacademy.org/after-school-spring\nFrom jacksonholecalendar.com/
- kids. Please confirm dates on the program's page.
+ s K–5.\nCost: $400.\nSign-up: Online.\nThis provider offers its own fina
+ ncial aid.\nDetails and sign-up: https://www.radicalmindsacademy.org/after
+ -school-spring\nFrom jacksonholecalendar.com/kids. Please confirm dates on
+  the program's page.
 LOCATION:62 S. Redmond St.\, Jackson
 URL:https://www.radicalmindsacademy.org/after-school-spring
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-sat-spring-215@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:Starts: SAT Prep Comprehensive\, spring session (2:15 PM section) (
@@ -1327,15 +1364,15 @@ SUMMARY:Starts: SAT Prep Comprehensive\, spring session (2:15 PM section) (
 DESCRIPTION:Runs Apr. 7 through Jun. 2.\nWednesdays\, 2:15–3:15 PM\nGrade
  s 10–12.\nCost: $1\,404.\nThe course prepares students for the June 5 SA
  T. This course has two sections\, and this is one of them.\nSign-up: Onlin
- e.\nDetails and sign-up: https://www.radicalmindsacademy.org/after-school-
- spring\nFrom jacksonholecalendar.com/kids. Please confirm dates on the pro
- gram's page.
+ e.\nThis provider offers its own financial aid.\nDetails and sign-up: http
+ s://www.radicalmindsacademy.org/after-school-spring\nFrom jacksonholecalen
+ dar.com/kids. Please confirm dates on the program's page.
 URL:https://www.radicalmindsacademy.org/after-school-spring
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-sat-spring-500@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:Starts: SAT Prep Comprehensive\, spring session (5:00 PM section) (
@@ -1343,37 +1380,39 @@ SUMMARY:Starts: SAT Prep Comprehensive\, spring session (5:00 PM section) (
 DESCRIPTION:Runs Apr. 7 through Jun. 2.\nWednesdays\, 5:00–6:00 PM\nGrade
  s 10–12.\nCost: $1\,404.\nThe course prepares students for the June 5 SA
  T. This course has two sections\, and this is one of them.\nSign-up: Onlin
- e.\nDetails and sign-up: https://www.radicalmindsacademy.org/after-school-
- spring\nFrom jacksonholecalendar.com/kids. Please confirm dates on the pro
- gram's page.
+ e.\nThis provider offers its own financial aid.\nDetails and sign-up: http
+ s://www.radicalmindsacademy.org/after-school-spring\nFrom jacksonholecalen
+ dar.com/kids. Please confirm dates on the program's page.
 URL:https://www.radicalmindsacademy.org/after-school-spring
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-robotics-innovators-spring@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:Starts: Robotics Innovators\, spring session (Radical Minds Academy
  )
 DESCRIPTION:Runs Apr. 8 through Jun. 10.\nThursdays\, 3:30–4:30 PM\nGrade
- s K–2.\nCost: $600.\nSign-up: Online.\nDetails and sign-up: https://www.
- radicalmindsacademy.org/after-school-spring\nFrom jacksonholecalendar.com/
- kids. Please confirm dates on the program's page.
+ s K–2.\nCost: $600.\nSign-up: Online.\nThis provider offers its own fina
+ ncial aid.\nDetails and sign-up: https://www.radicalmindsacademy.org/after
+ -school-spring\nFrom jacksonholecalendar.com/kids. Please confirm dates on
+  the program's page.
 LOCATION:62 S. Redmond St.\, Jackson
 URL:https://www.radicalmindsacademy.org/after-school-spring
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-college-app@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:Starts: College Application Course (Radical Minds Academy)
 DESCRIPTION:Runs Apr. 15 through May. 20.\nThursdays\, 5:00–6:00 PM\nCost
- : $660.\nThe page does not list grades.\nSign-up: Online.\nDetails and sig
- n-up: https://www.radicalmindsacademy.org/after-school-spring\nFrom jackso
- nholecalendar.com/kids. Please confirm dates on the program's page.
+ : $660.\nThe page does not list grades.\nSign-up: Online.\nThis provider o
+ ffers its own financial aid.\nDetails and sign-up: https://www.radicalmind
+ sacademy.org/after-school-spring\nFrom jacksonholecalendar.com/kids. Pleas
+ e confirm dates on the program's page.
 LOCATION:62 S. Redmond St.\, Jackson
 URL:https://www.radicalmindsacademy.org/after-school-spring
 TRANSP:TRANSPARENT

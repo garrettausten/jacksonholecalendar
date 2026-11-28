@@ -9,15 +9,15 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:rad-study@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: Study Sphere (Radical Minds Academy)
 DESCRIPTION:Runs Jan. 4 through Mar. 17.\nMondays and/or Wednesdays\, 4:30
  –5:30 PM\nGrades 4–8.\nCost: $387 for Mondays\, $473 for Wednesdays.\n
- Sign-up: Online.\nDetails and sign-up: https://www.radicalmindsacademy.org
- /after-school-winter\nFrom jacksonholecalendar.com/kids. Please confirm da
- tes on the program's page.
+ Sign-up: Online.\nThis provider offers its own financial aid.\nDetails and
+  sign-up: https://www.radicalmindsacademy.org/after-school-winter\nFrom ja
+ cksonholecalendar.com/kids. Please confirm dates on the program's page.
 LOCATION:62 S. Redmond St.\, Jackson
 URL:https://www.radicalmindsacademy.org/after-school-winter
 TRANSP:TRANSPARENT

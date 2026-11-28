@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:rad-act-spring-am@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:Starts: ACT Comprehensive Prep\, spring session (7:30 AM section) (
@@ -17,9 +17,9 @@ SUMMARY:Starts: ACT Comprehensive Prep\, spring session (7:30 AM section) (
 DESCRIPTION:Runs Apr. 6 through Jun. 8.\nTuesdays\, 7:30–8:30 AM\nGrades 
  10–12.\nCost: $1\,560.\nThe course prepares students for the June 12 ACT
  . This course has two sections\, and this is one of them.\nSign-up: Online
- .\nDetails and sign-up: https://www.radicalmindsacademy.org/after-school-s
- pring\nFrom jacksonholecalendar.com/kids. Please confirm dates on the prog
- ram's page.
+ .\nThis provider offers its own financial aid.\nDetails and sign-up: https
+ ://www.radicalmindsacademy.org/after-school-spring\nFrom jacksonholecalend
+ ar.com/kids. Please confirm dates on the program's page.
 LOCATION:62 S. Redmond St.\, Jackson
 URL:https://www.radicalmindsacademy.org/after-school-spring
 TRANSP:TRANSPARENT

@@ -9,14 +9,15 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:rad-robotics-explorers-spring@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:Starts: Robotics Explorers\, spring session (Radical Minds Academy)
 DESCRIPTION:Runs Apr. 6 through Jun. 8.\nTuesdays\, 3:30–4:30 PM\nGrades 
- K–2.\nCost: $600.\nSign-up: Online.\nDetails and sign-up: https://www.ra
- dicalmindsacademy.org/after-school-spring\nFrom jacksonholecalendar.com/ki
- ds. Please confirm dates on the program's page.
+ K–2.\nCost: $600.\nSign-up: Online.\nThis provider offers its own financ
+ ial aid.\nDetails and sign-up: https://www.radicalmindsacademy.org/after-s
+ chool-spring\nFrom jacksonholecalendar.com/kids. Please confirm dates on t
+ he program's page.
 LOCATION:62 S. Redmond St.\, Jackson
 URL:https://www.radicalmindsacademy.org/after-school-spring
 TRANSP:TRANSPARENT

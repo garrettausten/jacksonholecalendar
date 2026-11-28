@@ -9,14 +9,15 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:rad-study-spring@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270406
 SUMMARY:Starts: Study Sphere\, spring session (Radical Minds Academy)
 DESCRIPTION:Runs Apr. 5 through Jun. 9.\nMondays and/or Wednesdays\, 4:30
- –5:30 PM\nGrades 4–8.\nCost: $500.\nSign-up: Online.\nDetails and sign
- -up: https://www.radicalmindsacademy.org/after-school-spring\nFrom jackson
- holecalendar.com/kids. Please confirm dates on the program's page.
+ –5:30 PM\nGrades 4–8.\nCost: $500.\nSign-up: Online.\nThis provider of
+ fers its own financial aid.\nDetails and sign-up: https://www.radicalminds
+ academy.org/after-school-spring\nFrom jacksonholecalendar.com/kids. Please
+  confirm dates on the program's page.
 LOCATION:62 S. Redmond St.\, Jackson
 URL:https://www.radicalmindsacademy.org/after-school-spring
 TRANSP:TRANSPARENT

@@ -43,7 +43,7 @@ __HERO__
       </label>
       <label class="field" for="topic">Topic
         <select id="topic">
-          <option value="">Any topic</option><option>Academics</option><option>Arts</option><option>Free</option><option>Homeschool</option>
+          <option value="">Any topic</option><option>Academics</option><option>Arts</option><option>Financial aid</option><option>Free</option><option>Homeschool</option>
           <option>Music and dance</option><option>School-day care</option><option>Sports and outdoors</option><option>STEM</option><option>Test prep and college</option><option>YES scholarship</option>
         </select>
       </label>
@@ -71,6 +71,7 @@ __HERO__
   <footer>
     <p>Every listing comes from the program's own website and links back to it. Dates change, so please confirm on the program's page before you plan around one.</p>
     <p>Programs with the One22 "YES scholarship" ribbon are partners in One22's <a href="https://one22jh.org/get-help/youth-enrichment-scholarships/">Youth Enrichment Scholarships</a>. One22's page shows which seasons each partner covers and how to apply.</p>
+    <p>Programs with the gold "Financial aid" ribbon come from providers that offer their own scholarships or reduced fees. The ribbon links to the provider's page, and each provider sets its own rules and deadlines.</p>
     <p id="checked"></p>
   </footer>
 </div>
@@ -136,18 +137,18 @@ __HERO__
     if(state.q){var hay=(e.title+' '+e.provider+' '+(e.when||'')+' '+(e.note||'')+' '+(e.location||'')+' '+(e.ages||'')+' '+(e.tags||[]).join(' ')).toLowerCase(); if(hay.indexOf(state.q)<0) return false;}
     return true;
   }
-  var YES='<a class="yes" href="https://one22jh.org/get-help/youth-enrichment-scholarships/" title="This program takes One22 YES scholarships."><img src="one22_logo.png" alt="One22 Resource Center" width="54" height="20">YES scholarship</a>';
+  var YES='<a class="rb yes" href="https://one22jh.org/get-help/youth-enrichment-scholarships/" title="This program takes One22 YES scholarships."><img src="one22_logo.png" alt="One22 Resource Center" width="54" height="20">YES scholarship</a>';
   function row(e){
-    var x=d(e.start), facts=[];
+    var x=d(e.start), facts=[], nr=(e.yes?1:0)+(e.aid?1:0);
     if(e.ages) facts.push(e.ages);
     if(e.cost) facts.push(e.cost);
     if(e.at) facts.push('Opens at '+clock(e.at));
     if(e.signup) facts.push('Sign-up: '+e.signup.charAt(0).toLowerCase()+e.signup.slice(1));
     if(e.location) facts.push(e.location);
     var thru = e.end ? '<span class="thru">through<br>'+short(e.end)+'</span>' : '';
-    return '<li class="ev'+(e.yes?' has-yes':'')+'" id="'+e.id+'" data-cat="'+e.cat+'">'
+    return '<li class="ev'+(nr?' rib'+nr:'')+'" id="'+e.id+'" data-cat="'+e.cat+'">'
       +'<div class="date"><span class="dow">'+DOW[x.getDay()]+'</span><span class="day">'+x.getDate()+'</span>'+thru+'</div>'
-      +'<div class="body"><span class="kind">'+KIND[e.cat]+'</span>'+(e.yes?YES:'')+'<h3>'+esc(e.title)+'</h3>'
+      +'<div class="body"><span class="kind">'+KIND[e.cat]+'</span>'+(nr?'<div class="ribs">'+(e.yes?YES:'')+(e.aid?'<a class="rb aid" href="'+esc(e.aid_url||e.url)+'" title="This provider offers its own financial aid."><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M8 14.2 2.3 8.6a3.4 3.4 0 0 1 4.8-4.8l.9.9.9-.9a3.4 3.4 0 0 1 4.8 4.8z" fill="currentColor"/></svg>Financial aid</a>':'')+'</div>':'')+'<h3>'+esc(e.title)+'</h3>'
       +(e.cat==='noschool'?'':'<span class="prov">'+esc(e.provider)+'</span>')
       +(facts.length?'<ul class="facts">'+facts.map(function(f){return '<li>'+esc(f)+'</li>';}).join('')+'</ul>':'')
       +(e.when?'<p class="when">'+esc(e.when)+'</p>':'')

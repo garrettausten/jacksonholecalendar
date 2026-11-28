@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:jhyb-winter-deadline@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Registration deadline for Winter Skills clinics (Jackson Hole Youth
@@ -17,8 +17,9 @@ SUMMARY:Registration deadline for Winter Skills clinics (Jackson Hole Youth
 DESCRIPTION:Grades 1–5.\nThe deadline covers the Rec Center clinic and th
  e Wilson clinic. The site says registration opens soon and does not give t
  he opening date.\nSign-up: Online.\nThis program takes One22 YES scholarsh
- ips.\nDetails and sign-up: https://www.jhyb.org/clinics\nFrom jacksonholec
- alendar.com/kids. Please confirm dates on the program's page.
+ ips.\nThis provider offers its own financial aid.\nDetails and sign-up: ht
+ tps://www.jhyb.org/clinics\nFrom jacksonholecalendar.com/kids. Please conf
+ irm dates on the program's page.
 URL:https://www.jhyb.org/clinics
 TRANSP:TRANSPARENT
 END:VEVENT

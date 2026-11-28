@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:rad-day-english@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: Daytime English class (Radical Minds Academy)
@@ -18,9 +18,9 @@ DESCRIPTION:Runs Jan. 4 through Jun. 14.\nMondays and Wednesdays\, 8:30–1
  nRadAcad membership is required. Paying for the semester by January 1 take
  s 5% off\, and the Wyoming ESA is accepted. There are no classes on Januar
  y 18\, February 15\, or May 31\, or during spring break.\nSign-up: Members
- hip required.\nDetails and sign-up: https://www.radicalmindsacademy.org/da
- ytime-spring\nFrom jacksonholecalendar.com/kids. Please confirm dates on t
- he program's page.
+ hip required.\nThis provider offers its own financial aid.\nDetails and si
+ gn-up: https://www.radicalmindsacademy.org/daytime-spring\nFrom jacksonhol
+ ecalendar.com/kids. Please confirm dates on the program's page.
 LOCATION:62 S. Redmond St.\, Jackson
 URL:https://www.radicalmindsacademy.org/daytime-spring
 TRANSP:TRANSPARENT

@@ -9,14 +9,15 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:rad-money@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Starts: Money Matters! Club (Radical Minds Academy)
 DESCRIPTION:Runs Jan. 5 through Mar. 16.\nTuesdays\, 4:30–5:30 PM\nGrades
-  6–8.\nCost: $583.\nSign-up: Online.\nDetails and sign-up: https://www.r
- adicalmindsacademy.org/after-school-winter\nFrom jacksonholecalendar.com/k
- ids. Please confirm dates on the program's page.
+  6–8.\nCost: $583.\nSign-up: Online.\nThis provider offers its own finan
+ cial aid.\nDetails and sign-up: https://www.radicalmindsacademy.org/after-
+ school-winter\nFrom jacksonholecalendar.com/kids. Please confirm dates on 
+ the program's page.
 LOCATION:62 S. Redmond St.\, Jackson
 URL:https://www.radicalmindsacademy.org/after-school-winter
 TRANSP:TRANSPARENT

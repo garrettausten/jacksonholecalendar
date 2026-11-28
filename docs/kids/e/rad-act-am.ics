@@ -9,16 +9,17 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:rad-act-am@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Starts: ACT Comprehensive Prep (7:30 AM section) (Radical Minds Aca
  demy)
 DESCRIPTION:Runs Jan. 5 through Mar. 9.\nTuesdays\, 7:30–8:30 AM\nGrades 
  10–12.\nCost: $1\,560.\nThis course has two sections\, and this is one o
- f them.\nSign-up: Online.\nDetails and sign-up: https://www.radicalmindsac
- ademy.org/after-school-winter\nFrom jacksonholecalendar.com/kids. Please c
- onfirm dates on the program's page.
+ f them.\nSign-up: Online.\nThis provider offers its own financial aid.\nDe
+ tails and sign-up: https://www.radicalmindsacademy.org/after-school-winter
+ \nFrom jacksonholecalendar.com/kids. Please confirm dates on the program's
+  page.
 LOCATION:62 S. Redmond St.\, Jackson
 URL:https://www.radicalmindsacademy.org/after-school-winter
 TRANSP:TRANSPARENT

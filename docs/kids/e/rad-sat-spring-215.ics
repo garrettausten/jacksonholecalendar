@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:rad-sat-spring-215@jacksonholecalendar.com
-DTSTAMP:20261128T155911Z
+DTSTAMP:20261128T204343Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:Starts: SAT Prep Comprehensive\, spring session (2:15 PM section) (
@@ -17,9 +17,9 @@ SUMMARY:Starts: SAT Prep Comprehensive\, spring session (2:15 PM section) (
 DESCRIPTION:Runs Apr. 7 through Jun. 2.\nWednesdays\, 2:15–3:15 PM\nGrade
  s 10–12.\nCost: $1\,404.\nThe course prepares students for the June 5 SA
  T. This course has two sections\, and this is one of them.\nSign-up: Onlin
- e.\nDetails and sign-up: https://www.radicalmindsacademy.org/after-school-
- spring\nFrom jacksonholecalendar.com/kids. Please confirm dates on the pro
- gram's page.
+ e.\nThis provider offers its own financial aid.\nDetails and sign-up: http
+ s://www.radicalmindsacademy.org/after-school-spring\nFrom jacksonholecalen
+ dar.com/kids. Please confirm dates on the program's page.
 URL:https://www.radicalmindsacademy.org/after-school-spring
 TRANSP:TRANSPARENT
 END:VEVENT
