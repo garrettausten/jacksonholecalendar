@@ -41,6 +41,12 @@ __HERO__
           <option value="9">9th</option><option value="10">10th</option><option value="11">11th</option><option value="12">12th</option>
         </select>
       </label>
+      <label class="field" for="topic">Topic
+        <select id="topic">
+          <option value="">Any topic</option><option>Academics</option><option>Arts</option><option>Free</option><option>Homeschool</option>
+          <option>Music and dance</option><option>School-day care</option><option>Sports and outdoors</option><option>STEM</option><option>Test prep and college</option>
+        </select>
+      </label>
       <label class="field search" for="q"><span>Search</span>
         <input type="search" id="q" placeholder="Robotics, ski, climbing">
       </label>
@@ -65,7 +71,6 @@ __HERO__
   <footer>
     <p>Every listing comes from the program's own website and links back to it. Dates change, so please confirm on the program's page before you plan around one.</p>
     <p id="checked"></p>
-    <p>Jackson Hole Calendar is run by <a href="https://www.radicalmindsacademy.org">Radical Minds Academy</a> and Teton Tutors in Jackson, Wyoming.</p>
   </footer>
 </div>
 
@@ -122,11 +127,12 @@ __HERO__
     return '<a href="#'+e.id+'"><span class="d">'+long(e.start)+(e.at?', '+clock(e.at):'')+'</span><span class="t">'+esc(e.title)+'</span><span class="p">'+esc(e.provider)+'</span></a>';
   }).join('') : '<p class="empty">No sign-up dates are posted right now.</p>';
 
-  var state = {cats:{registration:true,club:true,camp:true,noschool:true}, grade:'', q:''};
+  var state = {cats:{registration:true,club:true,camp:true,noschool:true}, grade:'', topic:'', q:''};
   function match(e){
     if(!state.cats[e.cat]) return false;
     if(state.grade!=='' && e.gmin!=null){var g=+state.grade; if(g<e.gmin||g>e.gmax) return false;}
-    if(state.q){var hay=(e.title+' '+e.provider+' '+(e.when||'')+' '+(e.note||'')+' '+(e.location||'')+' '+(e.ages||'')).toLowerCase(); if(hay.indexOf(state.q)<0) return false;}
+    if(state.topic && (!e.tags || e.tags.indexOf(state.topic)<0)) return false;
+    if(state.q){var hay=(e.title+' '+e.provider+' '+(e.when||'')+' '+(e.note||'')+' '+(e.location||'')+' '+(e.ages||'')+' '+(e.tags||[]).join(' ')).toLowerCase(); if(hay.indexOf(state.q)<0) return false;}
     return true;
   }
   function row(e){
@@ -157,13 +163,14 @@ __HERO__
       html+=row(e);
     });
     if(cur) html+='</ul>';
-    document.getElementById('agenda').innerHTML = html || '<p class="empty">Nothing matches those filters. Try another grade, or turn a category back on.</p>';
+    document.getElementById('agenda').innerHTML = html || '<p class="empty">Nothing matches those filters. Try another grade or topic, or turn a category back on.</p>';
     document.getElementById('count').textContent = list.length===1 ? 'Showing 1 listing.' : 'Showing '+list.length+' listings.';
   }
   Array.prototype.forEach.call(document.querySelectorAll('.chip'),function(b){
     b.addEventListener('click',function(){var c=b.getAttribute('data-cat'); state.cats[c]=!state.cats[c]; b.setAttribute('aria-pressed',String(state.cats[c])); render();});
   });
   document.getElementById('grade').addEventListener('change',function(ev){state.grade=ev.target.value;render();});
+  document.getElementById('topic').addEventListener('change',function(ev){state.topic=ev.target.value;render();});
   document.getElementById('q').addEventListener('input',function(ev){state.q=ev.target.value.trim().toLowerCase();render();});
   render();
 

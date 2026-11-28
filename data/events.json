@@ -14,7 +14,11 @@
    "location": "Clubs meet at Jackson, Colter, and Munger elementary schools.",
    "note": "Placement is by lottery. Families who apply after November 29 go on the waitlist.",
    "url": "https://www.tetonliteracy.org/afterschool-clubs.html",
-   "signup": "Lottery"
+   "signup": "Lottery",
+   "tags": [
+    "Academics",
+    "Free"
+   ]
   },
   {
    "id": "prec-winterbreak-reg",
@@ -31,7 +35,10 @@
    "url": "https://tetoncountywy.gov/2816/No-School-Adventure-Days",
    "signup_url": "https://secure.rec1.com/WY/teton-county-wy/catalog",
    "signup": "First come, first served",
-   "cost": "$55 a day"
+   "cost": "$55 a day",
+   "tags": [
+    "School-day care"
+   ]
   },
   {
    "id": "tlc-winter-placement",
@@ -45,7 +52,11 @@
    "cost": "Free",
    "note": "Families need to confirm their child's spot within a few days of the email.",
    "url": "https://www.tetonliteracy.org/afterschool-clubs.html",
-   "signup": "Lottery"
+   "signup": "Lottery",
+   "tags": [
+    "Academics",
+    "Free"
+   ]
   },
   {
    "id": "prec-climb2-reg",
@@ -58,7 +69,10 @@
    "note": "Session 2 runs January 5 through February 11. The page does not list grades or price.",
    "url": "https://tetoncountywy.gov/2832/Climbing-Club",
    "signup_url": "https://secure.rec1.com/WY/teton-county-wy/catalog",
-   "signup": "First come, first served"
+   "signup": "First come, first served",
+   "tags": [
+    "Sports and outdoors"
+   ]
   },
   {
    "id": "prec-jan-reg",
@@ -75,7 +89,10 @@
    "url": "https://tetoncountywy.gov/2816/No-School-Adventure-Days",
    "signup_url": "https://secure.rec1.com/WY/teton-county-wy/catalog",
    "signup": "First come, first served",
-   "cost": "$55 a day"
+   "cost": "$55 a day",
+   "tags": [
+    "School-day care"
+   ]
   },
   {
    "id": "prec-feb-reg",
@@ -92,7 +109,10 @@
    "url": "https://tetoncountywy.gov/2816/No-School-Adventure-Days",
    "signup_url": "https://secure.rec1.com/WY/teton-county-wy/catalog",
    "signup": "First come, first served",
-   "cost": "$55 a day"
+   "cost": "$55 a day",
+   "tags": [
+    "School-day care"
+   ]
   },
   {
    "id": "tss-summer-reg",
@@ -105,7 +125,11 @@
    "gmax": 12,
    "note": "Day camps serve grades 1–7 at the Jackson Campus. Overnight camps serve grades 6–12. Camp weeks and prices are not posted yet.",
    "url": "https://www.tetonscience.org/summer-camp/",
-   "signup": "Online"
+   "signup": "Online",
+   "tags": [
+    "STEM",
+    "Sports and outdoors"
+   ]
   },
   {
    "id": "prec-springbreak-reg",
@@ -122,7 +146,10 @@
    "url": "https://tetoncountywy.gov/2816/No-School-Adventure-Days",
    "signup_url": "https://secure.rec1.com/WY/teton-county-wy/catalog",
    "signup": "First come, first served",
-   "cost": "$55 a day"
+   "cost": "$55 a day",
+   "tags": [
+    "School-day care"
+   ]
   },
   {
    "id": "prec-climb3-reg",
@@ -135,7 +162,10 @@
    "note": "Session 3 runs April 6 through May 13. The page does not list grades or price.",
    "url": "https://tetoncountywy.gov/2832/Climbing-Club",
    "signup_url": "https://secure.rec1.com/WY/teton-county-wy/catalog",
-   "signup": "First come, first served"
+   "signup": "First come, first served",
+   "tags": [
+    "Sports and outdoors"
+   ]
   },
   {
    "id": "prec-apr-reg",
@@ -152,7 +182,10 @@
    "url": "https://tetoncountywy.gov/2816/No-School-Adventure-Days",
    "signup_url": "https://secure.rec1.com/WY/teton-county-wy/catalog",
    "signup": "First come, first served",
-   "cost": "$55 a day"
+   "cost": "$55 a day",
+   "tags": [
+    "School-day care"
+   ]
   },
   {
    "id": "jhmr-early",
@@ -169,7 +202,10 @@
    "location": "Teton Village",
    "note": "Lunch is included. A season pass is not included.",
    "url": "https://www.jacksonhole.com/mountain-sports-school/kids-seasonal-programs",
-   "signup": "Online"
+   "signup": "Online",
+   "tags": [
+    "Sports and outdoors"
+   ]
   },
   {
    "id": "dw-spring",
@@ -183,7 +219,10 @@
    "location": "Center for the Arts",
    "note": "Spring registration is already open. The class schedule is on the Dancers' Workshop site.",
    "url": "https://www.dwjh.org/school",
-   "signup": "Online"
+   "signup": "Online",
+   "tags": [
+    "Music and dance"
+   ]
   },
   {
    "id": "prec-kidsclub2",
@@ -201,7 +240,10 @@
    "url": "https://tetoncountywy.gov/2764/Kids-Club",
    "signup_url": "https://secure.rec1.com/WY/teton-county-wy/catalog",
    "signup": "Lottery",
-   "cost": "$10 a day, or $90–$110 for one weekday all session"
+   "cost": "$10 a day, or $90–$110 for one weekday all session",
+   "tags": [
+    "School-day care"
+   ]
   },
   {
    "id": "rad-study",
@@ -217,7 +259,10 @@
    "cost": "$387 for Mondays, $473 for Wednesdays",
    "location": "62 S. Redmond St., Jackson",
    "url": "https://www.radicalmindsacademy.org/after-school-winter",
-   "signup": "Online"
+   "signup": "Online",
+   "tags": [
+    "Academics"
+   ]
   },
   {
    "id": "rad-homeschool-robotics",
@@ -234,7 +279,11 @@
    "location": "62 S. Redmond St., Jackson",
    "note": "Younger students use LEGO SPIKE Essential, and older students use LEGO SPIKE Prime. Any experience level is welcome.",
    "url": "https://www.radicalmindsacademy.org/daytime-clubs",
-   "signup": "Online"
+   "signup": "Online",
+   "tags": [
+    "Homeschool",
+    "STEM"
+   ]
   },
   {
    "id": "prec-climb2",
@@ -248,7 +297,10 @@
    "note": "Students from other TCSD schools arrive by activity bus. The page does not list grades or price.",
    "url": "https://tetoncountywy.gov/2832/Climbing-Club",
    "signup_url": "https://secure.rec1.com/WY/teton-county-wy/catalog",
-   "signup": "First come, first served"
+   "signup": "First come, first served",
+   "tags": [
+    "Sports and outdoors"
+   ]
   },
   {
    "id": "rad-spanish",
@@ -264,7 +316,10 @@
    "cost": "$605",
    "location": "62 S. Redmond St., Jackson",
    "url": "https://www.radicalmindsacademy.org/after-school-winter",
-   "signup": "Online"
+   "signup": "Online",
+   "tags": [
+    "Academics"
+   ]
   },
   {
    "id": "rad-robotics-explorers",
@@ -280,7 +335,10 @@
    "cost": "$660",
    "location": "62 S. Redmond St., Jackson",
    "url": "https://www.radicalmindsacademy.org/after-school-winter",
-   "signup": "Online"
+   "signup": "Online",
+   "tags": [
+    "STEM"
+   ]
   },
   {
    "id": "rad-money",
@@ -296,7 +354,10 @@
    "cost": "$583",
    "location": "62 S. Redmond St., Jackson",
    "url": "https://www.radicalmindsacademy.org/after-school-winter",
-   "signup": "Online"
+   "signup": "Online",
+   "tags": [
+    "Academics"
+   ]
   },
   {
    "id": "rad-act",
@@ -312,7 +373,10 @@
    "cost": "$1,560",
    "location": "62 S. Redmond St., Jackson",
    "url": "https://www.radicalmindsacademy.org/after-school-winter",
-   "signup": "Online"
+   "signup": "Online",
+   "tags": [
+    "Test prep and college"
+   ]
   },
   {
    "id": "rad-brain",
@@ -328,7 +392,10 @@
    "cost": "$440",
    "location": "62 S. Redmond St., Jackson",
    "url": "https://www.radicalmindsacademy.org/after-school-winter",
-   "signup": "Online"
+   "signup": "Online",
+   "tags": [
+    "Academics"
+   ]
   },
   {
    "id": "rad-sat",
@@ -344,7 +411,10 @@
    "cost": "$1,404",
    "note": "The two sessions meet in different places. The sign-up page lists each location.",
    "url": "https://www.radicalmindsacademy.org/after-school-winter",
-   "signup": "Online"
+   "signup": "Online",
+   "tags": [
+    "Test prep and college"
+   ]
   },
   {
    "id": "jhmr-9week",
@@ -361,7 +431,10 @@
    "location": "Teton Village",
    "note": "There are no sessions February 13–19. Lunch is included. A season pass is not included.",
    "url": "https://www.jacksonhole.com/mountain-sports-school/kids-seasonal-programs",
-   "signup": "Online"
+   "signup": "Online",
+   "tags": [
+    "Sports and outdoors"
+   ]
   },
   {
    "id": "rad-robotics-innovators",
@@ -377,7 +450,10 @@
    "cost": "$660",
    "location": "62 S. Redmond St., Jackson",
    "url": "https://www.radicalmindsacademy.org/after-school-winter",
-   "signup": "Online"
+   "signup": "Online",
+   "tags": [
+    "STEM"
+   ]
   },
   {
    "id": "tlc-winter-clubs",
@@ -394,7 +470,11 @@
    "location": "Jackson, Colter, and Munger elementary schools",
    "note": "This session's clubs are Animals Around the World and Adventure Awaits.",
    "url": "https://www.tetonliteracy.org/afterschool-clubs.html",
-   "signup": "Lottery"
+   "signup": "Lottery",
+   "tags": [
+    "Academics",
+    "Free"
+   ]
   },
   {
    "id": "jhmr-spring",
@@ -411,7 +491,10 @@
    "location": "Teton Village",
    "note": "Lunch is included. A season pass is not included.",
    "url": "https://www.jacksonhole.com/mountain-sports-school/kids-seasonal-programs",
-   "signup": "Online"
+   "signup": "Online",
+   "tags": [
+    "Sports and outdoors"
+   ]
   },
   {
    "id": "prec-kidsclub3",
@@ -428,7 +511,10 @@
    "note": "Spots are assigned by lottery. The registration day for this session is not posted, so check with Parks and Recreation.",
    "url": "https://tetoncountywy.gov/2764/Kids-Club",
    "signup_url": "https://secure.rec1.com/WY/teton-county-wy/catalog",
-   "signup": "Lottery"
+   "signup": "Lottery",
+   "tags": [
+    "School-day care"
+   ]
   },
   {
    "id": "prec-climb3",
@@ -442,7 +528,10 @@
    "note": "The page does not list grades or price.",
    "url": "https://tetoncountywy.gov/2832/Climbing-Club",
    "signup_url": "https://secure.rec1.com/WY/teton-county-wy/catalog",
-   "signup": "First come, first served"
+   "signup": "First come, first served",
+   "tags": [
+    "Sports and outdoors"
+   ]
   },
   {
    "id": "prec-winterbreak",
@@ -460,7 +549,10 @@
    "url": "https://tetoncountywy.gov/2816/No-School-Adventure-Days",
    "signup_url": "https://secure.rec1.com/WY/teton-county-wy/catalog",
    "signup": "First come, first served",
-   "cost": "$55 a day"
+   "cost": "$55 a day",
+   "tags": [
+    "School-day care"
+   ]
   },
   {
    "id": "prec-jan15",
@@ -477,7 +569,10 @@
    "url": "https://tetoncountywy.gov/2816/No-School-Adventure-Days",
    "signup_url": "https://secure.rec1.com/WY/teton-county-wy/catalog",
    "signup": "First come, first served",
-   "cost": "$55 a day"
+   "cost": "$55 a day",
+   "tags": [
+    "School-day care"
+   ]
   },
   {
    "id": "prec-jan18",
@@ -494,7 +589,10 @@
    "url": "https://tetoncountywy.gov/2816/No-School-Adventure-Days",
    "signup_url": "https://secure.rec1.com/WY/teton-county-wy/catalog",
    "signup": "First come, first served",
-   "cost": "$55 a day"
+   "cost": "$55 a day",
+   "tags": [
+    "School-day care"
+   ]
   },
   {
    "id": "prec-feb12",
@@ -511,7 +609,10 @@
    "url": "https://tetoncountywy.gov/2816/No-School-Adventure-Days",
    "signup_url": "https://secure.rec1.com/WY/teton-county-wy/catalog",
    "signup": "First come, first served",
-   "cost": "$55 a day"
+   "cost": "$55 a day",
+   "tags": [
+    "School-day care"
+   ]
   },
   {
    "id": "prec-feb15",
@@ -528,7 +629,10 @@
    "url": "https://tetoncountywy.gov/2816/No-School-Adventure-Days",
    "signup_url": "https://secure.rec1.com/WY/teton-county-wy/catalog",
    "signup": "First come, first served",
-   "cost": "$55 a day"
+   "cost": "$55 a day",
+   "tags": [
+    "School-day care"
+   ]
   },
   {
    "id": "prec-springbreak",
@@ -546,7 +650,10 @@
    "url": "https://tetoncountywy.gov/2816/No-School-Adventure-Days",
    "signup_url": "https://secure.rec1.com/WY/teton-county-wy/catalog",
    "signup": "First come, first served",
-   "cost": "$55 a day"
+   "cost": "$55 a day",
+   "tags": [
+    "School-day care"
+   ]
   },
   {
    "id": "prec-apr23",
@@ -563,7 +670,10 @@
    "url": "https://tetoncountywy.gov/2816/No-School-Adventure-Days",
    "signup_url": "https://secure.rec1.com/WY/teton-county-wy/catalog",
    "signup": "First come, first served",
-   "cost": "$55 a day"
+   "cost": "$55 a day",
+   "tags": [
+    "School-day care"
+   ]
   },
   {
    "id": "tcsd-flex-1211",
@@ -727,7 +837,10 @@
    "cost": "$500",
    "location": "62 S. Redmond St., Jackson",
    "url": "https://www.radicalmindsacademy.org/after-school-spring",
-   "signup": "Online"
+   "signup": "Online",
+   "tags": [
+    "Academics"
+   ]
   },
   {
    "id": "rad-spanish-spring",
@@ -743,7 +856,10 @@
    "cost": "$550",
    "location": "62 S. Redmond St., Jackson",
    "url": "https://www.radicalmindsacademy.org/after-school-spring",
-   "signup": "Online"
+   "signup": "Online",
+   "tags": [
+    "Academics"
+   ]
   },
   {
    "id": "rad-robotics-explorers-spring",
@@ -759,7 +875,10 @@
    "cost": "$600",
    "location": "62 S. Redmond St., Jackson",
    "url": "https://www.radicalmindsacademy.org/after-school-spring",
-   "signup": "Online"
+   "signup": "Online",
+   "tags": [
+    "STEM"
+   ]
   },
   {
    "id": "rad-math-spring",
@@ -775,7 +894,10 @@
    "cost": "$530",
    "location": "62 S. Redmond St., Jackson",
    "url": "https://www.radicalmindsacademy.org/after-school-spring",
-   "signup": "Online"
+   "signup": "Online",
+   "tags": [
+    "Academics"
+   ]
   },
   {
    "id": "rad-act-spring",
@@ -792,7 +914,10 @@
    "location": "62 S. Redmond St., Jackson",
    "note": "The course prepares students for the June 12 ACT.",
    "url": "https://www.radicalmindsacademy.org/after-school-spring",
-   "signup": "Online"
+   "signup": "Online",
+   "tags": [
+    "Test prep and college"
+   ]
   },
   {
    "id": "rad-brain-spring",
@@ -808,7 +933,10 @@
    "cost": "$400",
    "location": "62 S. Redmond St., Jackson",
    "url": "https://www.radicalmindsacademy.org/after-school-spring",
-   "signup": "Online"
+   "signup": "Online",
+   "tags": [
+    "Academics"
+   ]
   },
   {
    "id": "rad-sat-spring",
@@ -824,7 +952,10 @@
    "cost": "$1,404",
    "note": "The course prepares students for the June 5 SAT. The two sessions meet in different places, and the sign-up page lists each location.",
    "url": "https://www.radicalmindsacademy.org/after-school-spring",
-   "signup": "Online"
+   "signup": "Online",
+   "tags": [
+    "Test prep and college"
+   ]
   },
   {
    "id": "rad-robotics-innovators-spring",
@@ -840,7 +971,10 @@
    "cost": "$600",
    "location": "62 S. Redmond St., Jackson",
    "url": "https://www.radicalmindsacademy.org/after-school-spring",
-   "signup": "Online"
+   "signup": "Online",
+   "tags": [
+    "STEM"
+   ]
   },
   {
    "id": "rad-college-app",
@@ -854,7 +988,10 @@
    "location": "62 S. Redmond St., Jackson",
    "note": "The page does not list grades.",
    "url": "https://www.radicalmindsacademy.org/after-school-spring",
-   "signup": "Online"
+   "signup": "Online",
+   "tags": [
+    "Test prep and college"
+   ]
   },
   {
    "id": "jhcm-lottery-open",
@@ -868,7 +1005,10 @@
    "cost": "$300",
    "signup": "Lottery",
    "note": "The lottery closes December 11. Results go out December 14, and families must register by December 18.",
-   "url": "https://www.jhchildrensmuseum.org/afterschool-program"
+   "url": "https://www.jhchildrensmuseum.org/afterschool-program",
+   "tags": [
+    "STEM"
+   ]
   },
   {
    "id": "jhcm-lottery-close",
@@ -882,7 +1022,10 @@
    "cost": "$300",
    "signup": "Lottery",
    "note": "Results go out December 14, and families must register by December 18.",
-   "url": "https://www.jhchildrensmuseum.org/afterschool-program"
+   "url": "https://www.jhchildrensmuseum.org/afterschool-program",
+   "tags": [
+    "STEM"
+   ]
   },
   {
    "id": "jhyb-winter-deadline",
@@ -895,7 +1038,10 @@
    "gmax": 5,
    "signup": "Online",
    "note": "The deadline covers the Rec Center clinic and the Wilson clinic. The site says registration opens soon and does not give the opening date.",
-   "url": "https://www.jhyb.org/clinics"
+   "url": "https://www.jhyb.org/clinics",
+   "tags": [
+    "Sports and outdoors"
+   ]
   },
   {
    "id": "jhcm-wed",
@@ -912,7 +1058,10 @@
    "location": "The Idea Box, 105 Mercill Ave., Jackson",
    "signup": "Lottery",
    "note": "The lottery runs December 4–11. Bus drop-off is available. The museum lists the session as January 13 to March 18.",
-   "url": "https://www.jhchildrensmuseum.org/afterschool-program"
+   "url": "https://www.jhchildrensmuseum.org/afterschool-program",
+   "tags": [
+    "STEM"
+   ]
   },
   {
    "id": "jhcm-thu",
@@ -929,7 +1078,10 @@
    "location": "The Idea Box, 105 Mercill Ave., Jackson",
    "signup": "Lottery",
    "note": "The lottery runs December 4–11. Bus drop-off is available. The museum lists the session as January 13 to March 18.",
-   "url": "https://www.jhchildrensmuseum.org/afterschool-program"
+   "url": "https://www.jhchildrensmuseum.org/afterschool-program",
+   "tags": [
+    "STEM"
+   ]
   },
   {
    "id": "tlc-spark",
@@ -947,7 +1099,11 @@
    "signup": "Online application",
    "note": "The form says the session runs through the week of April 29. An application does not guarantee a spot.",
    "url": "https://www.tetonliteracy.org/afterschool-clubs.html",
-   "signup_url": "https://form.jotform.com/262147369982167"
+   "signup_url": "https://form.jotform.com/262147369982167",
+   "tags": [
+    "Academics",
+    "Free"
+   ]
   },
   {
    "id": "tlc-hs",
@@ -964,7 +1120,11 @@
    "signup": "Online application",
    "note": "The form lists a Monday group and a Thursday group but also says high school programs meet on Mondays, so please confirm the day with Teton Literacy Center.",
    "url": "https://www.tetonliteracy.org/afterschool-clubs.html",
-   "signup_url": "https://form.jotform.com/262147369982167"
+   "signup_url": "https://form.jotform.com/262147369982167",
+   "tags": [
+    "Academics",
+    "Free"
+   ]
   },
   {
    "id": "jhyb-winter",
@@ -981,7 +1141,10 @@
    "location": "Recreation Center gym",
    "signup": "Online",
    "note": "The registration deadline is January 8. Financial assistance is available.",
-   "url": "https://www.jhyb.org/clinics"
+   "url": "https://www.jhyb.org/clinics",
+   "tags": [
+    "Sports and outdoors"
+   ]
   },
   {
    "id": "jhyb-wilson",
@@ -998,7 +1161,10 @@
    "location": "Wilson School gym",
    "signup": "Online",
    "note": "The registration deadline is January 8. Financial assistance is available.",
-   "url": "https://www.jhyb.org/clinics"
+   "url": "https://www.jhyb.org/clinics",
+   "tags": [
+    "Sports and outdoors"
+   ]
   },
   {
    "id": "jhsc-nordic-dev",
@@ -1016,7 +1182,10 @@
    "signup": "Online",
    "note": "The page does not say whether registration is still open. Need-based scholarships are available.",
    "url": "https://jhskiclub.org/programs/development-team",
-   "signup_url": "https://jhski.skiclubpro.team/registration/290/start"
+   "signup_url": "https://jhski.skiclubpro.team/registration/290/start",
+   "tags": [
+    "Sports and outdoors"
+   ]
   },
   {
    "id": "aa-mon-under-the-sea-k2",
@@ -1033,7 +1202,10 @@
    "location": "Art Association studios, Center for the Arts, 240 S. Glenwood St.",
    "signup": "Online",
    "note": "Enrollment opened November 11.",
-   "url": "https://artassociation.org/youth-art-classes-jackson-wy/"
+   "url": "https://artassociation.org/youth-art-classes-jackson-wy/",
+   "tags": [
+    "Arts"
+   ]
   },
   {
    "id": "aa-mon-3d-sculpture-k2",
@@ -1050,7 +1222,10 @@
    "location": "Art Association studios, Center for the Arts, 240 S. Glenwood St.",
    "signup": "Online",
    "note": "Enrollment opened November 11.",
-   "url": "https://artassociation.org/youth-art-classes-jackson-wy/"
+   "url": "https://artassociation.org/youth-art-classes-jackson-wy/",
+   "tags": [
+    "Arts"
+   ]
   },
   {
    "id": "aa-mon-maps-mazes-and-puzzles-35",
@@ -1067,7 +1242,10 @@
    "location": "Art Association studios, Center for the Arts, 240 S. Glenwood St.",
    "signup": "Online",
    "note": "Enrollment opened November 11.",
-   "url": "https://artassociation.org/youth-art-classes-jackson-wy/"
+   "url": "https://artassociation.org/youth-art-classes-jackson-wy/",
+   "tags": [
+    "Arts"
+   ]
   },
   {
    "id": "aa-mon-wheel-throwing-612",
@@ -1084,7 +1262,10 @@
    "location": "Art Association studios, Center for the Arts, 240 S. Glenwood St.",
    "signup": "Online",
    "note": "Enrollment opened November 11.",
-   "url": "https://artassociation.org/youth-art-classes-jackson-wy/"
+   "url": "https://artassociation.org/youth-art-classes-jackson-wy/",
+   "tags": [
+    "Arts"
+   ]
   },
   {
    "id": "aa-tue-handbuilding-projects-k2",
@@ -1101,7 +1282,10 @@
    "location": "Art Association studios, Center for the Arts, 240 S. Glenwood St.",
    "signup": "Online",
    "note": "Enrollment opened November 11.",
-   "url": "https://artassociation.org/youth-art-classes-jackson-wy/"
+   "url": "https://artassociation.org/youth-art-classes-jackson-wy/",
+   "tags": [
+    "Arts"
+   ]
   },
   {
    "id": "aa-tue-sculpture-35",
@@ -1118,7 +1302,10 @@
    "location": "Art Association studios, Center for the Arts, 240 S. Glenwood St.",
    "signup": "Online",
    "note": "Enrollment opened November 11.",
-   "url": "https://artassociation.org/youth-art-classes-jackson-wy/"
+   "url": "https://artassociation.org/youth-art-classes-jackson-wy/",
+   "tags": [
+    "Arts"
+   ]
   },
   {
    "id": "aa-tue-art-around-the-world-35",
@@ -1135,7 +1322,10 @@
    "location": "Art Association studios, Center for the Arts, 240 S. Glenwood St.",
    "signup": "Online",
    "note": "Enrollment opened November 11.",
-   "url": "https://artassociation.org/youth-art-classes-jackson-wy/"
+   "url": "https://artassociation.org/youth-art-classes-jackson-wy/",
+   "tags": [
+    "Arts"
+   ]
   },
   {
    "id": "aa-tue-build-a-portfolio-612",
@@ -1152,7 +1342,10 @@
    "location": "Art Association studios, Center for the Arts, 240 S. Glenwood St.",
    "signup": "Online",
    "note": "Enrollment opened November 11.",
-   "url": "https://artassociation.org/youth-art-classes-jackson-wy/"
+   "url": "https://artassociation.org/youth-art-classes-jackson-wy/",
+   "tags": [
+    "Arts"
+   ]
   },
   {
    "id": "aa-wed-stamps-and-patterns-k2",
@@ -1169,7 +1362,10 @@
    "location": "Art Association studios, Center for the Arts, 240 S. Glenwood St.",
    "signup": "Online",
    "note": "Enrollment opened November 11.",
-   "url": "https://artassociation.org/youth-art-classes-jackson-wy/"
+   "url": "https://artassociation.org/youth-art-classes-jackson-wy/",
+   "tags": [
+    "Arts"
+   ]
   },
   {
    "id": "aa-wed-nature-and-animals-k2",
@@ -1186,7 +1382,10 @@
    "location": "Art Association studios, Center for the Arts, 240 S. Glenwood St.",
    "signup": "Online",
    "note": "Enrollment opened November 11.",
-   "url": "https://artassociation.org/youth-art-classes-jackson-wy/"
+   "url": "https://artassociation.org/youth-art-classes-jackson-wy/",
+   "tags": [
+    "Arts"
+   ]
   },
   {
    "id": "aa-wed-elements-of-art-35",
@@ -1203,7 +1402,10 @@
    "location": "Art Association studios, Center for the Arts, 240 S. Glenwood St.",
    "signup": "Online",
    "note": "Enrollment opened November 11.",
-   "url": "https://artassociation.org/youth-art-classes-jackson-wy/"
+   "url": "https://artassociation.org/youth-art-classes-jackson-wy/",
+   "tags": [
+    "Arts"
+   ]
   },
   {
    "id": "aa-wed-wheel-throwing-35",
@@ -1220,7 +1422,10 @@
    "location": "Art Association studios, Center for the Arts, 240 S. Glenwood St.",
    "signup": "Online",
    "note": "Enrollment opened November 11.",
-   "url": "https://artassociation.org/youth-art-classes-jackson-wy/"
+   "url": "https://artassociation.org/youth-art-classes-jackson-wy/",
+   "tags": [
+    "Arts"
+   ]
   },
   {
    "id": "aa-thu-clay-creations-prek",
@@ -1237,7 +1442,10 @@
    "location": "Art Association studios, Center for the Arts, 240 S. Glenwood St.",
    "signup": "Online",
    "note": "Enrollment opened November 11.",
-   "url": "https://artassociation.org/youth-art-classes-jackson-wy/"
+   "url": "https://artassociation.org/youth-art-classes-jackson-wy/",
+   "tags": [
+    "Arts"
+   ]
   },
   {
    "id": "aa-thu-handbuilding-projects-k2",
@@ -1254,7 +1462,10 @@
    "location": "Art Association studios, Center for the Arts, 240 S. Glenwood St.",
    "signup": "Online",
    "note": "Enrollment opened November 11.",
-   "url": "https://artassociation.org/youth-art-classes-jackson-wy/"
+   "url": "https://artassociation.org/youth-art-classes-jackson-wy/",
+   "tags": [
+    "Arts"
+   ]
   },
   {
    "id": "aa-thu-dinosaurs-k2",
@@ -1271,7 +1482,10 @@
    "location": "Art Association studios, Center for the Arts, 240 S. Glenwood St.",
    "signup": "Online",
    "note": "Enrollment opened November 11.",
-   "url": "https://artassociation.org/youth-art-classes-jackson-wy/"
+   "url": "https://artassociation.org/youth-art-classes-jackson-wy/",
+   "tags": [
+    "Arts"
+   ]
   },
   {
    "id": "aa-thu-beyond-the-canvas-35",
@@ -1288,7 +1502,10 @@
    "location": "Art Association studios, Center for the Arts, 240 S. Glenwood St.",
    "signup": "Online",
    "note": "Enrollment opened November 11.",
-   "url": "https://artassociation.org/youth-art-classes-jackson-wy/"
+   "url": "https://artassociation.org/youth-art-classes-jackson-wy/",
+   "tags": [
+    "Arts"
+   ]
   },
   {
    "id": "aa-thu-the-studio-lab-35",
@@ -1305,7 +1522,10 @@
    "location": "Art Association studios, Center for the Arts, 240 S. Glenwood St.",
    "signup": "Online",
    "note": "Enrollment opened November 11.",
-   "url": "https://artassociation.org/youth-art-classes-jackson-wy/"
+   "url": "https://artassociation.org/youth-art-classes-jackson-wy/",
+   "tags": [
+    "Arts"
+   ]
   },
   {
    "id": "musicland-winter",
@@ -1321,7 +1541,10 @@
    "location": "Center for the Arts studios",
    "signup": "Call or email first",
    "note": "Families must set up an observation before they register. Call 307-690-0974 or email michelle@musiclandjh.org. Scholarships are available.",
-   "url": "https://www.musiclandjh.org"
+   "url": "https://www.musiclandjh.org",
+   "tags": [
+    "Music and dance"
+   ]
   },
   {
    "id": "tms-adventures-in-sound-12-winter",
@@ -1338,7 +1561,10 @@
    "signup": "Online",
    "note": "The dates and price come from the Expanded Learning Collective directory. Class times are not listed there, so check with the school.",
    "url": "https://www.tetonmusicschool.org/",
-   "signup_url": "https://www.tetonmusicschool.org/register"
+   "signup_url": "https://www.tetonmusicschool.org/register",
+   "tags": [
+    "Music and dance"
+   ]
   },
   {
    "id": "tms-adventures-in-sound-12-spring",
@@ -1355,7 +1581,10 @@
    "signup": "Online",
    "note": "The dates and price come from the Expanded Learning Collective directory. Class times are not listed there, so check with the school.",
    "url": "https://www.tetonmusicschool.org/",
-   "signup_url": "https://www.tetonmusicschool.org/register"
+   "signup_url": "https://www.tetonmusicschool.org/register",
+   "tags": [
+    "Music and dance"
+   ]
   },
   {
    "id": "tms-bluegrass-junior-jam-35-winter",
@@ -1372,7 +1601,10 @@
    "signup": "Online",
    "note": "The dates and price come from the Expanded Learning Collective directory. Class times are not listed there, so check with the school.",
    "url": "https://www.tetonmusicschool.org/",
-   "signup_url": "https://www.tetonmusicschool.org/register"
+   "signup_url": "https://www.tetonmusicschool.org/register",
+   "tags": [
+    "Music and dance"
+   ]
   },
   {
    "id": "tms-bluegrass-junior-jam-35-spring",
@@ -1389,7 +1621,10 @@
    "signup": "Online",
    "note": "The dates and price come from the Expanded Learning Collective directory. Class times are not listed there, so check with the school.",
    "url": "https://www.tetonmusicschool.org/",
-   "signup_url": "https://www.tetonmusicschool.org/register"
+   "signup_url": "https://www.tetonmusicschool.org/register",
+   "tags": [
+    "Music and dance"
+   ]
   },
   {
    "id": "tms-youth-choir-35-winter",
@@ -1406,7 +1641,10 @@
    "signup": "Online",
    "note": "The dates and price come from the Expanded Learning Collective directory. Class times are not listed there, so check with the school.",
    "url": "https://www.tetonmusicschool.org/",
-   "signup_url": "https://www.tetonmusicschool.org/register"
+   "signup_url": "https://www.tetonmusicschool.org/register",
+   "tags": [
+    "Music and dance"
+   ]
   },
   {
    "id": "tms-youth-choir-35-spring",
@@ -1423,7 +1661,10 @@
    "signup": "Online",
    "note": "The dates and price come from the Expanded Learning Collective directory. Class times are not listed there, so check with the school.",
    "url": "https://www.tetonmusicschool.org/",
-   "signup_url": "https://www.tetonmusicschool.org/register"
+   "signup_url": "https://www.tetonmusicschool.org/register",
+   "tags": [
+    "Music and dance"
+   ]
   },
   {
    "id": "tms-group-uke-35-winter",
@@ -1440,7 +1681,10 @@
    "signup": "Online",
    "note": "The dates and price come from the Expanded Learning Collective directory. Class times are not listed there, so check with the school.",
    "url": "https://www.tetonmusicschool.org/",
-   "signup_url": "https://www.tetonmusicschool.org/register"
+   "signup_url": "https://www.tetonmusicschool.org/register",
+   "tags": [
+    "Music and dance"
+   ]
   },
   {
    "id": "tms-group-uke-35-spring",
@@ -1457,7 +1701,10 @@
    "signup": "Online",
    "note": "The dates and price come from the Expanded Learning Collective directory. Class times are not listed there, so check with the school.",
    "url": "https://www.tetonmusicschool.org/",
-   "signup_url": "https://www.tetonmusicschool.org/register"
+   "signup_url": "https://www.tetonmusicschool.org/register",
+   "tags": [
+    "Music and dance"
+   ]
   },
   {
    "id": "tms-group-uke-12-winter",
@@ -1474,7 +1721,10 @@
    "signup": "Online",
    "note": "The dates and price come from the Expanded Learning Collective directory. Class times are not listed there, so check with the school.",
    "url": "https://www.tetonmusicschool.org/",
-   "signup_url": "https://www.tetonmusicschool.org/register"
+   "signup_url": "https://www.tetonmusicschool.org/register",
+   "tags": [
+    "Music and dance"
+   ]
   },
   {
    "id": "tms-group-uke-12-spring",
@@ -1491,7 +1741,10 @@
    "signup": "Online",
    "note": "The dates and price come from the Expanded Learning Collective directory. Class times are not listed there, so check with the school.",
    "url": "https://www.tetonmusicschool.org/",
-   "signup_url": "https://www.tetonmusicschool.org/register"
+   "signup_url": "https://www.tetonmusicschool.org/register",
+   "tags": [
+    "Music and dance"
+   ]
   },
   {
    "id": "tms-bucket-band-35-winter",
@@ -1508,7 +1761,10 @@
    "signup": "Online",
    "note": "The dates and price come from the Expanded Learning Collective directory. Class times are not listed there, so check with the school.",
    "url": "https://www.tetonmusicschool.org/",
-   "signup_url": "https://www.tetonmusicschool.org/register"
+   "signup_url": "https://www.tetonmusicschool.org/register",
+   "tags": [
+    "Music and dance"
+   ]
   },
   {
    "id": "tms-bucket-band-35-spring",
@@ -1525,7 +1781,10 @@
    "signup": "Online",
    "note": "The dates and price come from the Expanded Learning Collective directory. Class times are not listed there, so check with the school.",
    "url": "https://www.tetonmusicschool.org/",
-   "signup_url": "https://www.tetonmusicschool.org/register"
+   "signup_url": "https://www.tetonmusicschool.org/register",
+   "tags": [
+    "Music and dance"
+   ]
   },
   {
    "id": "tms-rock-band-prep-35-winter",
@@ -1542,7 +1801,10 @@
    "signup": "Online",
    "note": "The dates and price come from the Expanded Learning Collective directory. Class times are not listed there, so check with the school.",
    "url": "https://www.tetonmusicschool.org/",
-   "signup_url": "https://www.tetonmusicschool.org/register"
+   "signup_url": "https://www.tetonmusicschool.org/register",
+   "tags": [
+    "Music and dance"
+   ]
   },
   {
    "id": "tms-rock-band-prep-35-spring",
@@ -1559,7 +1821,10 @@
    "signup": "Online",
    "note": "The dates and price come from the Expanded Learning Collective directory. Class times are not listed there, so check with the school.",
    "url": "https://www.tetonmusicschool.org/",
-   "signup_url": "https://www.tetonmusicschool.org/register"
+   "signup_url": "https://www.tetonmusicschool.org/register",
+   "tags": [
+    "Music and dance"
+   ]
   },
   {
    "id": "tms-rock-bands-program-612-winter",
@@ -1576,7 +1841,10 @@
    "signup": "Online",
    "note": "The dates and price come from the Expanded Learning Collective directory. Class times are not listed there, so check with the school.",
    "url": "https://www.tetonmusicschool.org/",
-   "signup_url": "https://www.tetonmusicschool.org/register"
+   "signup_url": "https://www.tetonmusicschool.org/register",
+   "tags": [
+    "Music and dance"
+   ]
   },
   {
    "id": "tms-rock-bands-program-612-spring",
@@ -1593,7 +1861,10 @@
    "signup": "Online",
    "note": "The dates and price come from the Expanded Learning Collective directory. Class times are not listed there, so check with the school.",
    "url": "https://www.tetonmusicschool.org/",
-   "signup_url": "https://www.tetonmusicschool.org/register"
+   "signup_url": "https://www.tetonmusicschool.org/register",
+   "tags": [
+    "Music and dance"
+   ]
   },
   {
    "id": "jhsc-lollipopper",
@@ -1611,7 +1882,10 @@
    "signup": "Online",
    "note": "An equipment lease is available for $140. Need-based scholarships are available.",
    "url": "https://jhskiclub.org/programs/lollipopper-team",
-   "signup_url": "https://jhski.skiclubpro.team/registration"
+   "signup_url": "https://jhski.skiclubpro.team/registration",
+   "tags": [
+    "Sports and outdoors"
+   ]
   },
   {
    "id": "jhsc-teewinot",
@@ -1629,7 +1903,10 @@
    "signup": "Online",
    "note": "The page does not give a registration deadline. Need-based scholarships are available.",
    "url": "https://jhskiclub.org/programs/teewinot-team",
-   "signup_url": "https://jhski.skiclubpro.team/registration/290/start"
+   "signup_url": "https://jhski.skiclubpro.team/registration/290/start",
+   "tags": [
+    "Sports and outdoors"
+   ]
   },
   {
    "id": "jhsc-rockchuck",
@@ -1647,7 +1924,10 @@
    "signup": "Online",
    "note": "The page does not give a registration deadline. A payment plan and need-based scholarships are available.",
    "url": "https://jhskiclub.org/program/alpine/rockchuck-racers",
-   "signup_url": "https://jhski.skiclubpro.team/registration/321/start"
+   "signup_url": "https://jhski.skiclubpro.team/registration/321/start",
+   "tags": [
+    "Sports and outdoors"
+   ]
   },
   {
    "id": "prec-kidsclub2-lottery",
@@ -1663,7 +1943,10 @@
    "signup": "Lottery",
    "note": "The lottery stays open for 24 hours. Families hear back starting that Thursday and have 24 hours to accept a spot. The session runs January 4 through March 19.",
    "url": "https://tetoncountywy.gov/2764/Kids-Club",
-   "signup_url": "https://secure.rec1.com/WY/teton-county-wy/catalog"
+   "signup_url": "https://secure.rec1.com/WY/teton-county-wy/catalog",
+   "tags": [
+    "School-day care"
+   ]
   },
   {
    "id": "jhlax-indoor-youth-1208",
@@ -1680,7 +1963,10 @@
    "signup": "Online",
    "note": "Walk-ins are taken only if there is room.",
    "url": "https://jacksonholelacrosse.com/programs/winter-indoor/",
-   "signup_url": "https://jacksonholelacrosse.leagueapps.com/classes/5197782-2026-winter-indoor-games"
+   "signup_url": "https://jacksonholelacrosse.leagueapps.com/classes/5197782-2026-winter-indoor-games",
+   "tags": [
+    "Sports and outdoors"
+   ]
   },
   {
    "id": "jhlax-indoor-hs-1201",
@@ -1697,7 +1983,10 @@
    "signup": "Online",
    "note": "Walk-ins are taken only if there is room.",
    "url": "https://jacksonholelacrosse.com/programs/winter-indoor/",
-   "signup_url": "https://jacksonholelacrosse.leagueapps.com/classes/5197782-2026-winter-indoor-games"
+   "signup_url": "https://jacksonholelacrosse.leagueapps.com/classes/5197782-2026-winter-indoor-games",
+   "tags": [
+    "Sports and outdoors"
+   ]
   },
   {
    "id": "jhlax-indoor-hs-1215",
@@ -1714,7 +2003,10 @@
    "signup": "Online",
    "note": "Walk-ins are taken only if there is room.",
    "url": "https://jacksonholelacrosse.com/programs/winter-indoor/",
-   "signup_url": "https://jacksonholelacrosse.leagueapps.com/classes/5197782-2026-winter-indoor-games"
+   "signup_url": "https://jacksonholelacrosse.leagueapps.com/classes/5197782-2026-winter-indoor-games",
+   "tags": [
+    "Sports and outdoors"
+   ]
   }
  ],
  "watch": [
