@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:prec-springbreak-reg@jacksonholecalendar.com
-DTSTAMP:20261128T154123Z
+DTSTAMP:20261128T154205Z
 DTSTART;TZID=America/Denver:20270222T120000
 DTEND;TZID=America/Denver:20270222T123000
 SUMMARY:Registration opens for Spring Break Adventure Days (Teton County/Ja
