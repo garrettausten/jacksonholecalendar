@@ -146,6 +146,7 @@ def main():
         keep.add(p.name)
     for p in (KIDS / "e").glob("*.ics"):
         if p.name not in keep: p.unlink()
+    (KIDS / "one22_logo.png").write_bytes((ROOT / "one22_logo.png").read_bytes())
     style = (ROOT / "style.css").read_text(encoding="utf-8")
     hero = (ROOT / "hero.svg").read_text(encoding="utf-8")
     sky = (ROOT / "sky.js").read_text(encoding="utf-8")
