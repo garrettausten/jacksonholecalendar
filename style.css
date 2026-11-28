@@ -3,7 +3,7 @@
   --paper:#f5eedf; --surface:#fffaf0; --ink:#22302b; --muted:#5b645d; --line:#dccfb6;
   --reg:#a3341f; --club:#1f5c4a; --camp:#23527c; --noschool:#7a5809;
   --reg-bg:#f6dfd3; --club-bg:#dcebdf; --camp-bg:#dbe6ef; --noschool-bg:#f3e4bd;
-  --sign:#5b3f2a; --sign-ink:#f7ecd2;
+  --sign:#5b3f2a; --sign-ink:#f7ecd2; --yes:#7a5200; --yes-bg:#fbe7a8; --yes-line:#d9a520; --yes-star:#fff6d6;
   --sky1:#1c3557; --sky2:#b96a86; --sky3:#f6c78e; --sun:#ffe7b3; --range:#3b5777; --range2:#587597; --snow:#f6efe6; --hills:#2b4a3e; --fore:#172f29; --tree:#10241f; --stars:0;
   --poster:"Alfa Slab One","Rockwell","Georgia",serif;
   --display:"Zilla Slab","Rockwell","Georgia",serif;
@@ -15,7 +15,7 @@
   --paper:#111918; --surface:#1a2423; --ink:#efe6d2; --muted:#a6ad9f; --line:#34413c;
   --reg:#f08e6f; --club:#74c9a4; --camp:#86b8e6; --noschool:#e3bd5a;
   --reg-bg:#3b2019; --club-bg:#15322a; --camp-bg:#172b40; --noschool-bg:#33290f;
-  --sign:#3f2c1e; --sign-ink:#f1e3c2;
+  --sign:#3f2c1e; --sign-ink:#f1e3c2; --yes:#f2cf63; --yes-bg:#3a2e0c; --yes-line:#8a6d1c; --yes-star:#3a2e0c;
   --sky1:#070f1d; --sky2:#14233d; --sky3:#2f3f63; --sun:#f1ead6; --range:#1e2f47; --range2:#2c4160; --snow:#c5cfdc; --hills:#12231d; --fore:#0a1411; --tree:#060d0b; --stars:1;
   color-scheme:dark;
   }
@@ -24,7 +24,7 @@
   --paper:#111918; --surface:#1a2423; --ink:#efe6d2; --muted:#a6ad9f; --line:#34413c;
   --reg:#f08e6f; --club:#74c9a4; --camp:#86b8e6; --noschool:#e3bd5a;
   --reg-bg:#3b2019; --club-bg:#15322a; --camp-bg:#172b40; --noschool-bg:#33290f;
-  --sign:#3f2c1e; --sign-ink:#f1e3c2;
+  --sign:#3f2c1e; --sign-ink:#f1e3c2; --yes:#f2cf63; --yes-bg:#3a2e0c; --yes-line:#8a6d1c; --yes-star:#3a2e0c;
   --sky1:#070f1d; --sky2:#14233d; --sky3:#2f3f63; --sun:#f1ead6; --range:#1e2f47; --range2:#2c4160; --snow:#c5cfdc; --hills:#12231d; --fore:#0a1411; --tree:#060d0b; --stars:1;
   color-scheme:dark;
 }
@@ -115,3 +115,6 @@ footer p{max-width:68ch;margin:0 0 8px}
   .field.search{flex:1 1 100%}
 }
 @media (prefers-reduced-motion:no-preference){.chip{transition:background .12s,color .12s}}
+
+.yes{display:inline-flex;align-items:center;gap:5px;margin-left:10px;padding:1px 9px 1px 6px;border:1px solid var(--yes-line);border-radius:999px;background:var(--yes-bg);color:var(--yes);font-size:.8rem;font-weight:700;text-decoration:none;vertical-align:middle;white-space:nowrap}
+.yes:hover{text-decoration:underline}

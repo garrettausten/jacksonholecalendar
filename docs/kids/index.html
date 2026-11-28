@@ -13,7 +13,7 @@
   --paper:#f5eedf; --surface:#fffaf0; --ink:#22302b; --muted:#5b645d; --line:#dccfb6;
   --reg:#a3341f; --club:#1f5c4a; --camp:#23527c; --noschool:#7a5809;
   --reg-bg:#f6dfd3; --club-bg:#dcebdf; --camp-bg:#dbe6ef; --noschool-bg:#f3e4bd;
-  --sign:#5b3f2a; --sign-ink:#f7ecd2;
+  --sign:#5b3f2a; --sign-ink:#f7ecd2; --yes:#7a5200; --yes-bg:#fbe7a8; --yes-line:#d9a520; --yes-star:#fff6d6;
   --sky1:#1c3557; --sky2:#b96a86; --sky3:#f6c78e; --sun:#ffe7b3; --range:#3b5777; --range2:#587597; --snow:#f6efe6; --hills:#2b4a3e; --fore:#172f29; --tree:#10241f; --stars:0;
   --poster:"Alfa Slab One","Rockwell","Georgia",serif;
   --display:"Zilla Slab","Rockwell","Georgia",serif;
@@ -25,7 +25,7 @@
   --paper:#111918; --surface:#1a2423; --ink:#efe6d2; --muted:#a6ad9f; --line:#34413c;
   --reg:#f08e6f; --club:#74c9a4; --camp:#86b8e6; --noschool:#e3bd5a;
   --reg-bg:#3b2019; --club-bg:#15322a; --camp-bg:#172b40; --noschool-bg:#33290f;
-  --sign:#3f2c1e; --sign-ink:#f1e3c2;
+  --sign:#3f2c1e; --sign-ink:#f1e3c2; --yes:#f2cf63; --yes-bg:#3a2e0c; --yes-line:#8a6d1c; --yes-star:#3a2e0c;
   --sky1:#070f1d; --sky2:#14233d; --sky3:#2f3f63; --sun:#f1ead6; --range:#1e2f47; --range2:#2c4160; --snow:#c5cfdc; --hills:#12231d; --fore:#0a1411; --tree:#060d0b; --stars:1;
   color-scheme:dark;
   }
@@ -34,7 +34,7 @@
   --paper:#111918; --surface:#1a2423; --ink:#efe6d2; --muted:#a6ad9f; --line:#34413c;
   --reg:#f08e6f; --club:#74c9a4; --camp:#86b8e6; --noschool:#e3bd5a;
   --reg-bg:#3b2019; --club-bg:#15322a; --camp-bg:#172b40; --noschool-bg:#33290f;
-  --sign:#3f2c1e; --sign-ink:#f1e3c2;
+  --sign:#3f2c1e; --sign-ink:#f1e3c2; --yes:#f2cf63; --yes-bg:#3a2e0c; --yes-line:#8a6d1c; --yes-star:#3a2e0c;
   --sky1:#070f1d; --sky2:#14233d; --sky3:#2f3f63; --sun:#f1ead6; --range:#1e2f47; --range2:#2c4160; --snow:#c5cfdc; --hills:#12231d; --fore:#0a1411; --tree:#060d0b; --stars:1;
   color-scheme:dark;
 }
@@ -125,6 +125,9 @@ footer p{max-width:68ch;margin:0 0 8px}
   .field.search{flex:1 1 100%}
 }
 @media (prefers-reduced-motion:no-preference){.chip{transition:background .12s,color .12s}}
+
+.yes{display:inline-flex;align-items:center;gap:5px;margin-left:10px;padding:1px 9px 1px 6px;border:1px solid var(--yes-line);border-radius:999px;background:var(--yes-bg);color:var(--yes);font-size:.8rem;font-weight:700;text-decoration:none;vertical-align:middle;white-space:nowrap}
+.yes:hover{text-decoration:underline}
 </style>
 </head>
 <body>
@@ -201,7 +204,7 @@ footer p{max-width:68ch;margin:0 0 8px}
 
   <footer>
     <p>Every listing comes from the program's own website and links back to it. Dates change, so please confirm on the program's page before you plan around one.</p>
-    <p>Programs marked "Takes YES scholarships" are partners in One22's <a href="https://one22jh.org/get-help/youth-enrichment-scholarships/">Youth Enrichment Scholarships</a>. One22's page shows which seasons each partner covers and how to apply.</p>
+    <p>Programs with the gold "YES scholarship" ribbon are partners in One22's <a href="https://one22jh.org/get-help/youth-enrichment-scholarships/">Youth Enrichment Scholarships</a>. One22's page shows which seasons each partner covers and how to apply.</p>
     <p id="checked"></p>
   </footer>
 </div>
@@ -267,18 +270,18 @@ footer p{max-width:68ch;margin:0 0 8px}
     if(state.q){var hay=(e.title+' '+e.provider+' '+(e.when||'')+' '+(e.note||'')+' '+(e.location||'')+' '+(e.ages||'')+' '+(e.tags||[]).join(' ')).toLowerCase(); if(hay.indexOf(state.q)<0) return false;}
     return true;
   }
+  var YES='<a class="yes" href="https://one22jh.org/get-help/youth-enrichment-scholarships/" title="This program takes One22 YES scholarships."><svg viewBox="0 0 16 20" width="13" height="16" aria-hidden="true"><path d="M4 10 2 19l6-3 6 3-2-9z" fill="currentColor" opacity=".75"/><circle cx="8" cy="7" r="6.2" fill="currentColor"/><path d="m8 3.4 1.1 2.3 2.5.3-1.8 1.7.4 2.5L8 9l-2.2 1.2.4-2.5L4.4 6l2.5-.3z" fill="var(--yes-star)"/></svg>YES scholarship</a>';
   function row(e){
     var x=d(e.start), facts=[];
     if(e.ages) facts.push(e.ages);
     if(e.cost) facts.push(e.cost);
     if(e.at) facts.push('Opens at '+clock(e.at));
     if(e.signup) facts.push('Sign-up: '+e.signup.charAt(0).toLowerCase()+e.signup.slice(1));
-    if(e.yes) facts.push('Takes YES scholarships');
     if(e.location) facts.push(e.location);
     var thru = e.end ? '<span class="thru">through<br>'+short(e.end)+'</span>' : '';
     return '<li class="ev" id="'+e.id+'" data-cat="'+e.cat+'">'
       +'<div class="date"><span class="dow">'+DOW[x.getDay()]+'</span><span class="day">'+x.getDate()+'</span>'+thru+'</div>'
-      +'<div class="body"><span class="kind">'+KIND[e.cat]+'</span><h3>'+esc(e.title)+'</h3>'
+      +'<div class="body"><span class="kind">'+KIND[e.cat]+'</span>'+(e.yes?YES:'')+'<h3>'+esc(e.title)+'</h3>'
       +(e.cat==='noschool'?'':'<span class="prov">'+esc(e.provider)+'</span>')
       +(facts.length?'<ul class="facts">'+facts.map(function(f){return '<li>'+esc(f)+'</li>';}).join('')+'</ul>':'')
       +(e.when?'<p class="when">'+esc(e.when)+'</p>':'')
