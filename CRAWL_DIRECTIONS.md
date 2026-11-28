@@ -34,6 +34,31 @@ When the page that describes a program and the page where a parent signs up are 
 
 A program with no dates still gets recorded. It goes in the site's "Not posted yet" list with one sentence on what is known, so that the next crawl knows to look again.
 
+### 2.1 What the site needs from every listing
+
+The site has features that only work when the crawl fills in certain fields. Fill these in for every listing, on every crawl. The names below are the ones used in `data/events.json`.
+
+| Site feature | What the crawl must record |
+| --- | --- |
+| Grade filter, and the grade calendars people subscribe to | `gmin` and `gmax`, as numbers. Pre-K is -1 and kindergarten is 0. Turn ages into grades when the page gives only ages. Leave both out only when the page gives no age or grade at all. |
+| Topic filter, the topic calendars, and the small drawing on each tile | `tags`. Use only these: Academics, Arts, Financial aid, Free, Homeschool, Music and dance, School-day care, Sports and outdoors, STEM, Test prep and college, YES scholarship. Give every program at least one subject tag. |
+| Month view | `start` for every listing, and `end` for camps and no-school days, so that each day they cover is filled in. A club shows on the day it starts. |
+| "Sign-up dates coming up" strip | A separate listing with `cat` set to `registration` for each date that registration opens or closes, with `at` when the page gives an hour. |
+| "Sign up" button | `signup_url`, when sign-up happens on a different page from the description. |
+| One22 ribbon | `yes`, and the "YES scholarship" tag. See section 4.12. |
+| Gold "Financial aid" ribbon | `aid`, `aid_url` and the "Financial aid" tag. See section 4.13. |
+| One listing per section | A separate listing for each meeting time of a course, with the time in the title. |
+
+Three more things keep these features honest.
+
+- **The list of topics lives in two places.** It is in the Topic menu in `template.html` and in `TOPICS` in `build.py`. Change both together, or the subscribe button will point at a calendar that does not exist.
+- **The drawing comes from the title and the tags.** The rules are in `picKey` in `template.html`. When a new kind of program shows up, such as swimming, gymnastics or horses, add a drawing and a rule for it during the same crawl. Draw it from scratch. Never copy a picture or a logo from a provider's site. A provider's own logo or photo goes on a tile only when the provider has sent it and said the calendar may use it.
+- **After the build, spot-check the features.** Open the page, pick a grade and a topic, and confirm that the list, the month view and the subscribe link agree.
+
+### 2.2 Keep these directions current
+
+Every time the site gains a feature, ask what the crawl has to collect or check to keep that feature working, and write it into this file in the same sitting. Do the same when the owner corrects a listing: turn the correction into a rule here, so the next crawl does not repeat the mistake.
+
 ## 3. Two kinds of pages
 
 Some pages load with a plain HTTP fetch. Others are JavaScript apps that return an empty shell unless a real browser renders them.
