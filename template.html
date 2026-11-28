@@ -19,7 +19,7 @@ __HERO__
   <p class="lede">Here are the clubs, camps, sign-up dates, and no-school days for kids in Jackson, Wyoming. Add any of them to your own calendar with one tap.</p>
 
   <section aria-labelledby="soon-h">
-    <h2 id="soon-h">Sign-up dates coming up</h2>
+    <h2 id="soon-h">Sign-ups opening soon</h2>
     <p class="sub">Popular programs fill within hours, so these are the dates to watch.</p>
     <div class="soon" id="soon"></div>
   </section>
@@ -28,7 +28,8 @@ __HERO__
     <h2 id="all-h">Everything on the calendar</h2>
     <div class="filters">
       <div class="chips" role="group" aria-label="Show these kinds of listings">
-        <button class="chip" type="button" data-cat="registration" aria-pressed="true">Sign-up dates</button>
+        <button class="chip" type="button" data-cat="registration" aria-pressed="true">Sign-up opens</button>
+        <button class="chip" type="button" data-cat="deadline" aria-pressed="false">Sign-up deadlines</button>
         <button class="chip" type="button" data-cat="club" aria-pressed="true">Clubs and classes</button>
         <button class="chip" type="button" data-cat="camp" aria-pressed="true">Camps</button>
         <button class="chip" type="button" data-cat="noschool" aria-pressed="true">No-school days</button>
@@ -94,7 +95,8 @@ __HERO__
   var DATA = JSON.parse(document.getElementById('data').textContent);
   var SITE = 'jacksonholecalendar.com';
   var LIVE = location.hostname.replace(/^www\./,'') === SITE;
-  var KIND = {registration:'Sign-up date', club:'Club or class', camp:'Camp', noschool:'School calendar'};
+  function kindOf(e){return e.cat!=='registration'?e.cat:e.reg==='opens'?'registration':'deadline';}
+  var KIND = {registration:'Sign-up opens', deadline:'Sign-up deadline', club:'Club or class', camp:'Camp', noschool:'School calendar'};
   var MON = ['January','February','March','April','May','June','July','August','September','October','November','December'];
   var DOW = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
   function d(s){var p=s.split('-');return new Date(+p[0],p[1]-1,+p[2]);}
@@ -136,14 +138,14 @@ __HERO__
     .sort(function(a,b){return a.start<b.start?-1:a.start>b.start?1:(a.at||'')<(b.at||'')?-1:1;});
 
   // next sign-up dates
-  var soon = upcoming.filter(function(e){return e.cat==='registration';}).slice(0,3);
+  var soon = upcoming.filter(function(e){return kindOf(e)==='registration';}).slice(0,3);
   document.getElementById('soon').innerHTML = soon.length ? soon.map(function(e){
     return '<a href="#'+e.id+'"><span class="d">'+long(e.start)+(e.at?', '+clock(e.at):'')+'</span><span class="t">'+esc(e.title)+'</span><span class="p">'+esc(e.provider)+'</span></a>';
-  }).join('') : '<p class="empty">No sign-up dates are posted right now.</p>';
+  }).join('') : '<p class="empty">No sign-up openings are posted right now.</p>';
 
-  var state = {cats:{registration:true,club:true,camp:true,noschool:true}, grade:'', topic:'', q:''};
+  var state = {cats:{registration:true,deadline:false,club:true,camp:true,noschool:true}, grade:'', topic:'', q:''};
   function match(e){
-    if(!state.cats[e.cat]) return false;
+    if(!state.cats[kindOf(e)]) return false;
     if(state.grade!=='' && e.gmin!=null){var g=+state.grade; if(g<e.gmin||g>e.gmax) return false;}
     if(state.topic && (!e.tags || e.tags.indexOf(state.topic)<0)) return false;
     if(state.q){var hay=(e.title+' '+e.provider+' '+(e.when||'')+' '+(e.note||'')+' '+(e.location||'')+' '+(e.ages||'')+' '+(e.tags||[]).join(' ')).toLowerCase(); if(hay.indexOf(state.q)<0) return false;}
@@ -200,9 +202,9 @@ __HERO__
     if(e.signup) facts.push('Sign-up: '+e.signup.charAt(0).toLowerCase()+e.signup.slice(1));
     if(e.location) facts.push(e.location);
     var thru = e.end ? '<span class="thru">through<br>'+short(e.end)+'</span>' : '';
-    return '<li class="ev'+(nr?' rib'+nr:'')+'" id="'+e.id+'" data-cat="'+e.cat+'">'
+    return '<li class="ev'+(nr?' rib'+nr:'')+'" id="'+e.id+'" data-cat="'+kindOf(e)+'">'
       +'<div class="date"><span class="dow">'+DOW[x.getDay()]+'</span><span class="day">'+x.getDate()+'</span>'+thru+pic(e)+'</div>'
-      +'<div class="body"><span class="kind">'+KIND[e.cat]+'</span>'+(nr?'<div class="ribs">'+(e.yes?YES:'')+(e.aid?'<a class="rb aid" href="'+esc(e.aid_url||e.url)+'" title="This provider offers its own financial aid."><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M8 14.2 2.3 8.6a3.4 3.4 0 0 1 4.8-4.8l.9.9.9-.9a3.4 3.4 0 0 1 4.8 4.8z" fill="currentColor"/></svg>Financial aid</a>':'')+'</div>':'')+'<h3>'+esc(e.title)+'</h3>'
+      +'<div class="body"><span class="kind">'+(e.reg==='other'?'Sign-up date':KIND[kindOf(e)])+'</span>'+(nr?'<div class="ribs">'+(e.yes?YES:'')+(e.aid?'<a class="rb aid" href="'+esc(e.aid_url||e.url)+'" title="This provider offers its own financial aid."><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M8 14.2 2.3 8.6a3.4 3.4 0 0 1 4.8-4.8l.9.9.9-.9a3.4 3.4 0 0 1 4.8 4.8z" fill="currentColor"/></svg>Financial aid</a>':'')+'</div>':'')+'<h3>'+esc(e.title)+'</h3>'
       +(e.cat==='noschool'?'':'<span class="prov">'+esc(e.provider)+'</span>')
       +(facts.length?'<ul class="facts">'+facts.map(function(f){return '<li>'+esc(f)+'</li>';}).join('')+'</ul>':'')
       +(e.when?'<p class="when">'+esc(e.when)+'</p>':'')
@@ -231,8 +233,8 @@ __HERO__
       var key=pre+('0'+dd).slice(-2), ev=by[key]||[];
       h+='<button type="button" class="mday'+(key===sel?' on':'')+(key===today?' today':'')+(key<today?' past':'')+'" data-day="'+key+'" aria-pressed="'+(key===sel)+'" aria-label="'+long(key)+', '+(ev.length===1?'1 listing':ev.length+' listings')+'">'
         +'<span class="mnum">'+dd+'</span>'
-        +'<span class="mdots">'+ev.slice(0,4).map(function(e){return '<i data-cat="'+e.cat+'"></i>';}).join('')+(ev.length>4?'<em>+'+(ev.length-4)+'</em>':'')+'</span>'
-        +'<span class="mtitles">'+ev.slice(0,3).map(function(e){return '<b data-cat="'+e.cat+'">'+esc(e.title)+'</b>';}).join('')+(ev.length>3?'<em>'+(ev.length-3)+' more</em>':'')+'</span></button>';
+        +'<span class="mdots">'+ev.slice(0,4).map(function(e){return '<i data-cat="'+kindOf(e)+'"></i>';}).join('')+(ev.length>4?'<em>+'+(ev.length-4)+'</em>':'')+'</span>'
+        +'<span class="mtitles">'+ev.slice(0,3).map(function(e){return '<b data-cat="'+kindOf(e)+'">'+esc(e.title)+'</b>';}).join('')+(ev.length>3?'<em>'+(ev.length-3)+' more</em>':'')+'</span></button>';
     }
     h+='</div>';
     var day=by[sel]||[];
@@ -263,7 +265,7 @@ __HERO__
     a.hidden=false; a.href='https://calendar.google.com/calendar/r?cid='+encodeURIComponent(w);
     a.textContent='Subscribe to '+label+' in Google Calendar';
     note.innerHTML='This calendar updates on its own. For Apple Calendar or Outlook, <a href="'+w+'">open this link</a>. '
-      +(state.q||!allCats?'A subscription follows the grade and the topic only. It does not follow the search box or the category buttons, and it leaves out no-school days. ':'It leaves out no-school days, which have their own calendar below. ')
+      +(state.q||!allCats?'A subscription follows the grade and the topic only. It does not follow the search box or the category buttons, and it leaves out sign-up deadlines and no-school days. ':'It leaves out sign-up deadlines and no-school days, which have their own calendars below. ')
       +'The one-time button copies exactly what you see now and does not update later.'
       +(LIVE?'':' The subscribe link starts working when this site is live.');
   }
@@ -347,7 +349,8 @@ __HERO__
   // subscribe
   var FEEDS=[
     {f:'all',c:'var(--ink)',n:'Everything',p:'This calendar has every listing on this site.'},
-    {f:'registration',c:'var(--reg)',n:'Sign-up dates',p:'This calendar shows when registration opens and closes.'},
+    {f:'registration',c:'var(--reg)',n:'Sign-up opens',p:'This calendar shows the day registration or a lottery opens.'},
+    {f:'deadlines',c:'var(--dead)',n:'Sign-up deadlines',p:'This calendar shows the last day to sign up, and other dates such as when placements go out.'},
     {f:'clubs',c:'var(--club)',n:'Clubs and classes',p:'This calendar shows the day each session starts.'},
     {f:'camps',c:'var(--camp)',n:'Camps',p:'This calendar shows school-break and summer camps.'},
     {f:'no-school',c:'var(--noschool)',n:'No-school days',p:'This calendar shows TCSD breaks, holidays, and in-service days.'}

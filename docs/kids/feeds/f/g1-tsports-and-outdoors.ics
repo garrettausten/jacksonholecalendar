@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:jhmr-early@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Starts: Kids Ranch seasonal ski and snowboard programs\, Early Seas
@@ -45,7 +45,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:prec-climb2-reg@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;TZID=America/Denver:20261214T080000
 DTEND;TZID=America/Denver:20261214T083000
 SUMMARY:Registration opens for Climbing Club\, Session 2 (Teton County/Jack
@@ -61,7 +61,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jhsc-rockchuck@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Starts: Rockchuck Racers (Jackson Hole Ski and Snowboard Club)
@@ -78,7 +78,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jhsc-lollipopper@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: Nordic Lollipopper Team (Jackson Hole Ski and Snowboard Clu
@@ -97,7 +97,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:prec-climb2@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Starts: Climbing Club\, Session 2 (Teton County/Jackson Parks and R
@@ -114,7 +114,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jhmr-9week@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Starts: Kids Ranch seasonal ski and snowboard programs\, 9-Week Ses
@@ -133,24 +133,8 @@ URL:https://www.jacksonhole.com/mountain-sports-school/kids-seasonal-progra
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:jhyb-winter-deadline@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
-DTSTART;VALUE=DATE:20270108
-DTEND;VALUE=DATE:20270109
-SUMMARY:Registration deadline for Winter Skills clinics (Jackson Hole Youth
-  Basketball)
-DESCRIPTION:Grades 1–5.\nThe deadline covers the Rec Center clinic and th
- e Wilson clinic. The site says registration opens soon and does not give t
- he opening date.\nSign-up: Online.\nThis program takes One22 YES scholarsh
- ips.\nThis provider offers its own financial aid.\nDetails and sign-up: ht
- tps://www.jhyb.org/clinics\nFrom jacksonholecalendar.com/kids. Please conf
- irm dates on the program's page.
-URL:https://www.jhyb.org/clinics
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:jhyb-winter@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Starts: Winter Skills 2027 basketball clinic (Jackson Hole Youth Ba
@@ -168,7 +152,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jhyb-wilson@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Starts: Wilson Winter Skills 2027 basketball clinic (Jackson Hole Y
@@ -186,7 +170,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tss-summer-reg@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Registration opens for 2027 summer camps (Teton Science Schools)
@@ -200,7 +184,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:prec-climb3-reg@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;TZID=America/Denver:20270222T080000
 DTEND;TZID=America/Denver:20270222T083000
 SUMMARY:Registration opens for Climbing Club\, Session 3 (Teton County/Jack
@@ -216,7 +200,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jhmr-spring@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:Starts: Kids Ranch seasonal ski and snowboard programs\, Spring Bre
@@ -235,7 +219,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:prec-climb3@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:Starts: Climbing Club\, Session 3 (Teton County/Jackson Parks and R

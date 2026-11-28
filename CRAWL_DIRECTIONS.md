@@ -43,7 +43,7 @@ The site has features that only work when the crawl fills in certain fields. Fil
 | Grade filter, and the grade calendars people subscribe to | `gmin` and `gmax`, as numbers. Pre-K is -1 and kindergarten is 0. Turn ages into grades when the page gives only ages. Leave both out only when the page gives no age or grade at all. |
 | Topic filter, the topic calendars, and the small drawing on each tile | `tags`. Use only these: Academics, Arts, Financial aid, Free, Homeschool, Music and dance, School-day care, Sports and outdoors, STEM, Test prep and college, YES scholarship. Give every program at least one subject tag. |
 | Month view | `start` for every listing, and `end` for camps and no-school days, so that each day they cover is filled in. A club shows on the day it starts. |
-| "Sign-up dates coming up" strip | A separate listing with `cat` set to `registration` for each date that registration opens or closes, with `at` when the page gives an hour. |
+| "Sign-ups opening soon" strip, and the two sign-up buttons | A separate listing with `cat` set to `registration` for each sign-up date, with `at` when the page gives an hour. Set `reg` on each one: `opens` for the day registration or a lottery opens, `closes` for a deadline or the day a lottery closes, and `other` for anything else, such as the day placement emails go out. The build fails when `reg` is missing. |
 | "Sign up" button | `signup_url`, when sign-up happens on a different page from the description. |
 | One22 ribbon | `yes`, and the "YES scholarship" tag. See section 4.12. |
 | Gold "Financial aid" ribbon | `aid`, `aid_url` and the "Financial aid" tag. See section 4.13. |
@@ -54,6 +54,8 @@ Three more things keep these features honest.
 - **The list of topics lives in two places.** It is in the Topic menu in `template.html` and in `TOPICS` in `build.py`. Change both together, or the subscribe button will point at a calendar that does not exist.
 - **The drawing comes from the title and the tags.** The rules are in `picKey` in `template.html`. When a new kind of program shows up, such as swimming, gymnastics or horses, add a drawing and a rule for it during the same crawl. Draw it from scratch. Never copy a picture or a logo from a provider's site. A provider's own logo or photo goes on a tile only when the provider has sent it and said the calendar may use it.
 - **After the build, spot-check the features.** Open the page, pick a grade and a topic, and confirm that the list, the month view and the subscribe link agree.
+
+- **Opening dates come first.** The owner decided on November 28, 2026 that most families care about the day sign-up opens, not the day it closes. The site shows openings by default. Deadlines sit behind their own "Sign-up deadlines" button and their own calendar, and the grade and topic calendars leave them out. Always record the opening date when a page gives one. Start each title with the action, such as "Registration opens for", "Lottery closes for" or "Registration deadline for", so the kind is plain to a reader.
 
 ### 2.2 Keep these directions current
 

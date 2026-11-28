@@ -2,7 +2,7 @@
 :root{
   --paper:#f5eedf; --surface:#fffaf0; --ink:#22302b; --muted:#5b645d; --line:#dccfb6;
   --reg:#a3341f; --club:#1f5c4a; --camp:#23527c; --noschool:#7a5809;
-  --reg-bg:#f6dfd3; --club-bg:#dcebdf; --camp-bg:#dbe6ef; --noschool-bg:#f3e4bd;
+  --dead:#6a5a52; --dead-bg:#ece4da; --reg-bg:#f6dfd3; --club-bg:#dcebdf; --camp-bg:#dbe6ef; --noschool-bg:#f3e4bd;
   --sign:#5b3f2a; --sign-ink:#f7ecd2; --yes:#5c3d00; --yes-bg:#f3c84b; --yes-line:#b98a12; --yes-star:#fff3c4;
   --sky1:#1c3557; --sky2:#b96a86; --sky3:#f6c78e; --sun:#ffe7b3; --range:#3b5777; --range2:#587597; --snow:#f6efe6; --hills:#2b4a3e; --fore:#172f29; --tree:#10241f; --stars:0;
   --poster:"Alfa Slab One","Rockwell","Georgia",serif;
@@ -14,7 +14,7 @@
   :root:not([data-theme="light"]){
   --paper:#111918; --surface:#1a2423; --ink:#efe6d2; --muted:#a6ad9f; --line:#34413c;
   --reg:#f08e6f; --club:#74c9a4; --camp:#86b8e6; --noschool:#e3bd5a;
-  --reg-bg:#3b2019; --club-bg:#15322a; --camp-bg:#172b40; --noschool-bg:#33290f;
+  --dead:#c2b3a8; --dead-bg:#2a2623; --reg-bg:#3b2019; --club-bg:#15322a; --camp-bg:#172b40; --noschool-bg:#33290f;
   --sign:#3f2c1e; --sign-ink:#f1e3c2; --yes:#2b1e00; --yes-bg:#e0b43a; --yes-line:#8a6d1c; --yes-star:#fff3c4;
   --sky1:#070f1d; --sky2:#14233d; --sky3:#2f3f63; --sun:#f1ead6; --range:#1e2f47; --range2:#2c4160; --snow:#c5cfdc; --hills:#12231d; --fore:#0a1411; --tree:#060d0b; --stars:1;
   color-scheme:dark;
@@ -23,7 +23,7 @@
 :root[data-theme="dark"]{
   --paper:#111918; --surface:#1a2423; --ink:#efe6d2; --muted:#a6ad9f; --line:#34413c;
   --reg:#f08e6f; --club:#74c9a4; --camp:#86b8e6; --noschool:#e3bd5a;
-  --reg-bg:#3b2019; --club-bg:#15322a; --camp-bg:#172b40; --noschool-bg:#33290f;
+  --dead:#c2b3a8; --dead-bg:#2a2623; --reg-bg:#3b2019; --club-bg:#15322a; --camp-bg:#172b40; --noschool-bg:#33290f;
   --sign:#3f2c1e; --sign-ink:#f1e3c2; --yes:#2b1e00; --yes-bg:#e0b43a; --yes-line:#8a6d1c; --yes-star:#fff3c4;
   --sky1:#070f1d; --sky2:#14233d; --sky3:#2f3f63; --sun:#f1ead6; --range:#1e2f47; --range2:#2c4160; --snow:#c5cfdc; --hills:#12231d; --fore:#0a1411; --tree:#060d0b; --stars:1;
   color-scheme:dark;
@@ -165,3 +165,5 @@ footer p{max-width:68ch;margin:0 0 8px}
 .mine p{margin:8px 0 0;color:var(--muted);font-size:.9rem}
 
 .pic{width:36px;height:36px;margin:10px auto 0;display:block;color:var(--c);fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+
+.chip[data-cat="deadline"]{--c:var(--dead)} .ev[data-cat="deadline"]{--c:var(--dead);--cb:var(--dead-bg)} .mgrid [data-cat="deadline"]{--c:var(--dead)}

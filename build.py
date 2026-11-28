@@ -31,7 +31,8 @@ END:VTIMEZONE""".splitlines()
 
 FEEDS = {
     "all": ("Jackson Hole Calendar: Everything", None),
-    "registration": ("Jackson Hole Calendar: Sign-up dates", "registration"),
+    "registration": ("Jackson Hole Calendar: Sign-up opens", "opens"),
+    "deadlines": ("Jackson Hole Calendar: Sign-up deadlines", "deadline"),
     "clubs": ("Jackson Hole Calendar: Clubs and classes", "club"),
     "camps": ("Jackson Hole Calendar: Camps", "camp"),
     "no-school": ("Jackson Hole Calendar: No-school days", "noschool"),
@@ -133,10 +134,16 @@ def filtered(evs, g, t):
     out = []
     for e in evs:
         if e["cat"] == "noschool": continue
+        if kind(e) == "deadline": continue
         if g is not None and e.get("gmin") is not None and not (e["gmin"] <= g <= e["gmax"]): continue
         if t is not None and t not in e.get("tags", []): continue
         out.append(e)
     return out
+
+def kind(e):
+    """Sign-up dates split in two: the day sign-up opens, and every other sign-up date."""
+    if e["cat"] != "registration": return e["cat"]
+    return "opens" if e.get("reg") == "opens" else "deadline"
 
 def validate(data):
     ids, errs = set(), []
@@ -146,6 +153,7 @@ def validate(data):
         for k in ("cat", "title", "provider", "start", "url"):
             if not e.get(k): errs.append(f"{e['id']}: missing {k}")
         if e["cat"] not in ("registration", "club", "camp", "noschool"): errs.append(f"{e['id']}: bad cat")
+        if e["cat"] == "registration" and e.get("reg") not in ("opens", "closes", "other"): errs.append(f"{e['id']}: registration needs reg = opens, closes or other")
         try:
             s = d(e["start"])
             if e.get("end") and d(e["end"]) < s: errs.append(f"{e['id']}: end before start")
@@ -163,7 +171,7 @@ def main():
     (KIDS / "e").mkdir(parents=True, exist_ok=True)
     evs = sorted(data["events"], key=lambda e: (e["start"], e.get("at", "")))
     for slug, (name, cat) in FEEDS.items():
-        sel = [e for e in evs if cat is None or e["cat"] == cat]
+        sel = [e for e in evs if cat is None or kind(e) == cat]
         (KIDS / "feeds" / f"{slug}.ics").write_text(vcal(name, sel, stamp), encoding="utf-8", newline="")
     fdir = KIDS / "feeds" / "f"
     fdir.mkdir(parents=True, exist_ok=True)
@@ -193,7 +201,7 @@ def main():
     html = fill((ROOT / "template.html").read_text(encoding="utf-8"), "kids")
     payload = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     (KIDS / "index.html").write_text(html.replace("__DATA__", payload), encoding="utf-8")
-    slim = [{k: e[k] for k in ("cat", "title", "provider", "start", "end") if k in e} for e in evs]
+    slim = [{k: e[k] for k in ("cat", "reg", "title", "provider", "start", "end") if k in e} for e in evs]
     home = fill((ROOT / "home_template.html").read_text(encoding="utf-8"), "home")
     (SITE / "index.html").write_text(home.replace("__DATA__", json.dumps(slim, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")), encoding="utf-8")
     (SITE / "CNAME").write_text(DOMAIN + "\n")

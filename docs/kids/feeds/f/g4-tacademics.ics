@@ -8,37 +8,8 @@ X-WR-TIMEZONE:America/Denver
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:tlc-winter-apply@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Application closes for Winter 2027 Afterschool Clubs (Teton Literac
- y Center)
-DESCRIPTION:Grades K–5.\nCost: Free.\nPlacement is by lottery. Families w
- ho apply after November 29 go on the waitlist.\nSign-up: Lottery.\nDetails
-  and sign-up: https://www.tetonliteracy.org/afterschool-clubs.html\nFrom j
- acksonholecalendar.com/kids. Please confirm dates on the program's page.
-LOCATION:Clubs meet at Jackson\, Colter\, and Munger elementary schools.
-URL:https://www.tetonliteracy.org/afterschool-clubs.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tlc-winter-placement@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Placement emails go out for Winter 2027 Afterschool Clubs (Teton Li
- teracy Center)
-DESCRIPTION:Grades K–5.\nCost: Free.\nFamilies need to confirm their chil
- d's spot within a few days of the email.\nSign-up: Lottery.\nDetails and s
- ign-up: https://www.tetonliteracy.org/afterschool-clubs.html\nFrom jackson
- holecalendar.com/kids. Please confirm dates on the program's page.
-URL:https://www.tetonliteracy.org/afterschool-clubs.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:rad-study@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: Study Sphere (Radical Minds Academy)
@@ -53,7 +24,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-brain@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Starts: Brain Games Club (Radical Minds Academy)
@@ -68,7 +39,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tlc-winter-clubs@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Starts: Winter 2027 Afterschool Clubs (Teton Literacy Center)
@@ -84,7 +55,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-study-spring@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270406
 SUMMARY:Starts: Study Sphere\, spring session (Radical Minds Academy)
@@ -99,7 +70,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-math-spring@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:Starts: Problem Solved! Math Club (Radical Minds Academy)
@@ -114,7 +85,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-brain-spring@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:Starts: Brain Games Club\, spring session (Radical Minds Academy)

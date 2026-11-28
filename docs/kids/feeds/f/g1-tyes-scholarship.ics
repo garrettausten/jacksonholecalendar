@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:prec-winterbreak-reg@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;TZID=America/Denver:20261130T120000
 DTEND;TZID=America/Denver:20261130T123000
 SUMMARY:Registration opens for Winter Break Adventure Days (Teton County/Ja
@@ -43,7 +43,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jhcm-lottery-open@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Lottery opens for winter afterschool programs (Jackson Hole Childre
@@ -58,7 +58,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:prec-kidsclub2-lottery@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Lottery opens for Kids Club\, Winter Session (Teton County/Jackson 
@@ -74,23 +74,8 @@ URL:https://tetoncountywy.gov/2764/Kids-Club
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:jhcm-lottery-close@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Lottery closes for winter afterschool programs (Jackson Hole Childr
- en's Museum)
-DESCRIPTION:Grades K–5.\nCost: $300.\nResults go out December 14\, and fa
- milies must register by December 18.\nSign-up: Lottery.\nThis program take
- s One22 YES scholarships.\nDetails and sign-up: https://www.jhchildrensmus
- eum.org/afterschool-program\nFrom jacksonholecalendar.com/kids. Please con
- firm dates on the program's page.
-URL:https://www.jhchildrensmuseum.org/afterschool-program
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:prec-climb2-reg@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;TZID=America/Denver:20261214T080000
 DTEND;TZID=America/Denver:20261214T083000
 SUMMARY:Registration opens for Climbing Club\, Session 2 (Teton County/Jack
@@ -106,7 +91,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:prec-winterbreak@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261231
 SUMMARY:Winter Break Adventure Days (Teton County/Jackson Parks and Recreat
@@ -123,7 +108,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:prec-jan-reg@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;TZID=America/Denver:20261228T120000
 DTEND;TZID=America/Denver:20261228T123000
 SUMMARY:Registration opens for the January 15 and January 18 Adventure Days
@@ -139,7 +124,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jhsc-rockchuck@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Starts: Rockchuck Racers (Jackson Hole Ski and Snowboard Club)
@@ -156,7 +141,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dw-spring@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Spring 2027 dance classes begin (Dancers' Workshop)
@@ -171,7 +156,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:prec-kidsclub2@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: Kids Club afterschool program\, Session 2 (Teton County/Jac
@@ -192,7 +177,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aa-mon-under-the-sea-k2@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: After School Art: Under the Sea (Art Association of Jackson
@@ -209,7 +194,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aa-mon-3d-sculpture-k2@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: After School Art: 3D Sculpture (Art Association of Jackson 
@@ -226,7 +211,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tms-adventures-in-sound-12-winter@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: Adventures in Sound\, winter session (Teton Music School)
@@ -242,7 +227,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tms-group-uke-12-winter@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: Group Uke\, winter session (Teton Music School)
@@ -258,7 +243,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jhsc-lollipopper@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: Nordic Lollipopper Team (Jackson Hole Ski and Snowboard Clu
@@ -277,7 +262,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:prec-climb2@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Starts: Climbing Club\, Session 2 (Teton County/Jackson Parks and R
@@ -294,7 +279,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aa-tue-handbuilding-projects-k2@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Starts: After School Art: Handbuilding Projects (Art Association of
@@ -311,7 +296,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aa-wed-stamps-and-patterns-k2@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Starts: After School Art: Stamps and Patterns (Art Association of J
@@ -328,7 +313,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aa-wed-nature-and-animals-k2@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Starts: After School Art: Nature and Animals (Art Association of Ja
@@ -345,7 +330,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aa-thu-handbuilding-projects-k2@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Starts: After School Art: Handbuilding Projects (Art Association of
@@ -362,7 +347,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aa-thu-dinosaurs-k2@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Starts: After School Art: Dinosaurs! (Art Association of Jackson Ho
@@ -378,24 +363,8 @@ URL:https://artassociation.org/youth-art-classes-jackson-wy/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:jhyb-winter-deadline@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
-DTSTART;VALUE=DATE:20270108
-DTEND;VALUE=DATE:20270109
-SUMMARY:Registration deadline for Winter Skills clinics (Jackson Hole Youth
-  Basketball)
-DESCRIPTION:Grades 1–5.\nThe deadline covers the Rec Center clinic and th
- e Wilson clinic. The site says registration opens soon and does not give t
- he opening date.\nSign-up: Online.\nThis program takes One22 YES scholarsh
- ips.\nThis provider offers its own financial aid.\nDetails and sign-up: ht
- tps://www.jhyb.org/clinics\nFrom jacksonholecalendar.com/kids. Please conf
- irm dates on the program's page.
-URL:https://www.jhyb.org/clinics
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:musicland-winter@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Starts: Winter Suzuki violin\, piano\, and cello classes (MusicLand
@@ -413,7 +382,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jhyb-winter@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Starts: Winter Skills 2027 basketball clinic (Jackson Hole Youth Ba
@@ -431,7 +400,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jhcm-wed@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Starts: Wednesday Afterschool: Enchanted Earth (Jackson Hole Childr
@@ -448,7 +417,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jhyb-wilson@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Starts: Wilson Winter Skills 2027 basketball clinic (Jackson Hole Y
@@ -466,7 +435,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:prec-jan15@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:No School Adventure Day (Teton County/Jackson Parks and Recreation)
@@ -481,7 +450,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:prec-jan18@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:No School Adventure Day (Teton County/Jackson Parks and Recreation)
@@ -496,7 +465,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:prec-feb-reg@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;TZID=America/Denver:20270125T120000
 DTEND;TZID=America/Denver:20270125T123000
 SUMMARY:Registration opens for the February 12 and February 15 Adventure Da
@@ -512,7 +481,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tss-summer-reg@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Registration opens for 2027 summer camps (Teton Science Schools)
@@ -526,7 +495,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:prec-feb12@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:No School Adventure Day (Teton County/Jackson Parks and Recreation)
@@ -541,7 +510,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:prec-feb15@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:No School Adventure Day (Teton County/Jackson Parks and Recreation)
@@ -556,7 +525,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:prec-climb3-reg@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;TZID=America/Denver:20270222T080000
 DTEND;TZID=America/Denver:20270222T083000
 SUMMARY:Registration opens for Climbing Club\, Session 3 (Teton County/Jack
@@ -572,7 +541,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:prec-springbreak-reg@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;TZID=America/Denver:20270222T120000
 DTEND;TZID=America/Denver:20270222T123000
 SUMMARY:Registration opens for Spring Break Adventure Days (Teton County/Ja
@@ -588,7 +557,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tms-adventures-in-sound-12-spring@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Starts: Adventures in Sound\, spring session (Teton Music School)
@@ -604,7 +573,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tms-group-uke-12-spring@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Starts: Group Uke\, spring session (Teton Music School)
@@ -620,7 +589,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:prec-springbreak@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270403
 SUMMARY:Spring Break Adventure Days (Teton County/Jackson Parks and Recreat
@@ -637,7 +606,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:prec-kidsclub3@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270406
 SUMMARY:Starts: Kids Club afterschool program\, Session 3 (Teton County/Jac
@@ -655,7 +624,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:prec-apr-reg@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;TZID=America/Denver:20270405T120000
 DTEND;TZID=America/Denver:20270405T123000
 SUMMARY:Registration opens for the April 23 Adventure Day (Teton County/Jac
@@ -671,7 +640,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:prec-climb3@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:Starts: Climbing Club\, Session 3 (Teton County/Jackson Parks and R
@@ -688,7 +657,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:prec-apr23@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:No School Adventure Day (Teton County/Jackson Parks and Recreation)

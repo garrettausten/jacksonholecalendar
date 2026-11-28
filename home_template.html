@@ -52,7 +52,7 @@ __HERO__
   var n=new Date(),today=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2);
   var up=E.filter(function(e){return (e.end||e.start)>=today;});
   document.getElementById('kids-sum').textContent='Here are '+up.length+' clubs, camps, sign-up dates, and no-school days for kids, from preschool through high school.';
-  var reg=up.filter(function(e){return e.cat==='registration';}).slice(0,4);
+  var reg=up.filter(function(e){return e.cat==='registration'&&e.reg==='opens';}).slice(0,4);
   document.getElementById('next').innerHTML=reg.map(function(e){var x=d(e.start);
     return '<li><span class="d">'+DOW[x.getDay()]+', '+MON[x.getMonth()]+' '+x.getDate()+'</span><span>'+esc(e.title)+'<span class="p">'+esc(e.provider)+'</span></span></li>';}).join('');
   if(location.hostname.replace(/^www\./,'')!=='jacksonholecalendar.com') document.getElementById('kids').href='kids/index.html';

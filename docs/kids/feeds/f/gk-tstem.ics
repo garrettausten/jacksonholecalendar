@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:jhcm-lottery-open@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Lottery opens for winter afterschool programs (Jackson Hole Childre
@@ -23,23 +23,8 @@ URL:https://www.jhchildrensmuseum.org/afterschool-program
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:jhcm-lottery-close@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Lottery closes for winter afterschool programs (Jackson Hole Childr
- en's Museum)
-DESCRIPTION:Grades K–5.\nCost: $300.\nResults go out December 14\, and fa
- milies must register by December 18.\nSign-up: Lottery.\nThis program take
- s One22 YES scholarships.\nDetails and sign-up: https://www.jhchildrensmus
- eum.org/afterschool-program\nFrom jacksonholecalendar.com/kids. Please con
- firm dates on the program's page.
-URL:https://www.jhchildrensmuseum.org/afterschool-program
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:rad-homeschool-robotics@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: Robotics for Homeschoolers (Radical Minds Academy)
@@ -56,7 +41,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-robotics-explorers@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Starts: Robotics Explorers Club (Radical Minds Academy)
@@ -71,7 +56,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-robotics-innovators@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Starts: Robotics Innovators Club (Radical Minds Academy)
@@ -86,7 +71,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jhcm-wed@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Starts: Wednesday Afterschool: Enchanted Earth (Jackson Hole Childr
@@ -103,7 +88,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-robotics-explorers-spring@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:Starts: Robotics Explorers\, spring session (Radical Minds Academy)
@@ -118,7 +103,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rad-robotics-innovators-spring@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:Starts: Robotics Innovators\, spring session (Radical Minds Academy

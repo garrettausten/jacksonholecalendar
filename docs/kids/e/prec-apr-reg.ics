@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:prec-apr-reg@jacksonholecalendar.com
-DTSTAMP:20261128T211409Z
+DTSTAMP:20261128T215114Z
 DTSTART;TZID=America/Denver:20270405T120000
 DTEND;TZID=America/Denver:20270405T123000
 SUMMARY:Registration opens for the April 23 Adventure Day (Teton County/Jac

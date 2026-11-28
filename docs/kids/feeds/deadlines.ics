@@ -1,0 +1,70 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//jacksonholecalendar.com//Kids Programs//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jackson Hole Calendar: Sign-up deadlines
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:tlc-winter-apply@jacksonholecalendar.com
+DTSTAMP:20261128T215114Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Application closes for Winter 2027 Afterschool Clubs (Teton Literac
+ y Center)
+DESCRIPTION:Grades K–5.\nCost: Free.\nPlacement is by lottery. Families w
+ ho apply after November 29 go on the waitlist.\nSign-up: Lottery.\nDetails
+  and sign-up: https://www.tetonliteracy.org/afterschool-clubs.html\nFrom j
+ acksonholecalendar.com/kids. Please confirm dates on the program's page.
+LOCATION:Clubs meet at Jackson\, Colter\, and Munger elementary schools.
+URL:https://www.tetonliteracy.org/afterschool-clubs.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tlc-winter-placement@jacksonholecalendar.com
+DTSTAMP:20261128T215114Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Placement emails go out for Winter 2027 Afterschool Clubs (Teton Li
+ teracy Center)
+DESCRIPTION:Grades K–5.\nCost: Free.\nFamilies need to confirm their chil
+ d's spot within a few days of the email.\nSign-up: Lottery.\nDetails and s
+ ign-up: https://www.tetonliteracy.org/afterschool-clubs.html\nFrom jackson
+ holecalendar.com/kids. Please confirm dates on the program's page.
+URL:https://www.tetonliteracy.org/afterschool-clubs.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jhcm-lottery-close@jacksonholecalendar.com
+DTSTAMP:20261128T215114Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Lottery closes for winter afterschool programs (Jackson Hole Childr
+ en's Museum)
+DESCRIPTION:Grades K–5.\nCost: $300.\nResults go out December 14\, and fa
+ milies must register by December 18.\nSign-up: Lottery.\nThis program take
+ s One22 YES scholarships.\nDetails and sign-up: https://www.jhchildrensmus
+ eum.org/afterschool-program\nFrom jacksonholecalendar.com/kids. Please con
+ firm dates on the program's page.
+URL:https://www.jhchildrensmuseum.org/afterschool-program
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jhyb-winter-deadline@jacksonholecalendar.com
+DTSTAMP:20261128T215114Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Registration deadline for Winter Skills clinics (Jackson Hole Youth
+  Basketball)
+DESCRIPTION:Grades 1–5.\nThe deadline covers the Rec Center clinic and th
+ e Wilson clinic. The site says registration opens soon and does not give t
+ he opening date.\nSign-up: Online.\nThis program takes One22 YES scholarsh
+ ips.\nThis provider offers its own financial aid.\nDetails and sign-up: ht
+ tps://www.jhyb.org/clinics\nFrom jacksonholecalendar.com/kids. Please conf
+ irm dates on the program's page.
+URL:https://www.jhyb.org/clinics
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
