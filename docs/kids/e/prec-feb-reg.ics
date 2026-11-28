@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//jacksonholecalendar.com//Kids Programs//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jackson Hole Calendar
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Denver
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0600
+TZNAME:MDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0700
+TZNAME:MST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:prec-feb-reg@jacksonholecalendar.com
+DTSTAMP:20261128T025840Z
+DTSTART;TZID=America/Denver:20270125T120000
+DTEND;TZID=America/Denver:20270125T123000
+SUMMARY:Registration opens for the February 12 and February 15 Adventure Da
+ ys (Teton County/Jackson Parks and Recreation)
+DESCRIPTION:Pre-K–grade 5.\nCost: $55 a day.\nRegistration is first come\
+ , first served\, and each day is a separate sign-up.\nSign-up: First come\
+ , first served.\nDetails and sign-up: https://secure.rec1.com/WY/teton-cou
+ nty-wy/catalog\nFrom jacksonholecalendar.com/kids. Please confirm dates on
+  the program's page.
+LOCATION:Davey Jackson Elementary School
+URL:https://tetoncountywy.gov/2816/No-School-Adventure-Days
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

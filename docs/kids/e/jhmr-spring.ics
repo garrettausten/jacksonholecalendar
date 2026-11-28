@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//jacksonholecalendar.com//Kids Programs//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jackson Hole Calendar
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:jhmr-spring@jacksonholecalendar.com
+DTSTAMP:20261128T025840Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Starts: Kids Ranch seasonal ski and snowboard programs\, Spring Bre
+ ak Session (Jackson Hole Mountain Resort)
+DESCRIPTION:Runs Mar. 17 through Apr. 4.\nScouts (ages 3–4) meet Wednesda
+ y\, Saturday\, or Sunday. Rangers (ages 5–7) and Teton Village Racers an
+ d Riders (ages 8–14) meet Saturday. Sessions run 9:00 AM–3:00 PM.\nAge
+ s 3–14.\nCost: $550.\nLunch is included. A season pass is not included.\
+ nSign-up: Online.\nDetails and sign-up: https://www.jacksonhole.com/mounta
+ in-sports-school/kids-seasonal-programs\nFrom jacksonholecalendar.com/kids
+ . Please confirm dates on the program's page.
+LOCATION:Teton Village
+URL:https://www.jacksonhole.com/mountain-sports-school/kids-seasonal-progra
+ ms
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

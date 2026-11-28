@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//jacksonholecalendar.com//Kids Programs//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jackson Hole Calendar
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:musicland-winter@jacksonholecalendar.com
+DTSTAMP:20261128T025840Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Starts: Winter Suzuki violin\, piano\, and cello classes (MusicLand
+ )
+DESCRIPTION:Runs Jan. 11 through Mar. 19.\nPrivate and group lessons meet w
+ eekly.\nAges 4–18.\nFamilies must set up an observation before they regi
+ ster. Call 307-690-0974 or email michelle@musiclandjh.org. Scholarships ar
+ e available.\nSign-up: Call or email first.\nDetails and sign-up: https://
+ www.musiclandjh.org\nFrom jacksonholecalendar.com/kids. Please confirm dat
+ es on the program's page.
+LOCATION:Center for the Arts studios
+URL:https://www.musiclandjh.org
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

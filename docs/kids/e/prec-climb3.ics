@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//jacksonholecalendar.com//Kids Programs//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jackson Hole Calendar
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:prec-climb3@jacksonholecalendar.com
+DTSTAMP:20261128T025840Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Starts: Climbing Club\, Session 3 (Teton County/Jackson Parks and R
+ ecreation)
+DESCRIPTION:Runs Apr. 6 through May. 13.\nTuesdays and Thursdays on regular
+  school days\, 3:05–5:30 PM\nThe page does not list grades or price.\nSi
+ gn-up: First come\, first served.\nDetails and sign-up: https://secure.rec
+ 1.com/WY/teton-county-wy/catalog\nFrom jacksonholecalendar.com/kids. Pleas
+ e confirm dates on the program's page.
+LOCATION:Recreation Center climbing gym
+URL:https://tetoncountywy.gov/2832/Climbing-Club
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

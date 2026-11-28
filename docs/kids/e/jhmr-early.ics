@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//jacksonholecalendar.com//Kids Programs//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jackson Hole Calendar
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:jhmr-early@jacksonholecalendar.com
+DTSTAMP:20261128T025840Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Starts: Kids Ranch seasonal ski and snowboard programs\, Early Seas
+ on (Jackson Hole Mountain Resort)
+DESCRIPTION:Runs Dec. 2 through Dec. 20.\nScouts (ages 3–4) meet Wednesda
+ y\, Thursday\, Saturday\, or Sunday. Rangers (ages 5–7) and Teton Villag
+ e Racers and Riders (ages 8–14) meet Saturday or Sunday. Sessions run 9:
+ 00 AM–3:00 PM.\nAges 3–14.\nCost: $550.\nLunch is included. A season p
+ ass is not included.\nSign-up: Online.\nDetails and sign-up: https://www.j
+ acksonhole.com/mountain-sports-school/kids-seasonal-programs\nFrom jackson
+ holecalendar.com/kids. Please confirm dates on the program's page.
+LOCATION:Teton Village
+URL:https://www.jacksonhole.com/mountain-sports-school/kids-seasonal-progra
+ ms
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

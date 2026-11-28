@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//jacksonholecalendar.com//Kids Programs//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jackson Hole Calendar
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:tcsd-0115@jacksonholecalendar.com
+DTSTAMP:20261128T025840Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:No school: teacher in-service
+DESCRIPTION:Details and sign-up: https://www.tcsd.org/calendar-events/schoo
+ l-year-calendars\nFrom jacksonholecalendar.com/kids. Please confirm dates 
+ on the program's page.
+URL:https://www.tcsd.org/calendar-events/school-year-calendars
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

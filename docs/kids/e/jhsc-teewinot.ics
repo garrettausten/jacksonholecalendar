@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//jacksonholecalendar.com//Kids Programs//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jackson Hole Calendar
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:jhsc-teewinot@jacksonholecalendar.com
+DTSTAMP:20261128T025840Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Starts: Nordic Teewinot Team (Jackson Hole Ski and Snowboard Club)
+DESCRIPTION:Runs Jan. 4 through Mar. 18.\nMondays and Wednesdays\, or Tuesd
+ ays and Thursdays\, 3:45–5:15 PM\nGrades 2–3 (recommended).\nCost: $92
+ 5\, plus a $50 trail pass and a work deposit.\nThe page does not give a re
+ gistration deadline. Need-based scholarships are available.\nSign-up: Onli
+ ne.\nDetails and sign-up: https://jhski.skiclubpro.team/registration/290/s
+ tart\nFrom jacksonholecalendar.com/kids. Please confirm dates on the progr
+ am's page.
+LOCATION:Trail Creek Ranch\, Wilson
+URL:https://jhskiclub.org/programs/teewinot-team
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

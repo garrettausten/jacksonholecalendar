@@ -1,0 +1,158 @@
+{
+ "note": "Where each organization posts its kids' programs. The weekly crawl reads every page listed here.",
+ "sources": [
+  {
+   "org": "Radical Minds Academy / Teton Tutors",
+   "pages": [
+    {
+     "url": "https://www.radicalmindsacademy.org/after-school-winter",
+     "what": "Winter afterschool clubs and test prep (Jan–Mar)",
+     "public": true
+    },
+    {
+     "url": "https://www.radicalmindsacademy.org/after-school-spring",
+     "what": "Spring afterschool clubs and test prep (Apr–Jun)",
+     "public": true
+    },
+    {
+     "url": "https://www.radicalmindsacademy.org/after-school-fall",
+     "what": "Fall afterschool clubs (Sep–Dec)",
+     "public": true
+    },
+    {
+     "url": "https://www.radicalmindsacademy.org/afterschool-clubs",
+     "what": "Afterschool landing page; currently repeats the fall clubs",
+     "public": true
+    },
+    {
+     "url": "https://www.radicalmindsacademy.org/daytime-clubs",
+     "what": "Robotics for Homeschoolers",
+     "public": true
+    },
+    {
+     "url": "https://www.radicalmindsacademy.org/daytime-spring",
+     "what": "Daytime classes, members only; not listed on the calendar",
+     "public": false
+    },
+    {
+     "url": "https://www.radicalmindsacademy.org/daytime-fall",
+     "what": "Daytime classes, members only; not listed on the calendar",
+     "public": false
+    },
+    {
+     "url": "https://www.radicalmindsacademy.org/202627-calendar",
+     "what": "RadAcad year calendar; dates are in an image and a PDF",
+     "public": false
+    },
+    {
+     "url": "https://www.tetontutors.org/act-sat-test-prep",
+     "what": "Test prep overview; points to the RadAcad spring page for dates",
+     "public": true
+    },
+    {
+     "url": "https://www.tetontutors.org/",
+     "what": "Home page; mentions clubs but lists no dates",
+     "public": true
+    }
+   ]
+  },
+  {
+   "org": "Teton County/Jackson Parks and Recreation",
+   "pages": [
+    {
+     "url": "https://tetoncountywy.gov/2764/Kids-Club"
+    },
+    {
+     "url": "https://tetoncountywy.gov/2816/No-School-Adventure-Days"
+    },
+    {
+     "url": "https://tetoncountywy.gov/2832/Climbing-Club"
+    },
+    {
+     "url": "https://tetoncountywy.gov/1421/Camp-Jackson"
+    },
+    {
+     "url": "https://tetoncountywy.gov/2850/Homeschool-PE"
+    },
+    {
+     "url": "https://tetoncountywy.gov/1402/Youth-Sports"
+    }
+   ]
+  },
+  {
+   "org": "Teton Literacy Center",
+   "pages": [
+    {
+     "url": "https://form.jotform.com/262944920871162"
+    }
+   ]
+  },
+  {
+   "org": "Teton Science Schools",
+   "pages": [
+    {
+     "url": "https://www.tetonscience.org/summer-camp/"
+    }
+   ]
+  },
+  {
+   "org": "Jackson Hole Mountain Resort",
+   "pages": [
+    {
+     "url": "https://www.jacksonhole.com/mountain-sports-school/kids-seasonal-programs"
+    },
+    {
+     "url": "https://www.jacksonhole.com/summer-programs"
+    }
+   ]
+  },
+  {
+   "org": "Dancers' Workshop",
+   "pages": [
+    {
+     "url": "https://www.dwjh.org/school"
+    }
+   ]
+  },
+  {
+   "org": "Art Association of Jackson Hole",
+   "pages": [
+    {
+     "url": "https://artassociation.org/youth-art-classes-jackson-wy/"
+    }
+   ]
+  },
+  {
+   "org": "History Jackson Hole",
+   "pages": [
+    {
+     "url": "https://jacksonholehistory.org/learn/archives-research/events/summer-history-camps/"
+    }
+   ]
+  },
+  {
+   "org": "Wyoming Wildlife Federation",
+   "pages": [
+    {
+     "url": "https://wyomingwildlife.org/jackson-summer-camps/"
+    }
+   ]
+  },
+  {
+   "org": "Coombs Outdoors",
+   "pages": [
+    {
+     "url": "https://www.coombsoutdoors.org/programs"
+    }
+   ]
+  },
+  {
+   "org": "Teton County School District",
+   "pages": [
+    {
+     "url": "https://www.tcsd.org/calendar-events/school-year-calendars"
+    }
+   ]
+  }
+ ]
+}

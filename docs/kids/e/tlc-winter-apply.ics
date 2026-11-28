@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//jacksonholecalendar.com//Kids Programs//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jackson Hole Calendar
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:tlc-winter-apply@jacksonholecalendar.com
+DTSTAMP:20261128T025840Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Application closes for Winter 2027 Afterschool Clubs (Teton Literac
+ y Center)
+DESCRIPTION:Grades K–5.\nCost: Free.\nPlacement is by lottery. Families w
+ ho apply after November 29 go on the waitlist.\nSign-up: Lottery.\nDetails
+  and sign-up: https://www.tetonliteracy.org/afterschool-clubs.html\nFrom j
+ acksonholecalendar.com/kids. Please confirm dates on the program's page.
+LOCATION:Clubs meet at Jackson\, Colter\, and Munger elementary schools.
+URL:https://www.tetonliteracy.org/afterschool-clubs.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

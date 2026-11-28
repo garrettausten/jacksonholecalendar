@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//jacksonholecalendar.com//Kids Programs//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jackson Hole Calendar
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:tlc-winter-placement@jacksonholecalendar.com
+DTSTAMP:20261128T025840Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Placement emails go out for Winter 2027 Afterschool Clubs (Teton Li
+ teracy Center)
+DESCRIPTION:Grades K–5.\nCost: Free.\nFamilies need to confirm their chil
+ d's spot within a few days of the email.\nSign-up: Lottery.\nDetails and s
+ ign-up: https://www.tetonliteracy.org/afterschool-clubs.html\nFrom jackson
+ holecalendar.com/kids. Please confirm dates on the program's page.
+URL:https://www.tetonliteracy.org/afterschool-clubs.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

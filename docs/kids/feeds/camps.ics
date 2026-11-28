@@ -1,0 +1,118 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//jacksonholecalendar.com//Kids Programs//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jackson Hole Calendar: Camps
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:prec-winterbreak@jacksonholecalendar.com
+DTSTAMP:20261128T025840Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261231
+SUMMARY:Winter Break Adventure Days (Teton County/Jackson Parks and Recreat
+ ion)
+DESCRIPTION:December 23\, 28\, 29\, and 30. The day runs 8:30 AM–5:00 PM.
+ \nPre-K–grade 5.\nCost: $55 a day.\nRegistration opens November 30 at 12
+ :00 PM.\nSign-up: First come\, first served.\nDetails and sign-up: https:/
+ /secure.rec1.com/WY/teton-county-wy/catalog\nFrom jacksonholecalendar.com/
+ kids. Please confirm dates on the program's page.
+LOCATION:Davey Jackson Elementary School
+URL:https://tetoncountywy.gov/2816/No-School-Adventure-Days
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:prec-jan15@jacksonholecalendar.com
+DTSTAMP:20261128T025840Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:No School Adventure Day (Teton County/Jackson Parks and Recreation)
+DESCRIPTION:The day runs 8:30 AM–5:00 PM.\nPre-K–grade 5.\nCost: $55 a 
+ day.\nRegistration opens December 28 at 12:00 PM.\nSign-up: First come\, f
+ irst served.\nDetails and sign-up: https://secure.rec1.com/WY/teton-county
+ -wy/catalog\nFrom jacksonholecalendar.com/kids. Please confirm dates on th
+ e program's page.
+LOCATION:Davey Jackson Elementary School
+URL:https://tetoncountywy.gov/2816/No-School-Adventure-Days
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:prec-jan18@jacksonholecalendar.com
+DTSTAMP:20261128T025840Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:No School Adventure Day (Teton County/Jackson Parks and Recreation)
+DESCRIPTION:The day runs 8:30 AM–5:00 PM.\nPre-K–grade 5.\nCost: $55 a 
+ day.\nRegistration opens December 28 at 12:00 PM.\nSign-up: First come\, f
+ irst served.\nDetails and sign-up: https://secure.rec1.com/WY/teton-county
+ -wy/catalog\nFrom jacksonholecalendar.com/kids. Please confirm dates on th
+ e program's page.
+LOCATION:Davey Jackson Elementary School
+URL:https://tetoncountywy.gov/2816/No-School-Adventure-Days
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:prec-feb12@jacksonholecalendar.com
+DTSTAMP:20261128T025840Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:No School Adventure Day (Teton County/Jackson Parks and Recreation)
+DESCRIPTION:The day runs 8:30 AM–5:00 PM.\nPre-K–grade 5.\nCost: $55 a 
+ day.\nRegistration opens January 25 at 12:00 PM.\nSign-up: First come\, fi
+ rst served.\nDetails and sign-up: https://secure.rec1.com/WY/teton-county-
+ wy/catalog\nFrom jacksonholecalendar.com/kids. Please confirm dates on the
+  program's page.
+LOCATION:Davey Jackson Elementary School
+URL:https://tetoncountywy.gov/2816/No-School-Adventure-Days
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:prec-feb15@jacksonholecalendar.com
+DTSTAMP:20261128T025840Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:No School Adventure Day (Teton County/Jackson Parks and Recreation)
+DESCRIPTION:The day runs 8:30 AM–5:00 PM.\nPre-K–grade 5.\nCost: $55 a 
+ day.\nRegistration opens January 25 at 12:00 PM.\nSign-up: First come\, fi
+ rst served.\nDetails and sign-up: https://secure.rec1.com/WY/teton-county-
+ wy/catalog\nFrom jacksonholecalendar.com/kids. Please confirm dates on the
+  program's page.
+LOCATION:Davey Jackson Elementary School
+URL:https://tetoncountywy.gov/2816/No-School-Adventure-Days
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:prec-springbreak@jacksonholecalendar.com
+DTSTAMP:20261128T025840Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270403
+SUMMARY:Spring Break Adventure Days (Teton County/Jackson Parks and Recreat
+ ion)
+DESCRIPTION:March 22–26 and March 29–April 2. The day runs 8:30 AM–5:
+ 00 PM.\nPre-K–grade 5.\nCost: $55 a day.\nRegistration opens February 22
+  at 12:00 PM. Each day is a separate sign-up.\nSign-up: First come\, first
+  served.\nDetails and sign-up: https://secure.rec1.com/WY/teton-county-wy/
+ catalog\nFrom jacksonholecalendar.com/kids. Please confirm dates on the pr
+ ogram's page.
+LOCATION:Davey Jackson Elementary School
+URL:https://tetoncountywy.gov/2816/No-School-Adventure-Days
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:prec-apr23@jacksonholecalendar.com
+DTSTAMP:20261128T025840Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:No School Adventure Day (Teton County/Jackson Parks and Recreation)
+DESCRIPTION:The day runs 8:30 AM–5:00 PM.\nPre-K–grade 5.\nCost: $55 a 
+ day.\nRegistration opens April 5 at 12:00 PM.\nSign-up: First come\, first
+  served.\nDetails and sign-up: https://secure.rec1.com/WY/teton-county-wy/
+ catalog\nFrom jacksonholecalendar.com/kids. Please confirm dates on the pr
+ ogram's page.
+LOCATION:Davey Jackson Elementary School
+URL:https://tetoncountywy.gov/2816/No-School-Adventure-Days
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

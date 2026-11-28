@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//jacksonholecalendar.com//Kids Programs//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jackson Hole Calendar
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:rad-robotics-explorers@jacksonholecalendar.com
+DTSTAMP:20261128T025840Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Starts: Robotics Explorers Club (Radical Minds Academy)
+DESCRIPTION:Runs Jan. 5 through Mar. 16.\nTuesdays\, 3:30–4:30 PM\nGrades
+  K–2.\nCost: $660.\nSign-up: Online.\nDetails and sign-up: https://www.r
+ adicalmindsacademy.org/after-school-winter\nFrom jacksonholecalendar.com/k
+ ids. Please confirm dates on the program's page.
+LOCATION:62 S. Redmond St.\, Jackson
+URL:https://www.radicalmindsacademy.org/after-school-winter
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

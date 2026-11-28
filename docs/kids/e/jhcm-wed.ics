@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//jacksonholecalendar.com//Kids Programs//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jackson Hole Calendar
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:jhcm-wed@jacksonholecalendar.com
+DTSTAMP:20261128T025840Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Starts: Wednesday Afterschool: Enchanted Earth (Jackson Hole Childr
+ en's Museum)
+DESCRIPTION:Runs Jan. 13 through Mar. 17.\nWednesdays\, 3:00–5:00 PM\nGra
+ des K–2.\nCost: $300.\nThe lottery runs December 4–11. Bus drop-off is
+  available. The museum lists the session as January 13 to March 18.\nSign-
+ up: Lottery.\nDetails and sign-up: https://www.jhchildrensmuseum.org/after
+ school-program\nFrom jacksonholecalendar.com/kids. Please confirm dates on
+  the program's page.
+LOCATION:The Idea Box\, 105 Mercill Ave.\, Jackson
+URL:https://www.jhchildrensmuseum.org/afterschool-program
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

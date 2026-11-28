@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//jacksonholecalendar.com//Kids Programs//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jackson Hole Calendar
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:jhsc-nordic-dev@jacksonholecalendar.com
+DTSTAMP:20261128T025840Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Starts: Nordic Development Team\, winter season (Jackson Hole Ski a
+ nd Snowboard Club)
+DESCRIPTION:Runs Dec. 7 through Mar. 17.\nMondays and Wednesdays\, 3:45–5
+ :15 PM. On-snow practice starts December 7\, or earlier if there is snow.\
+ nGrades 4–5 (recommended).\nCost: $1\,800 for winter only\, plus a $50 t
+ rail pass.\nThe page does not say whether registration is still open. Need
+ -based scholarships are available.\nSign-up: Online.\nDetails and sign-up:
+  https://jhski.skiclubpro.team/registration/290/start\nFrom jacksonholecal
+ endar.com/kids. Please confirm dates on the program's page.
+LOCATION:Trail Creek Ranch\, Wilson
+URL:https://jhskiclub.org/programs/development-team
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

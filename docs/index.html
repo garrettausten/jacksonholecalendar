@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jackson Hole Calendar</title>
+<meta name="description" content="One calendar for what is happening in Jackson, Wyoming. Subscribe only to the parts you care about.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Zilla+Slab:wght@600;700&display=swap" rel="stylesheet">
+<style>/* Layout idea: a park-poster sunrise over the Tetons up top, then a trailhead sign board: brown wood-sign month headers, date block on the left, details on the right. */
+:root{
+  --paper:#f5eedf; --surface:#fffaf0; --ink:#22302b; --muted:#5b645d; --line:#dccfb6;
+  --reg:#a3341f; --club:#1f5c4a; --camp:#23527c; --noschool:#7a5809;
+  --reg-bg:#f6dfd3; --club-bg:#dcebdf; --camp-bg:#dbe6ef; --noschool-bg:#f3e4bd;
+  --sign:#5b3f2a; --sign-ink:#f7ecd2;
+  --sky1:#1c3557; --sky2:#b96a86; --sky3:#f6c78e; --sun:#ffe7b3; --range:#3b5777; --range2:#587597; --snow:#f6efe6; --hills:#2b4a3e; --fore:#172f29; --tree:#10241f; --stars:0;
+  --poster:"Alfa Slab One","Rockwell","Georgia",serif;
+  --display:"Zilla Slab","Rockwell","Georgia",serif;
+  --body:"Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+  --paper:#111918; --surface:#1a2423; --ink:#efe6d2; --muted:#a6ad9f; --line:#34413c;
+  --reg:#f08e6f; --club:#74c9a4; --camp:#86b8e6; --noschool:#e3bd5a;
+  --reg-bg:#3b2019; --club-bg:#15322a; --camp-bg:#172b40; --noschool-bg:#33290f;
+  --sign:#3f2c1e; --sign-ink:#f1e3c2;
+  --sky1:#070f1d; --sky2:#14233d; --sky3:#2f3f63; --sun:#f1ead6; --range:#1e2f47; --range2:#2c4160; --snow:#c5cfdc; --hills:#12231d; --fore:#0a1411; --tree:#060d0b; --stars:1;
+  color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#111918; --surface:#1a2423; --ink:#efe6d2; --muted:#a6ad9f; --line:#34413c;
+  --reg:#f08e6f; --club:#74c9a4; --camp:#86b8e6; --noschool:#e3bd5a;
+  --reg-bg:#3b2019; --club-bg:#15322a; --camp-bg:#172b40; --noschool-bg:#33290f;
+  --sign:#3f2c1e; --sign-ink:#f1e3c2;
+  --sky1:#070f1d; --sky2:#14233d; --sky3:#2f3f63; --sun:#f1ead6; --range:#1e2f47; --range2:#2c4160; --snow:#c5cfdc; --hills:#12231d; --fore:#0a1411; --tree:#060d0b; --stars:1;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.5}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--camp);outline-offset:2px;border-radius:4px}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px}
+
+.brand{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.hero{position:relative;height:clamp(270px,37vw,410px);overflow:hidden;background:var(--sky1)}
+.hero svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero .in{position:relative;max-width:880px;margin:0 auto;padding:clamp(18px,3.4vw,34px) 20px 0;color:#fff7e6}
+.kicker{font-family:var(--display);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.82rem;color:#ffe7b3;margin:0 0 8px;display:inline-block;text-decoration:none}
+a.kicker:hover{text-decoration:underline}
+h1{font-family:var(--poster);font-weight:400;font-size:clamp(1.55rem,6.4vw,3.8rem);line-height:1;letter-spacing:.01em;margin:0;text-wrap:balance;text-shadow:0 2px 0 rgba(10,20,35,.35)}
+
+.lede{max-width:60ch;margin:24px 0 0;font-size:1.1rem}
+
+h2{font-family:var(--display);font-weight:700;font-size:1.65rem;margin:0 0 4px;text-wrap:balance}
+section{margin:34px 0}
+.sub{color:var(--muted);margin:0 0 14px;max-width:62ch}
+
+/* next sign-up dates */
+.soon{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.soon a{display:flex;flex-direction:column;gap:4px;background:var(--reg-bg);border-left:5px solid var(--reg);border-radius:6px;padding:12px 14px;text-decoration:none}
+.soon a:hover .t{text-decoration:underline}
+.soon .d{font-family:var(--display);font-weight:700;color:var(--reg);font-size:1.05rem}
+.soon .t{font-weight:700;line-height:1.3}
+.soon .p{color:var(--muted);font-size:.9rem}
+
+/* filters */
+.filters{position:sticky;top:0;z-index:5;background:var(--paper);padding:12px 0;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:inherit;font-size:.95rem;font-weight:700;cursor:pointer;border-radius:999px;padding:7px 14px;border:2px solid var(--c);background:transparent;color:var(--c);display:inline-flex;align-items:center;gap:7px}
+.chip::before{content:"";width:10px;height:10px;border-radius:50%;border:2px solid var(--c)}
+.chip[aria-pressed="true"]{background:var(--c);color:var(--surface)}
+.chip[aria-pressed="true"]::before{background:var(--surface);border-color:var(--surface)}
+.chip[data-cat="registration"]{--c:var(--reg)} .chip[data-cat="club"]{--c:var(--club)}
+.chip[data-cat="camp"]{--c:var(--camp)} .chip[data-cat="noschool"]{--c:var(--noschool)}
+.field{display:flex;align-items:center;gap:8px;font-size:.95rem;color:var(--muted)}
+select,input[type=search]{font:inherit;font-size:.95rem;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:7px 10px}
+input[type=search]{width:11.5em}
+.count{color:var(--muted);font-size:.95rem;margin:14px 0 0}
+
+/* agenda */
+.month{display:inline-block;font-family:var(--display);font-weight:700;font-size:1.02rem;letter-spacing:.12em;text-transform:uppercase;margin:28px 0 12px;padding:6px 16px 5px;background:var(--sign);color:var(--sign-ink);border-radius:5px;box-shadow:inset 0 0 0 2px rgba(247,236,210,.28)}
+.list{display:flex;flex-direction:column;gap:10px;list-style:none;margin:0;padding:0}
+.ev{display:grid;grid-template-columns:76px 1fr;background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--c);border-radius:6px;overflow:hidden}
+.ev[data-cat="registration"]{--c:var(--reg);--cb:var(--reg-bg)} .ev[data-cat="club"]{--c:var(--club);--cb:var(--club-bg)}
+.ev[data-cat="camp"]{--c:var(--camp);--cb:var(--camp-bg)} .ev[data-cat="noschool"]{--c:var(--noschool);--cb:var(--noschool-bg)}
+.date{background:var(--cb);padding:12px 6px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:1px}
+.date .dow{font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--c)}
+.date .day{font-family:var(--poster);font-weight:400;font-size:1.8rem;line-height:1;font-variant-numeric:tabular-nums}
+.date .thru{font-size:.78rem;color:var(--muted);line-height:1.25;margin-top:4px}
+.body{padding:12px 14px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.kind{font-size:.8rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--c)}
+.ev h3{font-size:1.08rem;line-height:1.3;margin:0;font-weight:700;text-wrap:balance}
+.prov{color:var(--muted);font-size:.95rem}
+.facts{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 0;padding:0;list-style:none}
+.facts li{font-size:.88rem;border:1px solid var(--line);border-radius:4px;padding:2px 8px}
+.when,.note{font-size:.95rem;margin:0;max-width:64ch}
+.note{color:var(--muted)}
+.acts{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:4px;font-size:.93rem}
+.acts a{font-weight:700;color:var(--c);text-underline-offset:3px}
+.empty{background:var(--surface);border:1px dashed var(--line);border-radius:6px;padding:22px;color:var(--muted)}
+
+/* subscribe + watch */
+.feeds{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+.feed{background:var(--surface);border:1px solid var(--line);border-top:5px solid var(--c);border-radius:6px;padding:14px;display:flex;flex-direction:column;gap:8px}
+.feed strong{font-family:var(--display);font-size:1.05rem}
+.feed p{margin:0;color:var(--muted);font-size:.93rem}
+.feed a.btn{align-self:flex-start;background:var(--c);color:var(--surface);font-weight:700;text-decoration:none;border-radius:6px;padding:7px 12px;font-size:.93rem}
+.feed code{font-size:.78rem;word-break:break-all;color:var(--muted)}
+.prelaunch{background:var(--reg-bg);border-left:5px solid var(--reg);border-radius:6px;padding:10px 14px;margin:0 0 14px;font-size:.95rem}
+.watch{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.watch li{padding:12px 0;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:2px}
+.watch a{font-weight:700;text-underline-offset:3px}
+.watch span{color:var(--muted);font-size:.95rem}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:22px 0 40px;color:var(--muted);font-size:.93rem}
+footer p{max-width:68ch;margin:0 0 8px}
+@media (max-width:480px){
+  body{font-size:16px}
+  .ev{grid-template-columns:64px 1fr}
+  .filters{position:static}
+  input[type=search]{width:100%}
+  .field.search{flex:1 1 100%}
+}
+@media (prefers-reduced-motion:no-preference){.chip{transition:background .12s,color .12s}}
+</style>
+<style>
+.cal{display:grid;grid-template-columns:1fr;gap:0;background:var(--surface);border:1px solid var(--line);border-top:6px solid var(--club);border-radius:6px;padding:20px 22px;text-decoration:none}
+.cal h3{font-family:var(--display);font-weight:700;font-size:1.6rem;margin:0 0 4px}
+.cal p{margin:0 0 14px;color:var(--muted);max-width:60ch}
+.cal .go{justify-self:start;background:var(--club);color:var(--surface);font-weight:700;border-radius:6px;padding:9px 16px;margin-top:16px}
+.cal:hover .go{text-decoration:underline}
+.next{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.next li{display:grid;grid-template-columns:8.5em 1fr;gap:12px;padding:9px 0;border-top:1px solid var(--line)}
+.next .d{font-weight:700;color:var(--reg);font-variant-numeric:tabular-nums}
+.next .p{display:block;color:var(--muted);font-size:.9rem}
+@media (max-width:480px){.next li{grid-template-columns:1fr;gap:0}}
+</style>
+</head>
+<body>
+<header class="hero">
+<svg viewBox="0 0 1200 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--sky1)"/><stop offset=".55" style="stop-color:var(--sky2)"/><stop offset=".86" style="stop-color:var(--sky3)"/></linearGradient><symbol id="pine" viewBox="-14 0 28 50" overflow="visible"><path d="M0 0L-6 13h3L-10 27h4L-13 43H-2v7h4v-7h11L6 27h4L3 13h3z"/></symbol></defs>
+<rect width="1200" height="420" fill="url(#sky)"/>
+<g fill="#fff" style="opacity:var(--stars)"><circle cx="90" cy="40" r="1.4"/><circle cx="210" cy="90" r="1"/><circle cx="330" cy="30" r="1.2"/><circle cx="470" cy="70" r="1"/><circle cx="700" cy="40" r="1.3"/><circle cx="790" cy="95" r="1"/><circle cx="940" cy="35" r="1.2"/><circle cx="1040" cy="80" r="1"/><circle cx="1130" cy="45" r="1.4"/><circle cx="620" cy="25" r="0.9"/><circle cx="1000" cy="140" r="0.9"/><circle cx="150" cy="150" r="0.9"/></g>
+<circle class="sun" cx="905" cy="246" r="50" style="fill:var(--sun)"/>
+<g transform="translate(0,96) scale(1,.72)">
+<path style="fill:var(--range2)" d="M0 300L90 262 150 276 230 232 290 250 360 222 430 246 520 230 610 250 700 226 760 238 840 196 900 214 940 190 990 192 1040 228 1110 214 1200 250V420H0z"/>
+<path style="fill:var(--range)" d="M0 318L70 292 130 300 200 262 246 274 304 218 342 248 398 232 452 190 484 212 522 172 550 198 578 158 601 92 620 140 642 122 668 166 692 146 728 204 776 222 822 190 866 232 912 206 958 204 1000 244 1066 262 1124 252 1200 286V420H0z"/>
+<g style="fill:var(--snow)"><path d="M601 92l19 48-9-6-7 14-9-16-9 18-4-10z"/><path d="M642 122l14 24-8-3-6 9-6-12z"/><path d="M522 172l16 18-9-2-6 10-8-9-7 8z"/><path d="M452 190l18 14-9-1-7 9-9-8z"/><path d="M692 146l14 22-8-3-5 8-7-11z"/><path d="M304 218l20 16-10-1-7 9-11-9z"/><path d="M912 206l46-2 14 14-22-5-10 8-14-7-12 6z"/></g>
+</g>
+<path style="fill:var(--hills)" d="M0 338C150 306 262 328 402 316S652 296 802 322 1052 306 1200 330V420H0z"/>
+<path style="fill:var(--fore)" d="M0 372Q300 352 600 370T1200 362V420H0z"/>
+<g style="fill:var(--tree)"><use href="#pine" x="27" y="321" width="25" height="45"/><use href="#pine" x="70" y="342" width="17" height="30"/><use href="#pine" x="135" y="309" width="31" height="55"/><use href="#pine" x="195" y="336" width="20" height="35"/><use href="#pine" x="319" y="330" width="22" height="40"/><use href="#pine" x="356" y="306" width="32" height="57"/><use href="#pine" x="512" y="344" width="17" height="30"/><use href="#pine" x="916" y="316" width="28" height="50"/><use href="#pine" x="963" y="340" width="18" height="32"/><use href="#pine" x="1033" y="302" width="34" height="60"/><use href="#pine" x="1094" y="330" width="22" height="40"/><use href="#pine" x="1151" y="314" width="28" height="50"/></g>
+<g style="filter:brightness(var(--dim,1))">
+<g transform="translate(800,374) scale(1.55) translate(0,-374)"><rect x="-1.5" y="298" width="3" height="76" fill="#3a4046"/><path d="M-13 297L11 290 12 296-12 303z" fill="#1d2f52" stroke="#aeb7bf" stroke-width="1"/><path d="M0 312h8" stroke="#3a4046" stroke-width="2"/><rect x="6" y="308" width="15" height="8" rx="2.5" fill="#15181b"/><circle cx="21" cy="312" r="2.4" fill="#7fd0ff"/></g>
+<g transform="translate(600,318) scale(1.75)"><path d="M0 14h29V9q0-2 2-2h12l9 9h8q3 0 3 3v8H0z" fill="#c62f22"/><path d="M33 10h8l6 6H33z" fill="#d6ecf5"/><rect x="-2" y="24" width="67" height="3" rx="1.5" fill="#8d1f16"/><circle cx="62" cy="19" r="1.6" fill="#ffe08a"/><circle cx="13" cy="28" r="6" fill="#16191b"/><circle cx="13" cy="28" r="2.2" fill="#c9ced2"/><circle cx="50" cy="28" r="6" fill="#16191b"/><circle cx="50" cy="28" r="2.2" fill="#c9ced2"/></g>
+</g>
+</svg>
+  <div class="in"><p class="kicker">Jackson, Wyoming &middot; Elev. 6,237 ft</p><h1>Jackson Hole Calendar</h1></div>
+</header>
+<div class="wrap">
+  <p class="lede">This is one calendar for what is happening in Jackson, Wyoming. Nobody has to submit a listing, and you subscribe only to the parts you care about.</p>
+  <section aria-labelledby="cals-h">
+    <h2 id="cals-h">Calendars</h2>
+    <p class="sub">Kids' programs are the first calendar. More of Jackson's events are coming.</p>
+    <a class="cal" id="kids" href="kids/">
+      <h3>Kids' Programs</h3>
+      <p id="kids-sum"></p>
+      <ul class="next" id="next"></ul>
+      <span class="go">Open the kids' calendar</span>
+    </a>
+  </section>
+  <footer>
+    <p>Every listing comes from the program's own website and links back to it.</p>
+    <p>Jackson Hole Calendar is run by <a href="https://www.radicalmindsacademy.org">Radical Minds Academy</a> and Teton Tutors in Jackson, Wyoming.</p>
+  </footer>
+</div>
+<script id="data" type="application/json">[{"cat":"registration","title":"Application closes for Winter 2027 Afterschool Clubs","provider":"Teton Literacy Center","start":"2026-11-29"},{"cat":"registration","title":"Registration opens for Winter Break Adventure Days","provider":"Teton County/Jackson Parks and Recreation","start":"2026-11-30"},{"cat":"club","title":"Winter Indoor Games, high school night","provider":"Jackson Hole Lacrosse Club","start":"2026-12-01"},{"cat":"club","title":"Kids Ranch seasonal ski and snowboard programs, Early Season","provider":"Jackson Hole Mountain Resort","start":"2026-12-02","end":"2026-12-20"},{"cat":"registration","title":"Lottery opens for winter afterschool programs","provider":"Jackson Hole Children's Museum","start":"2026-12-04"},{"cat":"club","title":"Nordic Development Team, winter season","provider":"Jackson Hole Ski and Snowboard Club","start":"2026-12-07","end":"2027-03-17"},{"cat":"registration","title":"Lottery opens for Kids Club, Winter Session","provider":"Teton County/Jackson Parks and Recreation","start":"2026-12-07"},{"cat":"club","title":"Winter Indoor Games, youth night","provider":"Jackson Hole Lacrosse Club","start":"2026-12-08"},{"cat":"registration","title":"Placement emails go out for Winter 2027 Afterschool Clubs","provider":"Teton Literacy Center","start":"2026-12-10"},{"cat":"noschool","title":"Flex Friday for grades 6–12","provider":"Teton County School District","start":"2026-12-11"},{"cat":"registration","title":"Lottery closes for winter afterschool programs","provider":"Jackson Hole Children's Museum","start":"2026-12-11"},{"cat":"registration","title":"Registration opens for Climbing Club, Session 2","provider":"Teton County/Jackson Parks and Recreation","start":"2026-12-14"},{"cat":"club","title":"Winter Indoor Games, high school night","provider":"Jackson Hole Lacrosse Club","start":"2026-12-15"},{"cat":"camp","title":"Winter Break Adventure Days","provider":"Teton County/Jackson Parks and Recreation","start":"2026-12-23","end":"2026-12-30"},{"cat":"noschool","title":"Winter Break","provider":"Teton County School District","start":"2026-12-23","end":"2027-01-01"},{"cat":"registration","title":"Registration opens for the January 15 and January 18 Adventure Days","provider":"Teton County/Jackson Parks and Recreation","start":"2026-12-28"},{"cat":"club","title":"Rockchuck Racers","provider":"Jackson Hole Ski and Snowboard Club","start":"2027-01-02","end":"2027-03-13"},{"cat":"club","title":"Spring 2027 dance classes begin","provider":"Dancers' Workshop","start":"2027-01-04"},{"cat":"club","title":"Kids Club afterschool program, Session 2","provider":"Teton County/Jackson Parks and Recreation","start":"2027-01-04","end":"2027-03-19"},{"cat":"club","title":"Study Sphere","provider":"Radical Minds Academy","start":"2027-01-04","end":"2027-03-17"},{"cat":"club","title":"Robotics for Homeschoolers","provider":"Radical Minds Academy","start":"2027-01-04","end":"2027-03-15"},{"cat":"club","title":"After School Art: Under the Sea","provider":"Art Association of Jackson Hole","start":"2027-01-04","end":"2027-03-15"},{"cat":"club","title":"After School Art: 3D Sculpture","provider":"Art Association of Jackson Hole","start":"2027-01-04","end":"2027-03-15"},{"cat":"club","title":"After School Art: Maps, Mazes and Puzzles","provider":"Art Association of Jackson Hole","start":"2027-01-04","end":"2027-03-15"},{"cat":"club","title":"After School Art: Wheel Throwing","provider":"Art Association of Jackson Hole","start":"2027-01-04","end":"2027-03-15"},{"cat":"club","title":"Adventures in Sound, winter session","provider":"Teton Music School","start":"2027-01-04","end":"2027-02-27"},{"cat":"club","title":"Bluegrass Junior Jam, winter session","provider":"Teton Music School","start":"2027-01-04","end":"2027-02-27"},{"cat":"club","title":"Youth Choir, winter session","provider":"Teton Music School","start":"2027-01-04","end":"2027-02-27"},{"cat":"club","title":"Group Uke, winter session","provider":"Teton Music School","start":"2027-01-04","end":"2027-02-27"},{"cat":"club","title":"Group Uke, winter session","provider":"Teton Music School","start":"2027-01-04","end":"2027-02-27"},{"cat":"club","title":"Bucket Band, winter session","provider":"Teton Music School","start":"2027-01-04","end":"2027-02-27"},{"cat":"club","title":"Rock Band Prep, winter session","provider":"Teton Music School","start":"2027-01-04","end":"2027-02-27"},{"cat":"club","title":"Rock Bands Program, winter session","provider":"Teton Music School","start":"2027-01-04","end":"2027-02-27"},{"cat":"club","title":"Nordic Lollipopper Team","provider":"Jackson Hole Ski and Snowboard Club","start":"2027-01-04","end":"2027-03-17"},{"cat":"club","title":"Nordic Teewinot Team","provider":"Jackson Hole Ski and Snowboard Club","start":"2027-01-04","end":"2027-03-18"},{"cat":"club","title":"Climbing Club, Session 2","provider":"Teton County/Jackson Parks and Recreation","start":"2027-01-05","end":"2027-02-11"},{"cat":"club","title":"Spanish Club","provider":"Radical Minds Academy","start":"2027-01-05","end":"2027-03-16"},{"cat":"club","title":"Robotics Explorers Club","provider":"Radical Minds Academy","start":"2027-01-05","end":"2027-03-16"},{"cat":"club","title":"Money Matters! Club","provider":"Radical Minds Academy","start":"2027-01-05","end":"2027-03-16"},{"cat":"club","title":"ACT Comprehensive Prep","provider":"Radical Minds Academy","start":"2027-01-05","end":"2027-03-09"},{"cat":"club","title":"After School Art: Handbuilding Projects","provider":"Art Association of Jackson Hole","start":"2027-01-05","end":"2027-03-16"},{"cat":"club","title":"After School Art: Sculpture","provider":"Art Association of Jackson Hole","start":"2027-01-05","end":"2027-03-16"},{"cat":"club","title":"After School Art: Art Around the World","provider":"Art Association of Jackson Hole","start":"2027-01-05","end":"2027-03-16"},{"cat":"club","title":"After School Art: Build a Portfolio","provider":"Art Association of Jackson Hole","start":"2027-01-05","end":"2027-03-16"},{"cat":"club","title":"Brain Games Club","provider":"Radical Minds Academy","start":"2027-01-06","end":"2027-03-17"},{"cat":"club","title":"SAT Prep Comprehensive","provider":"Radical Minds Academy","start":"2027-01-06","end":"2027-03-03"},{"cat":"club","title":"Kids Ranch seasonal ski and snowboard programs, 9-Week Session","provider":"Jackson Hole Mountain Resort","start":"2027-01-06","end":"2027-03-14"},{"cat":"club","title":"After School Art: Stamps and Patterns","provider":"Art Association of Jackson Hole","start":"2027-01-06","end":"2027-03-17"},{"cat":"club","title":"After School Art: Nature and Animals","provider":"Art Association of Jackson Hole","start":"2027-01-06","end":"2027-03-17"},{"cat":"club","title":"After School Art: Elements of Art","provider":"Art Association of Jackson Hole","start":"2027-01-06","end":"2027-03-17"},{"cat":"club","title":"After School Art: Wheel Throwing","provider":"Art Association of Jackson Hole","start":"2027-01-06","end":"2027-03-17"},{"cat":"club","title":"Robotics Innovators Club","provider":"Radical Minds Academy","start":"2027-01-07","end":"2027-03-18"},{"cat":"club","title":"After School Art: Clay Creations!","provider":"Art Association of Jackson Hole","start":"2027-01-07","end":"2027-03-18"},{"cat":"club","title":"After School Art: Handbuilding Projects","provider":"Art Association of Jackson Hole","start":"2027-01-07","end":"2027-03-18"},{"cat":"club","title":"After School Art: Dinosaurs!","provider":"Art Association of Jackson Hole","start":"2027-01-07","end":"2027-03-18"},{"cat":"club","title":"After School Art: Beyond the Canvas","provider":"Art Association of Jackson Hole","start":"2027-01-07","end":"2027-03-18"},{"cat":"club","title":"After School Art: The Studio Lab","provider":"Art Association of Jackson Hole","start":"2027-01-07","end":"2027-03-18"},{"cat":"registration","title":"Registration deadline for Winter Skills clinics","provider":"Jackson Hole Youth Basketball","start":"2027-01-08"},{"cat":"club","title":"Winter 2027 Afterschool Clubs","provider":"Teton Literacy Center","start":"2027-01-11","end":"2027-03-18"},{"cat":"club","title":"Winter Suzuki violin, piano, and cello classes","provider":"MusicLand","start":"2027-01-11","end":"2027-03-19"},{"cat":"club","title":"Middle School SPARK clubs, Winter 2027","provider":"Teton Literacy Center","start":"2027-01-12","end":"2027-04-29"},{"cat":"club","title":"High School College and Career Groups, Winter 2027","provider":"Teton Literacy Center","start":"2027-01-12","end":"2027-04-29"},{"cat":"club","title":"Winter Skills 2027 basketball clinic","provider":"Jackson Hole Youth Basketball","start":"2027-01-12","end":"2027-02-18"},{"cat":"club","title":"Wednesday Afterschool: Enchanted Earth","provider":"Jackson Hole Children's Museum","start":"2027-01-13","end":"2027-03-17"},{"cat":"club","title":"Wilson Winter Skills 2027 basketball clinic","provider":"Jackson Hole Youth Basketball","start":"2027-01-13","end":"2027-03-17"},{"cat":"club","title":"Thursday Afterschool: Enchanted Earth","provider":"Jackson Hole Children's Museum","start":"2027-01-14","end":"2027-03-18"},{"cat":"camp","title":"No School Adventure Day","provider":"Teton County/Jackson Parks and Recreation","start":"2027-01-15"},{"cat":"noschool","title":"No school: teacher in-service","provider":"Teton County School District","start":"2027-01-15"},{"cat":"camp","title":"No School Adventure Day","provider":"Teton County/Jackson Parks and Recreation","start":"2027-01-18"},{"cat":"noschool","title":"No school: Wyoming Equality Day and Martin Luther King Jr. Day","provider":"Teton County School District","start":"2027-01-18"},{"cat":"noschool","title":"Flex Friday for grades 9–12","provider":"Teton County School District","start":"2027-01-22"},{"cat":"registration","title":"Registration opens for the February 12 and February 15 Adventure Days","provider":"Teton County/Jackson Parks and Recreation","start":"2027-01-25"},{"cat":"registration","title":"Registration opens for 2027 summer camps","provider":"Teton Science Schools","start":"2027-02-02"},{"cat":"camp","title":"No School Adventure Day","provider":"Teton County/Jackson Parks and Recreation","start":"2027-02-12"},{"cat":"noschool","title":"No school: teacher in-service","provider":"Teton County School District","start":"2027-02-12"},{"cat":"camp","title":"No School Adventure Day","provider":"Teton County/Jackson Parks and Recreation","start":"2027-02-15"},{"cat":"noschool","title":"No school: Presidents' Day","provider":"Teton County School District","start":"2027-02-15"},{"cat":"registration","title":"Registration opens for Climbing Club, Session 3","provider":"Teton County/Jackson Parks and Recreation","start":"2027-02-22"},{"cat":"registration","title":"Registration opens for Spring Break Adventure Days","provider":"Teton County/Jackson Parks and Recreation","start":"2027-02-22"},{"cat":"club","title":"Adventures in Sound, spring session","provider":"Teton Music School","start":"2027-03-01","end":"2027-05-29"},{"cat":"club","title":"Bluegrass Junior Jam, spring session","provider":"Teton Music School","start":"2027-03-01","end":"2027-05-29"},{"cat":"club","title":"Youth Choir, spring session","provider":"Teton Music School","start":"2027-03-01","end":"2027-05-29"},{"cat":"club","title":"Group Uke, spring session","provider":"Teton Music School","start":"2027-03-01","end":"2027-05-29"},{"cat":"club","title":"Group Uke, spring session","provider":"Teton Music School","start":"2027-03-01","end":"2027-05-29"},{"cat":"club","title":"Bucket Band, spring session","provider":"Teton Music School","start":"2027-03-01","end":"2027-05-29"},{"cat":"club","title":"Rock Band Prep, spring session","provider":"Teton Music School","start":"2027-03-01","end":"2027-05-29"},{"cat":"club","title":"Rock Bands Program, spring session","provider":"Teton Music School","start":"2027-03-01","end":"2027-05-29"},{"cat":"noschool","title":"Flex Friday for grades 6–12","provider":"Teton County School District","start":"2027-03-05"},{"cat":"club","title":"Kids Ranch seasonal ski and snowboard programs, Spring Break Session","provider":"Jackson Hole Mountain Resort","start":"2027-03-17","end":"2027-04-04"},{"cat":"camp","title":"Spring Break Adventure Days","provider":"Teton County/Jackson Parks and Recreation","start":"2027-03-22","end":"2027-04-02"},{"cat":"noschool","title":"Spring Break","provider":"Teton County School District","start":"2027-03-22","end":"2027-04-02"},{"cat":"club","title":"Kids Club afterschool program, Session 3","provider":"Teton County/Jackson Parks and Recreation","start":"2027-04-05","end":"2027-06-11"},{"cat":"club","title":"Study Sphere, spring session","provider":"Radical Minds Academy","start":"2027-04-05","end":"2027-06-09"},{"cat":"registration","title":"Registration opens for the April 23 Adventure Day","provider":"Teton County/Jackson Parks and Recreation","start":"2027-04-05"},{"cat":"club","title":"Climbing Club, Session 3","provider":"Teton County/Jackson Parks and Recreation","start":"2027-04-06","end":"2027-05-13"},{"cat":"club","title":"Spanish Club, spring session","provider":"Radical Minds Academy","start":"2027-04-06","end":"2027-06-08"},{"cat":"club","title":"Robotics Explorers, spring session","provider":"Radical Minds Academy","start":"2027-04-06","end":"2027-06-08"},{"cat":"club","title":"Problem Solved! Math Club","provider":"Radical Minds Academy","start":"2027-04-06","end":"2027-06-08"},{"cat":"club","title":"ACT Comprehensive Prep, spring session","provider":"Radical Minds Academy","start":"2027-04-06","end":"2027-06-08"},{"cat":"club","title":"Brain Games Club, spring session","provider":"Radical Minds Academy","start":"2027-04-07","end":"2027-06-09"},{"cat":"club","title":"SAT Prep Comprehensive, spring session","provider":"Radical Minds Academy","start":"2027-04-07","end":"2027-06-02"},{"cat":"club","title":"Robotics Innovators, spring session","provider":"Radical Minds Academy","start":"2027-04-08","end":"2027-06-10"},{"cat":"club","title":"College Application Course","provider":"Radical Minds Academy","start":"2027-04-15","end":"2027-05-20"},{"cat":"camp","title":"No School Adventure Day","provider":"Teton County/Jackson Parks and Recreation","start":"2027-04-23"},{"cat":"noschool","title":"No school: teacher in-service","provider":"Teton County School District","start":"2027-04-23"},{"cat":"noschool","title":"Flex Friday for grades 9–12","provider":"Teton County School District","start":"2027-04-30"},{"cat":"noschool","title":"Flex Friday for grades 6–12","provider":"Teton County School District","start":"2027-05-14"},{"cat":"noschool","title":"No school: Memorial Day","provider":"Teton County School District","start":"2027-05-31"},{"cat":"noschool","title":"Flex Friday for grades 9–12","provider":"Teton County School District","start":"2027-06-04"},{"cat":"noschool","title":"Last day of school","provider":"Teton County School District","start":"2027-06-15"}]</script>
+<script>
+(function(){
+  var E=JSON.parse(document.getElementById('data').textContent);
+  var MON=['Jan.','Feb.','Mar.','Apr.','May','June','July','Aug.','Sep.','Oct.','Nov.','Dec.'],DOW=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+  function d(s){var p=s.split('-');return new Date(+p[0],p[1]-1,+p[2]);}
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+  var n=new Date(),today=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2);
+  var up=E.filter(function(e){return (e.end||e.start)>=today;});
+  document.getElementById('kids-sum').textContent='Here are '+up.length+' clubs, camps, sign-up dates, and no-school days for kids, from preschool through high school.';
+  var reg=up.filter(function(e){return e.cat==='registration';}).slice(0,4);
+  document.getElementById('next').innerHTML=reg.map(function(e){var x=d(e.start);
+    return '<li><span class="d">'+DOW[x.getDay()]+', '+MON[x.getMonth()]+' '+x.getDate()+'</span><span>'+esc(e.title)+'<span class="p">'+esc(e.provider)+'</span></span></li>';}).join('');
+  if(location.hostname.replace(/^www\./,'')!=='jacksonholecalendar.com') document.getElementById('kids').href='kids/index.html';
+})();
+</script>
+<script>(function(){
+  // The header sky follows Jackson's clock and season. Without script, the CSS defaults stay.
+  var hero=document.querySelector('.hero'); if(!hero) return;
+  function mix(a,b,t){var o='#';for(var i=1;i<7;i+=2){var x=parseInt(a.substr(i,2),16),y=parseInt(b.substr(i,2),16);o+=('0'+Math.round(x+(y-x)*t).toString(16)).slice(-2);}return o;}
+  var now=new Date(),P={};
+  try{new Intl.DateTimeFormat('en-US',{timeZone:'America/Denver',hourCycle:'h23',year:'numeric',month:'numeric',day:'numeric',hour:'numeric',minute:'numeric'}).formatToParts(now).forEach(function(p){P[p.type]=+p.value;});}catch(e){return;}
+  var mins=P.hour*60+P.minute, N=Math.round((Date.UTC(P.year,P.month-1,P.day)-Date.UTC(P.year,0,0))/864e5);
+  var utc=now.getUTCHours()*60+now.getUTCMinutes(), off=((mins-utc+2160)%1440)-720;
+  var rad=Math.PI/180, lat=43.48*rad, dec=-23.44*rad*Math.cos(2*Math.PI*(N+10)/365);
+  var H=Math.acos((Math.sin(-0.833*rad)-Math.sin(lat)*Math.sin(dec))/(Math.cos(lat)*Math.cos(dec)))/rad*4;
+  var B=2*Math.PI*(N-81)/364, eot=9.87*Math.sin(2*B)-7.53*Math.cos(B)-1.5*Math.sin(B);
+  var noon=720+4*110.76-eot+off, rise=noon-H, set=noon+H;
+  var phase = mins<rise-45||mins>set+40 ? 'night' : mins<rise+75 ? 'dawn' : mins<set-75 ? 'day' : 'dusk';
+  var md=P.month*100+P.day, season = md>=1115||md<415 ? 'winter' : md>=920 ? 'fall' : 'summer';
+  var m=/^#sky-(night|dawn|day|dusk)-(winter|summer|fall)$/.exec(location.hash); if(m){phase=m[1];season=m[2];}
+  var SKY={night:['#070f1d','#14233d','#2f3f63'],dawn:['#2a3f6b','#d98aa0','#fbd3a4'],day:['#2a6fb0','#74b2e0','#cfe8f5'],dusk:['#1c3557','#c2607a','#f7b267']}[phase];
+  var L={summer:{hills:'#3f7a4d',fore:'#24533a',tree:'#173b2b',range:'#4a6a8c',range2:'#6f8fb0',snow:'#f6f3ee'},
+         fall:{hills:'#c9962e',fore:'#7a5a1e',tree:'#1f3f2e',range:'#4a6a8c',range2:'#6f8fb0',snow:'#f6f3ee'},
+         winter:{hills:'#eef2f5',fore:'#d5dee6',tree:'#1f3b33',range:'#5d7896',range2:'#8aa3bd',snow:'#ffffff'}}[season];
+  var T={night:['#081120',.72,'#5a6f95',.38],dawn:['#4a3a5e',.22,'#ff9fb0',.38],day:['#000000',0,'#ffffff',0],dusk:['#3a2748',.38,'#ffb38a',.28]}[phase];
+  var s=hero.style;
+  s.setProperty('--sky1',SKY[0]);s.setProperty('--sky2',SKY[1]);s.setProperty('--sky3',SKY[2]);
+  ['hills','fore','tree','range','range2'].forEach(function(k){s.setProperty('--'+k,mix(L[k],T[0],T[1]));});
+  s.setProperty('--snow',mix(L.snow,T[2],T[3]));
+  s.setProperty('--stars',phase==='night'?1:0);
+  s.setProperty('--dim',{night:.85,dawn:.88,day:1,dusk:.82}[phase]);
+  s.background=SKY[0];
+  var sun=hero.querySelector('.sun'), S={night:[940,86,28,'#f1ead6',1],dawn:[905,246,50,'#ffe7b3',0],day:[1015,84,38,'#fff3c4',1],dusk:[905,246,50,'#ffd28a',1]}[phase];
+  if(sun){sun.setAttribute('cx',S[0]);sun.setAttribute('cy',S[1]);sun.setAttribute('r',S[2]);sun.style.fill=S[3];sun.style.opacity=S[4];}
+})();
+</script>
+</body>
+</html>

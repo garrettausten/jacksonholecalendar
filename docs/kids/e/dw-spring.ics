@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//jacksonholecalendar.com//Kids Programs//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jackson Hole Calendar
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:dw-spring@jacksonholecalendar.com
+DTSTAMP:20261128T025840Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Spring 2027 dance classes begin (Dancers' Workshop)
+DESCRIPTION:Ages 18 months–18.\nSpring registration is already open. The 
+ class schedule is on the Dancers' Workshop site.\nSign-up: Online.\nDetail
+ s and sign-up: https://www.dwjh.org/school\nFrom jacksonholecalendar.com/k
+ ids. Please confirm dates on the program's page.
+LOCATION:Center for the Arts
+URL:https://www.dwjh.org/school
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

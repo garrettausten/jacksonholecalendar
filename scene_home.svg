@@ -1,0 +1,4 @@
+<g style="filter:brightness(var(--dim,1))">
+<g transform="translate(800,374) scale(1.55) translate(0,-374)"><rect x="-1.5" y="298" width="3" height="76" fill="#3a4046"/><path d="M-13 297L11 290 12 296-12 303z" fill="#1d2f52" stroke="#aeb7bf" stroke-width="1"/><path d="M0 312h8" stroke="#3a4046" stroke-width="2"/><rect x="6" y="308" width="15" height="8" rx="2.5" fill="#15181b"/><circle cx="21" cy="312" r="2.4" fill="#7fd0ff"/></g>
+<g transform="translate(600,318) scale(1.75)"><path d="M0 14h29V9q0-2 2-2h12l9 9h8q3 0 3 3v8H0z" fill="#c62f22"/><path d="M33 10h8l6 6H33z" fill="#d6ecf5"/><rect x="-2" y="24" width="67" height="3" rx="1.5" fill="#8d1f16"/><circle cx="62" cy="19" r="1.6" fill="#ffe08a"/><circle cx="13" cy="28" r="6" fill="#16191b"/><circle cx="13" cy="28" r="2.2" fill="#c9ced2"/><circle cx="50" cy="28" r="6" fill="#16191b"/><circle cx="50" cy="28" r="2.2" fill="#c9ced2"/></g>
+</g>

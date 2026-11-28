@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jackson Hole Calendar</title>
+<meta name="description" content="One calendar for what is happening in Jackson, Wyoming. Subscribe only to the parts you care about.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Zilla+Slab:wght@600;700&display=swap" rel="stylesheet">
+<style>__STYLE__</style>
+<style>
+.cal{display:grid;grid-template-columns:1fr;gap:0;background:var(--surface);border:1px solid var(--line);border-top:6px solid var(--club);border-radius:6px;padding:20px 22px;text-decoration:none}
+.cal h3{font-family:var(--display);font-weight:700;font-size:1.6rem;margin:0 0 4px}
+.cal p{margin:0 0 14px;color:var(--muted);max-width:60ch}
+.cal .go{justify-self:start;background:var(--club);color:var(--surface);font-weight:700;border-radius:6px;padding:9px 16px;margin-top:16px}
+.cal:hover .go{text-decoration:underline}
+.next{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.next li{display:grid;grid-template-columns:8.5em 1fr;gap:12px;padding:9px 0;border-top:1px solid var(--line)}
+.next .d{font-weight:700;color:var(--reg);font-variant-numeric:tabular-nums}
+.next .p{display:block;color:var(--muted);font-size:.9rem}
+@media (max-width:480px){.next li{grid-template-columns:1fr;gap:0}}
+</style>
+</head>
+<body>
+<header class="hero">
+__HERO__
+  <div class="in"><p class="kicker">Jackson, Wyoming &middot; Elev. 6,237 ft</p><h1>Jackson Hole Calendar</h1></div>
+</header>
+<div class="wrap">
+  <p class="lede">This is one calendar for what is happening in Jackson, Wyoming. Nobody has to submit a listing, and you subscribe only to the parts you care about.</p>
+  <section aria-labelledby="cals-h">
+    <h2 id="cals-h">Calendars</h2>
+    <p class="sub">Kids' programs are the first calendar. More of Jackson's events are coming.</p>
+    <a class="cal" id="kids" href="kids/">
+      <h3>Kids' Programs</h3>
+      <p id="kids-sum"></p>
+      <ul class="next" id="next"></ul>
+      <span class="go">Open the kids' calendar</span>
+    </a>
+  </section>
+  <footer>
+    <p>Every listing comes from the program's own website and links back to it.</p>
+    <p>Jackson Hole Calendar is run by <a href="https://www.radicalmindsacademy.org">Radical Minds Academy</a> and Teton Tutors in Jackson, Wyoming.</p>
+  </footer>
+</div>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+(function(){
+  var E=JSON.parse(document.getElementById('data').textContent);
+  var MON=['Jan.','Feb.','Mar.','Apr.','May','June','July','Aug.','Sep.','Oct.','Nov.','Dec.'],DOW=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+  function d(s){var p=s.split('-');return new Date(+p[0],p[1]-1,+p[2]);}
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+  var n=new Date(),today=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2);
+  var up=E.filter(function(e){return (e.end||e.start)>=today;});
+  document.getElementById('kids-sum').textContent='Here are '+up.length+' clubs, camps, sign-up dates, and no-school days for kids, from preschool through high school.';
+  var reg=up.filter(function(e){return e.cat==='registration';}).slice(0,4);
+  document.getElementById('next').innerHTML=reg.map(function(e){var x=d(e.start);
+    return '<li><span class="d">'+DOW[x.getDay()]+', '+MON[x.getMonth()]+' '+x.getDate()+'</span><span>'+esc(e.title)+'<span class="p">'+esc(e.provider)+'</span></span></li>';}).join('');
+  if(location.hostname.replace(/^www\./,'')!=='jacksonholecalendar.com') document.getElementById('kids').href='kids/index.html';
+})();
+</script>
+<script>__SKY__</script>
+</body>
+</html>

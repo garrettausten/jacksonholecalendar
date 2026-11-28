@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//jacksonholecalendar.com//Kids Programs//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jackson Hole Calendar
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:tms-rock-band-prep-35-spring@jacksonholecalendar.com
+DTSTAMP:20261128T025840Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Starts: Rock Band Prep\, spring session (Teton Music School)
+DESCRIPTION:Runs Mar. 1 through May. 29.\nTuesdays\nGrades 3–5.\nCost: $4
+ 15.\nThe dates and price come from the Expanded Learning Collective direct
+ ory. Class times are not listed there\, so check with the school.\nSign-up
+ : Online.\nDetails and sign-up: https://www.tetonmusicschool.org/register\
+ nFrom jacksonholecalendar.com/kids. Please confirm dates on the program's 
+ page.
+URL:https://www.tetonmusicschool.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

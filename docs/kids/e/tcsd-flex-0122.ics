@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//jacksonholecalendar.com//Kids Programs//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jackson Hole Calendar
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:tcsd-flex-0122@jacksonholecalendar.com
+DTSTAMP:20261128T025840Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Flex Friday for grades 9–12
+DESCRIPTION:Grades 9–12.\nCheck with your school for what the flex day me
+ ans for your student.\nDetails and sign-up: https://www.tcsd.org/calendar-
+ events/school-year-calendars\nFrom jacksonholecalendar.com/kids. Please co
+ nfirm dates on the program's page.
+URL:https://www.tcsd.org/calendar-events/school-year-calendars
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//jacksonholecalendar.com//Kids Programs//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jackson Hole Calendar
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:tcsd-spring@jacksonholecalendar.com
+DTSTAMP:20261128T025840Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270403
+SUMMARY:Spring Break
+DESCRIPTION:School resumes Monday\, April 5.\nDetails and sign-up: https://
+ www.tcsd.org/calendar-events/school-year-calendars\nFrom jacksonholecalend
+ ar.com/kids. Please confirm dates on the program's page.
+URL:https://www.tcsd.org/calendar-events/school-year-calendars
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

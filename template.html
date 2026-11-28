@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kids' Programs in Jackson Hole</title>
+<meta name="description" content="Kids' clubs, camps, sign-up dates, and no-school days in Jackson, Wyoming, in one calendar you can add to your own.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Zilla+Slab:wght@600;700&display=swap" rel="stylesheet">
+<style>__STYLE__</style>
+</head>
+<body>
+<header class="hero">
+__HERO__
+  <div class="in"><a class="kicker" id="home" href="../">&larr; Jackson Hole Calendar</a><h1>Kids&rsquo; Programs</h1></div>
+</header>
+<div class="wrap">
+  <p class="lede">Here are the clubs, camps, sign-up dates, and no-school days for kids in Jackson, Wyoming. Add any of them to your own calendar with one tap.</p>
+
+  <section aria-labelledby="soon-h">
+    <h2 id="soon-h">Sign-up dates coming up</h2>
+    <p class="sub">Popular programs fill within hours, so these are the dates to watch.</p>
+    <div class="soon" id="soon"></div>
+  </section>
+
+  <section aria-labelledby="all-h">
+    <h2 id="all-h">Everything on the calendar</h2>
+    <div class="filters">
+      <div class="chips" role="group" aria-label="Show these kinds of listings">
+        <button class="chip" type="button" data-cat="registration" aria-pressed="true">Sign-up dates</button>
+        <button class="chip" type="button" data-cat="club" aria-pressed="true">Clubs and classes</button>
+        <button class="chip" type="button" data-cat="camp" aria-pressed="true">Camps</button>
+        <button class="chip" type="button" data-cat="noschool" aria-pressed="true">No-school days</button>
+      </div>
+      <label class="field" for="grade">Grade
+        <select id="grade">
+          <option value="">Any grade</option><option value="-1">Pre-K</option><option value="0">Kindergarten</option>
+          <option value="1">1st</option><option value="2">2nd</option><option value="3">3rd</option><option value="4">4th</option>
+          <option value="5">5th</option><option value="6">6th</option><option value="7">7th</option><option value="8">8th</option>
+          <option value="9">9th</option><option value="10">10th</option><option value="11">11th</option><option value="12">12th</option>
+        </select>
+      </label>
+      <label class="field search" for="q"><span>Search</span>
+        <input type="search" id="q" placeholder="Robotics, ski, climbing">
+      </label>
+    </div>
+    <p class="count" id="count" aria-live="polite"></p>
+    <div id="agenda"></div>
+  </section>
+
+  <section aria-labelledby="sub-h">
+    <h2 id="sub-h">Get the whole calendar on your phone</h2>
+    <p class="sub">Subscribe once, and new dates and changes show up in your calendar on their own. Pick only the calendars you want. Google Calendar checks for updates about once a day.</p>
+    <p class="prelaunch" id="prelaunch" hidden>You are looking at a preview. The subscribe links and the Apple or Outlook links start working when this site is live at jacksonholecalendar.com/kids.</p>
+    <div class="feeds" id="feeds"></div>
+  </section>
+
+  <section aria-labelledby="watch-h">
+    <h2 id="watch-h">Not posted yet</h2>
+    <p class="sub">These programs have not posted their next dates. We check each of them and add the dates as soon as they appear.</p>
+    <ul class="watch" id="watch"></ul>
+  </section>
+
+  <footer>
+    <p>Every listing comes from the program's own website and links back to it. Dates change, so please confirm on the program's page before you plan around one.</p>
+    <p id="checked"></p>
+    <p>Jackson Hole Calendar is run by <a href="https://www.radicalmindsacademy.org">Radical Minds Academy</a> and Teton Tutors in Jackson, Wyoming.</p>
+  </footer>
+</div>
+
+<script id="data" type="application/json">__DATA__</script>
+<script>
+(function(){
+  var DATA = JSON.parse(document.getElementById('data').textContent);
+  var SITE = 'jacksonholecalendar.com';
+  var LIVE = location.hostname.replace(/^www\./,'') === SITE;
+  var KIND = {registration:'Sign-up date', club:'Club or class', camp:'Camp', noschool:'School calendar'};
+  var MON = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+  var DOW = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+  function d(s){var p=s.split('-');return new Date(+p[0],p[1]-1,+p[2]);}
+  function iso(dt){return dt.getFullYear()+'-'+('0'+(dt.getMonth()+1)).slice(-2)+'-'+('0'+dt.getDate()).slice(-2);}
+  function short(s){var x=d(s);return MON[x.getMonth()].slice(0,3)+'. '+x.getDate();}
+  function long(s){var x=d(s);return DOW[x.getDay()]+', '+MON[x.getMonth()]+' '+x.getDate();}
+  function clock(at){var p=at.split(':'),h=+p[0];return ((h+11)%12+1)+':'+p[1]+(h<12?' AM':' PM');}
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+  function compact(s){return s.replace(/-/g,'');}
+  function plus(s,n){var x=d(s);x.setDate(x.getDate()+n);return iso(x);}
+
+  function gcal(e){
+    var isSpan = e.cat==='camp'||e.cat==='noschool';
+    var title = (e.cat==='club' && e.end ? 'Starts: ' : '') + e.title + (e.cat==='noschool' ? '' : ' ('+e.provider+')');
+    var dates;
+    if(e.at){
+      var t=e.at.replace(':','')+'00', p=e.at.split(':'), m=+p[0]*60+ +p[1]+30;
+      var t2=('0'+Math.floor(m/60)).slice(-2)+('0'+m%60).slice(-2)+'00';
+      dates=compact(e.start)+'T'+t+'/'+compact(e.start)+'T'+t2;
+    } else {
+      dates=compact(e.start)+'/'+compact(plus(isSpan&&e.end?e.end:e.start,1));
+    }
+    var det=[];
+    if(e.cat==='club'&&e.end) det.push('Runs '+short(e.start)+' through '+short(e.end)+'.');
+    if(e.when) det.push(e.when);
+    if(e.ages) det.push(e.ages+'.');
+    if(e.cost) det.push('Cost: '+e.cost+'.');
+    if(e.note) det.push(e.note);
+    det.push('Details and sign-up: '+e.url);
+    det.push('From jacksonholecalendar.com/kids. Please confirm dates on the program\'s page.');
+    var u='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(title)+'&dates='+dates+'&details='+encodeURIComponent(det.join('\n'));
+    if(e.at) u+='&ctz=America/Denver';
+    if(e.location) u+='&location='+encodeURIComponent(e.location);
+    return u;
+  }
+
+  var today = iso(new Date());
+  var upcoming = DATA.events.filter(function(e){return (e.end||e.start) >= today;})
+    .sort(function(a,b){return a.start<b.start?-1:a.start>b.start?1:(a.at||'')<(b.at||'')?-1:1;});
+
+  // next sign-up dates
+  var soon = upcoming.filter(function(e){return e.cat==='registration';}).slice(0,3);
+  document.getElementById('soon').innerHTML = soon.length ? soon.map(function(e){
+    return '<a href="#'+e.id+'"><span class="d">'+long(e.start)+(e.at?', '+clock(e.at):'')+'</span><span class="t">'+esc(e.title)+'</span><span class="p">'+esc(e.provider)+'</span></a>';
+  }).join('') : '<p class="empty">No sign-up dates are posted right now.</p>';
+
+  var state = {cats:{registration:true,club:true,camp:true,noschool:true}, grade:'', q:''};
+  function match(e){
+    if(!state.cats[e.cat]) return false;
+    if(state.grade!=='' && e.gmin!=null){var g=+state.grade; if(g<e.gmin||g>e.gmax) return false;}
+    if(state.q){var hay=(e.title+' '+e.provider+' '+(e.when||'')+' '+(e.note||'')+' '+(e.location||'')+' '+(e.ages||'')).toLowerCase(); if(hay.indexOf(state.q)<0) return false;}
+    return true;
+  }
+  function row(e){
+    var x=d(e.start), facts=[];
+    if(e.ages) facts.push(e.ages);
+    if(e.cost) facts.push(e.cost);
+    if(e.at) facts.push('Opens at '+clock(e.at));
+    if(e.signup) facts.push('Sign-up: '+e.signup.charAt(0).toLowerCase()+e.signup.slice(1));
+    if(e.location) facts.push(e.location);
+    var thru = e.end ? '<span class="thru">through<br>'+short(e.end)+'</span>' : '';
+    return '<li class="ev" id="'+e.id+'" data-cat="'+e.cat+'">'
+      +'<div class="date"><span class="dow">'+DOW[x.getDay()]+'</span><span class="day">'+x.getDate()+'</span>'+thru+'</div>'
+      +'<div class="body"><span class="kind">'+KIND[e.cat]+'</span><h3>'+esc(e.title)+'</h3>'
+      +(e.cat==='noschool'?'':'<span class="prov">'+esc(e.provider)+'</span>')
+      +(facts.length?'<ul class="facts">'+facts.map(function(f){return '<li>'+esc(f)+'</li>';}).join('')+'</ul>':'')
+      +(e.when?'<p class="when">'+esc(e.when)+'</p>':'')
+      +(e.note?'<p class="note">'+esc(e.note)+'</p>':'')
+      +'<div class="acts"><a href="'+esc(e.url)+'">'+(e.cat==='noschool'?'District calendar':e.signup_url?'Details':'Details and sign-up')+'</a>'
+      +(e.signup_url?'<a href="'+esc(e.signup_url)+'">Sign up</a>':'')
+      +'<a href="'+esc(gcal(e))+'">Add to Google Calendar</a>'
+      +'<a href="e/'+e.id+'.ics">Apple or Outlook</a></div></div></li>';
+  }
+  function render(){
+    var list = upcoming.filter(match), html='', cur='';
+    list.forEach(function(e){
+      var x=d(e.start), key=MON[x.getMonth()]+' '+x.getFullYear();
+      if(key!==cur){ if(cur) html+='</ul>'; html+='<h3 class="month">'+key+'</h3><ul class="list">'; cur=key; }
+      html+=row(e);
+    });
+    if(cur) html+='</ul>';
+    document.getElementById('agenda').innerHTML = html || '<p class="empty">Nothing matches those filters. Try another grade, or turn a category back on.</p>';
+    document.getElementById('count').textContent = list.length===1 ? 'Showing 1 listing.' : 'Showing '+list.length+' listings.';
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('.chip'),function(b){
+    b.addEventListener('click',function(){var c=b.getAttribute('data-cat'); state.cats[c]=!state.cats[c]; b.setAttribute('aria-pressed',String(state.cats[c])); render();});
+  });
+  document.getElementById('grade').addEventListener('change',function(ev){state.grade=ev.target.value;render();});
+  document.getElementById('q').addEventListener('input',function(ev){state.q=ev.target.value.trim().toLowerCase();render();});
+  render();
+
+  // subscribe
+  var FEEDS=[
+    {f:'all',c:'var(--ink)',n:'Everything',p:'This calendar has every listing on this site.'},
+    {f:'registration',c:'var(--reg)',n:'Sign-up dates',p:'This calendar shows when registration opens and closes.'},
+    {f:'clubs',c:'var(--club)',n:'Clubs and classes',p:'This calendar shows the day each session starts.'},
+    {f:'camps',c:'var(--camp)',n:'Camps',p:'This calendar shows school-break and summer camps.'},
+    {f:'no-school',c:'var(--noschool)',n:'No-school days',p:'This calendar shows TCSD breaks, holidays, and in-service days.'}
+  ];
+  document.getElementById('feeds').innerHTML = FEEDS.map(function(x){
+    var w='webcal://'+SITE+'/kids/feeds/'+x.f+'.ics';
+    return '<div class="feed" style="--c:'+x.c+'"><strong>'+x.n+'</strong><p>'+x.p+'</p>'
+      +'<a class="btn" href="https://calendar.google.com/calendar/r?cid='+encodeURIComponent(w)+'">Add to Google Calendar</a>'
+      +'<p>For Apple Calendar or Outlook, <a href="'+w+'">open this link</a> or paste this address:</p><code>'+w+'</code></div>';
+  }).join('');
+  if(!LIVE){document.getElementById('prelaunch').hidden=false;document.getElementById('home').href='../index.html';}
+
+  document.getElementById('watch').innerHTML = DATA.watch.map(function(w){
+    return '<li><a href="'+esc(w.url)+'">'+esc(w.provider)+'</a><span>'+esc(w.status)+'</span></li>';
+  }).join('');
+  var c=d(DATA.checked);
+  document.getElementById('checked').textContent='Every listing was last checked on '+MON[c.getMonth()]+' '+c.getDate()+', '+c.getFullYear()+'.';
+})();
+</script>
+<script>__SKY__</script>
+</body>
+</html>

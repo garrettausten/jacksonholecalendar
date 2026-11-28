@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//jacksonholecalendar.com//Kids Programs//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jackson Hole Calendar
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:tms-bucket-band-35-winter@jacksonholecalendar.com
+DTSTAMP:20261128T025840Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Starts: Bucket Band\, winter session (Teton Music School)
+DESCRIPTION:Runs Jan. 4 through Feb. 27.\nWednesdays\nGrades 3–5.\nCost: 
+ $285.\nThe dates and price come from the Expanded Learning Collective dire
+ ctory. Class times are not listed there\, so check with the school.\nSign-
+ up: Online.\nDetails and sign-up: https://www.tetonmusicschool.org/registe
+ r\nFrom jacksonholecalendar.com/kids. Please confirm dates on the program'
+ s page.
+URL:https://www.tetonmusicschool.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
