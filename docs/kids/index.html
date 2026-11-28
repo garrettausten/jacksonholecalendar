@@ -13,7 +13,7 @@
   --paper:#f5eedf; --surface:#fffaf0; --ink:#22302b; --muted:#5b645d; --line:#dccfb6;
   --reg:#a3341f; --club:#1f5c4a; --camp:#23527c; --noschool:#7a5809;
   --reg-bg:#f6dfd3; --club-bg:#dcebdf; --camp-bg:#dbe6ef; --noschool-bg:#f3e4bd;
-  --sign:#5b3f2a; --sign-ink:#f7ecd2; --yes:#7a5200; --yes-bg:#fbe7a8; --yes-line:#d9a520; --yes-star:#fff6d6;
+  --sign:#5b3f2a; --sign-ink:#f7ecd2; --yes:#5c3d00; --yes-bg:#f3c84b; --yes-line:#b98a12; --yes-star:#fff3c4;
   --sky1:#1c3557; --sky2:#b96a86; --sky3:#f6c78e; --sun:#ffe7b3; --range:#3b5777; --range2:#587597; --snow:#f6efe6; --hills:#2b4a3e; --fore:#172f29; --tree:#10241f; --stars:0;
   --poster:"Alfa Slab One","Rockwell","Georgia",serif;
   --display:"Zilla Slab","Rockwell","Georgia",serif;
@@ -25,7 +25,7 @@
   --paper:#111918; --surface:#1a2423; --ink:#efe6d2; --muted:#a6ad9f; --line:#34413c;
   --reg:#f08e6f; --club:#74c9a4; --camp:#86b8e6; --noschool:#e3bd5a;
   --reg-bg:#3b2019; --club-bg:#15322a; --camp-bg:#172b40; --noschool-bg:#33290f;
-  --sign:#3f2c1e; --sign-ink:#f1e3c2; --yes:#f2cf63; --yes-bg:#3a2e0c; --yes-line:#8a6d1c; --yes-star:#3a2e0c;
+  --sign:#3f2c1e; --sign-ink:#f1e3c2; --yes:#2b1e00; --yes-bg:#e0b43a; --yes-line:#8a6d1c; --yes-star:#fff3c4;
   --sky1:#070f1d; --sky2:#14233d; --sky3:#2f3f63; --sun:#f1ead6; --range:#1e2f47; --range2:#2c4160; --snow:#c5cfdc; --hills:#12231d; --fore:#0a1411; --tree:#060d0b; --stars:1;
   color-scheme:dark;
   }
@@ -34,7 +34,7 @@
   --paper:#111918; --surface:#1a2423; --ink:#efe6d2; --muted:#a6ad9f; --line:#34413c;
   --reg:#f08e6f; --club:#74c9a4; --camp:#86b8e6; --noschool:#e3bd5a;
   --reg-bg:#3b2019; --club-bg:#15322a; --camp-bg:#172b40; --noschool-bg:#33290f;
-  --sign:#3f2c1e; --sign-ink:#f1e3c2; --yes:#f2cf63; --yes-bg:#3a2e0c; --yes-line:#8a6d1c; --yes-star:#3a2e0c;
+  --sign:#3f2c1e; --sign-ink:#f1e3c2; --yes:#2b1e00; --yes-bg:#e0b43a; --yes-line:#8a6d1c; --yes-star:#fff3c4;
   --sky1:#070f1d; --sky2:#14233d; --sky3:#2f3f63; --sun:#f1ead6; --range:#1e2f47; --range2:#2c4160; --snow:#c5cfdc; --hills:#12231d; --fore:#0a1411; --tree:#060d0b; --stars:1;
   color-scheme:dark;
 }
@@ -84,7 +84,7 @@ input[type=search]{width:11.5em}
 /* agenda */
 .month{display:inline-block;font-family:var(--display);font-weight:700;font-size:1.02rem;letter-spacing:.12em;text-transform:uppercase;margin:28px 0 12px;padding:6px 16px 5px;background:var(--sign);color:var(--sign-ink);border-radius:5px;box-shadow:inset 0 0 0 2px rgba(247,236,210,.28)}
 .list{display:flex;flex-direction:column;gap:10px;list-style:none;margin:0;padding:0}
-.ev{display:grid;grid-template-columns:76px 1fr;background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--c);border-radius:6px;overflow:hidden}
+.ev{position:relative;display:grid;grid-template-columns:76px 1fr;background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--c);border-radius:6px;overflow:hidden}
 .ev[data-cat="registration"]{--c:var(--reg);--cb:var(--reg-bg)} .ev[data-cat="club"]{--c:var(--club);--cb:var(--club-bg)}
 .ev[data-cat="camp"]{--c:var(--camp);--cb:var(--camp-bg)} .ev[data-cat="noschool"]{--c:var(--noschool);--cb:var(--noschool-bg)}
 .date{background:var(--cb);padding:12px 6px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:1px}
@@ -126,8 +126,11 @@ footer p{max-width:68ch;margin:0 0 8px}
 }
 @media (prefers-reduced-motion:no-preference){.chip{transition:background .12s,color .12s}}
 
-.yes{display:inline-flex;align-self:flex-start;align-items:center;gap:5px;margin:3px 0 1px;padding:1px 9px 1px 6px;border:1px solid var(--yes-line);border-radius:999px;background:var(--yes-bg);color:var(--yes);font-size:.8rem;font-weight:700;text-decoration:none;vertical-align:middle;white-space:nowrap}
+
+.yes{position:absolute;top:9px;right:0;display:inline-flex;align-items:center;gap:5px;padding:3px 10px 3px 20px;background:var(--yes-bg);color:var(--yes);font-size:.8rem;font-weight:700;line-height:1.3;text-decoration:none;white-space:nowrap;clip-path:polygon(0 0,100% 0,100% 100%,0 100%,10px 50%);filter:drop-shadow(0 1px 0 var(--yes-line))}
 .yes:hover{text-decoration:underline}
+.has-yes .kind{padding-right:150px}
+.has-yes h3{margin-top:6px}
 </style>
 </head>
 <body>
@@ -279,7 +282,7 @@ footer p{max-width:68ch;margin:0 0 8px}
     if(e.signup) facts.push('Sign-up: '+e.signup.charAt(0).toLowerCase()+e.signup.slice(1));
     if(e.location) facts.push(e.location);
     var thru = e.end ? '<span class="thru">through<br>'+short(e.end)+'</span>' : '';
-    return '<li class="ev" id="'+e.id+'" data-cat="'+e.cat+'">'
+    return '<li class="ev'+(e.yes?' has-yes':'')+'" id="'+e.id+'" data-cat="'+e.cat+'">'
       +'<div class="date"><span class="dow">'+DOW[x.getDay()]+'</span><span class="day">'+x.getDate()+'</span>'+thru+'</div>'
       +'<div class="body"><span class="kind">'+KIND[e.cat]+'</span>'+(e.yes?YES:'')+'<h3>'+esc(e.title)+'</h3>'
       +(e.cat==='noschool'?'':'<span class="prov">'+esc(e.provider)+'</span>')

@@ -145,7 +145,7 @@ __HERO__
     if(e.signup) facts.push('Sign-up: '+e.signup.charAt(0).toLowerCase()+e.signup.slice(1));
     if(e.location) facts.push(e.location);
     var thru = e.end ? '<span class="thru">through<br>'+short(e.end)+'</span>' : '';
-    return '<li class="ev" id="'+e.id+'" data-cat="'+e.cat+'">'
+    return '<li class="ev'+(e.yes?' has-yes':'')+'" id="'+e.id+'" data-cat="'+e.cat+'">'
       +'<div class="date"><span class="dow">'+DOW[x.getDay()]+'</span><span class="day">'+x.getDate()+'</span>'+thru+'</div>'
       +'<div class="body"><span class="kind">'+KIND[e.cat]+'</span>'+(e.yes?YES:'')+'<h3>'+esc(e.title)+'</h3>'
       +(e.cat==='noschool'?'':'<span class="prov">'+esc(e.provider)+'</span>')

@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:prec-feb-reg@jacksonholecalendar.com
-DTSTAMP:20261128T154205Z
+DTSTAMP:20261128T154412Z
 DTSTART;TZID=America/Denver:20270125T120000
 DTEND;TZID=America/Denver:20270125T123000
 SUMMARY:Registration opens for the February 12 and February 15 Adventure Da
