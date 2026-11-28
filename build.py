@@ -76,6 +76,7 @@ def vevent(e, stamp):
     if e.get("cost"): det.append("Cost: " + e["cost"] + ".")
     if e.get("note"): det.append(e["note"])
     if e.get("signup"): det.append("Sign-up: " + e["signup"] + ".")
+    if e.get("yes"): det.append("This program takes One22 YES scholarships.")
     det.append("Details and sign-up: " + (e.get("signup_url") or e["url"]))
     det.append("From jacksonholecalendar.com/kids. Please confirm dates on the program's page.")
     L = ["BEGIN:VEVENT", f"UID:{e['id']}@{DOMAIN}", f"DTSTAMP:{stamp}"]

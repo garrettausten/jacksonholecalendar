@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:jhsc-lollipopper@jacksonholecalendar.com
-DTSTAMP:20261128T033234Z
+DTSTAMP:20261128T033428Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: Nordic Lollipopper Team (Jackson Hole Ski and Snowboard Clu
@@ -17,9 +17,10 @@ SUMMARY:Starts: Nordic Lollipopper Team (Jackson Hole Ski and Snowboard Clu
 DESCRIPTION:Runs Jan. 4 through Mar. 17.\nOne day a week\, 3:45–5:15 PM. 
  Families choose Monday\, Tuesday\, or Wednesday at registration.\nGrades K
  –1.\nCost: $560\, plus a $50 trail pass.\nAn equipment lease is availabl
- e for $140. Need-based scholarships are available.\nSign-up: Online.\nDeta
- ils and sign-up: https://jhski.skiclubpro.team/registration\nFrom jacksonh
- olecalendar.com/kids. Please confirm dates on the program's page.
+ e for $140. Need-based scholarships are available.\nSign-up: Online.\nThis
+  program takes One22 YES scholarships.\nDetails and sign-up: https://jhski
+ .skiclubpro.team/registration\nFrom jacksonholecalendar.com/kids. Please c
+ onfirm dates on the program's page.
 LOCATION:Trail Creek Nordic Center\, Wilson
 URL:https://jhskiclub.org/programs/lollipopper-team
 TRANSP:TRANSPARENT

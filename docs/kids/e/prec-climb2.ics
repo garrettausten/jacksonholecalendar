@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:prec-climb2@jacksonholecalendar.com
-DTSTAMP:20261128T033234Z
+DTSTAMP:20261128T033428Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Starts: Climbing Club\, Session 2 (Teton County/Jackson Parks and R
@@ -17,9 +17,9 @@ SUMMARY:Starts: Climbing Club\, Session 2 (Teton County/Jackson Parks and R
 DESCRIPTION:Runs Jan. 5 through Feb. 11.\nTuesdays and Thursdays on regular
   school days\, 3:05–5:30 PM\nStudents from other TCSD schools arrive by 
  activity bus. The page does not list grades or price.\nSign-up: First come
- \, first served.\nDetails and sign-up: https://secure.rec1.com/WY/teton-co
- unty-wy/catalog\nFrom jacksonholecalendar.com/kids. Please confirm dates o
- n the program's page.
+ \, first served.\nThis program takes One22 YES scholarships.\nDetails and 
+ sign-up: https://secure.rec1.com/WY/teton-county-wy/catalog\nFrom jacksonh
+ olecalendar.com/kids. Please confirm dates on the program's page.
 LOCATION:Recreation Center climbing gym
 URL:https://tetoncountywy.gov/2832/Climbing-Club
 TRANSP:TRANSPARENT

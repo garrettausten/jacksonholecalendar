@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:prec-kidsclub2@jacksonholecalendar.com
-DTSTAMP:20261128T033234Z
+DTSTAMP:20261128T033428Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: Kids Club afterschool program\, Session 2 (Teton County/Jac
@@ -21,9 +21,9 @@ DESCRIPTION:Runs Jan. 4 through Mar. 19.\nMonday–Friday on regular school
  mber 7 for 24 hours. Each weekday is a separate sign-up\, and space is lim
  ited to 50 children a day. There is no Kids Club on January 15\, January 1
  8\, February 12\, or February 15. Friday is swim day.\nSign-up: Lottery.\n
- Details and sign-up: https://secure.rec1.com/WY/teton-county-wy/catalog\nF
- rom jacksonholecalendar.com/kids. Please confirm dates on the program's pa
- ge.
+ This program takes One22 YES scholarships.\nDetails and sign-up: https://s
+ ecure.rec1.com/WY/teton-county-wy/catalog\nFrom jacksonholecalendar.com/ki
+ ds. Please confirm dates on the program's page.
 LOCATION:Davey Jackson Elementary School gym
 URL:https://tetoncountywy.gov/2764/Kids-Club
 TRANSP:TRANSPARENT

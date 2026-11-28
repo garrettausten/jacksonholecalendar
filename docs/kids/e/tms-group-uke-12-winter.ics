@@ -9,16 +9,16 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:tms-group-uke-12-winter@jacksonholecalendar.com
-DTSTAMP:20261128T033234Z
+DTSTAMP:20261128T033428Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Starts: Group Uke\, winter session (Teton Music School)
 DESCRIPTION:Runs Jan. 4 through Feb. 27.\nThursdays\nGrades 1–2.\nCost: $
  285.\nThe dates and price come from the Expanded Learning Collective direc
  tory. Class times are not listed there\, so check with the school.\nSign-u
- p: Online.\nDetails and sign-up: https://www.tetonmusicschool.org/register
- \nFrom jacksonholecalendar.com/kids. Please confirm dates on the program's
-  page.
+ p: Online.\nThis program takes One22 YES scholarships.\nDetails and sign-u
+ p: https://www.tetonmusicschool.org/register\nFrom jacksonholecalendar.com
+ /kids. Please confirm dates on the program's page.
 URL:https://www.tetonmusicschool.org/
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -157,7 +157,19 @@ The Alpine, Nordic and Freeride hub pages list program names only. The Freeride 
 
 Read `https://www.jhyb.org/clinics`. It lists each clinic's grades, days, times, gym, cost and registration deadline. The Parks and Rec basketball page lags a season behind, so use the JHYB page.
 
-### 4.12 Everything else
+### 4.12 One22 Youth Enrichment Scholarships
+
+Read `https://one22jh.org/get-help/youth-enrichment-scholarships/` on every crawl. The page has a table of every YES partner, with a column for each season: fall, winter, spring, summer classes and summer camps. A program takes YES scholarships if its provider is in that table. Set the listing's `yes` field to true, and the site shows "Takes YES scholarships."
+
+One22 lists no deadlines of its own and tells families to ask each organization. Families file one application per child per year.
+
+On November 27, 2026 the table had 31 partners. These were on the calendar: the Art Association, Dancers' Workshop, MusicLand, Teton Music School, the Ski and Snowboard Club, Youth Basketball, Lacrosse, Parks and Rec, the Children's Museum and Teton Science Schools. Teton Tutors is in the table, but Radical Minds Academy is not listed by name, so RadAcad listings are not marked until One22 confirms they are covered.
+
+These partners are not in `sources.csv` yet and need a row each: Ascend Academics, Jackson Grizzlies Softball, One.Soccer Schools, Wilderness Adventures Base Camp and Camp New Fork, Sail JH, and Taekwondo with John Kidwell.
+
+The partner table is also a good check on a provider's real web address. It was reported to give tetontutors.org, axisgymnastics.com, jacksonholekayakclub.org and mountainbiketetons.org. One22 has two more pages to read, one for extracurricular options and one for summer camp scholarships.
+
+### 4.13 Everything else
 
 Work through the remaining rows in `sources.csv` with a plain fetch. For each one, read the page, find the current session, and follow the sign-up link.
 

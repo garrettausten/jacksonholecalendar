@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:prec-kidsclub3@jacksonholecalendar.com
-DTSTAMP:20261128T033234Z
+DTSTAMP:20261128T033428Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270406
 SUMMARY:Starts: Kids Club afterschool program\, Session 3 (Teton County/Jac
@@ -17,9 +17,10 @@ SUMMARY:Starts: Kids Club afterschool program\, Session 3 (Teton County/Jac
 DESCRIPTION:Runs Apr. 5 through Jun. 11.\nMonday–Friday on regular school
   days\, 3:05–5:30 PM\nElementary students.\nSpots are assigned by lotter
  y. The registration day for this session is not posted\, so check with Par
- ks and Recreation.\nSign-up: Lottery.\nDetails and sign-up: https://secure
- .rec1.com/WY/teton-county-wy/catalog\nFrom jacksonholecalendar.com/kids. P
- lease confirm dates on the program's page.
+ ks and Recreation.\nSign-up: Lottery.\nThis program takes One22 YES schola
+ rships.\nDetails and sign-up: https://secure.rec1.com/WY/teton-county-wy/c
+ atalog\nFrom jacksonholecalendar.com/kids. Please confirm dates on the pro
+ gram's page.
 LOCATION:Davey Jackson Elementary School gym
 URL:https://tetoncountywy.gov/2764/Kids-Club
 TRANSP:TRANSPARENT

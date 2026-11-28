@@ -9,16 +9,16 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:aa-tue-handbuilding-projects-k2@jacksonholecalendar.com
-DTSTAMP:20261128T033234Z
+DTSTAMP:20261128T033428Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Starts: After School Art: Handbuilding Projects (Art Association of
   Jackson Hole)
 DESCRIPTION:Runs Jan. 5 through Mar. 16.\nTuesdays\, 3:00–5:00 PM\nGrades
-  K–2.\nCost: $583.\nEnrollment opened November 11.\nSign-up: Online.\nDe
- tails and sign-up: https://artassociation.org/youth-art-classes-jackson-wy
- /\nFrom jacksonholecalendar.com/kids. Please confirm dates on the program'
- s page.
+  K–2.\nCost: $583.\nEnrollment opened November 11.\nSign-up: Online.\nTh
+ is program takes One22 YES scholarships.\nDetails and sign-up: https://art
+ association.org/youth-art-classes-jackson-wy/\nFrom jacksonholecalendar.co
+ m/kids. Please confirm dates on the program's page.
 LOCATION:Art Association studios\, Center for the Arts\, 240 S. Glenwood St
  .
 URL:https://artassociation.org/youth-art-classes-jackson-wy/

@@ -9,16 +9,17 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:prec-winterbreak@jacksonholecalendar.com
-DTSTAMP:20261128T033234Z
+DTSTAMP:20261128T033428Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261231
 SUMMARY:Winter Break Adventure Days (Teton County/Jackson Parks and Recreat
  ion)
 DESCRIPTION:December 23\, 28\, 29\, and 30. The day runs 8:30 AM–5:00 PM.
  \nPre-K–grade 5.\nCost: $55 a day.\nRegistration opens November 30 at 12
- :00 PM.\nSign-up: First come\, first served.\nDetails and sign-up: https:/
- /secure.rec1.com/WY/teton-county-wy/catalog\nFrom jacksonholecalendar.com/
- kids. Please confirm dates on the program's page.
+ :00 PM.\nSign-up: First come\, first served.\nThis program takes One22 YES
+  scholarships.\nDetails and sign-up: https://secure.rec1.com/WY/teton-coun
+ ty-wy/catalog\nFrom jacksonholecalendar.com/kids. Please confirm dates on 
+ the program's page.
 LOCATION:Davey Jackson Elementary School
 URL:https://tetoncountywy.gov/2816/No-School-Adventure-Days
 TRANSP:TRANSPARENT

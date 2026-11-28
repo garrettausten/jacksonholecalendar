@@ -9,16 +9,16 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:tms-rock-bands-program-612-spring@jacksonholecalendar.com
-DTSTAMP:20261128T033234Z
+DTSTAMP:20261128T033428Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Starts: Rock Bands Program\, spring session (Teton Music School)
 DESCRIPTION:Runs Mar. 1 through May. 29.\nTuesdays\nGrades 6–12.\nCost: $
  695.\nThe dates and price come from the Expanded Learning Collective direc
  tory. Class times are not listed there\, so check with the school.\nSign-u
- p: Online.\nDetails and sign-up: https://www.tetonmusicschool.org/register
- \nFrom jacksonholecalendar.com/kids. Please confirm dates on the program's
-  page.
+ p: Online.\nThis program takes One22 YES scholarships.\nDetails and sign-u
+ p: https://www.tetonmusicschool.org/register\nFrom jacksonholecalendar.com
+ /kids. Please confirm dates on the program's page.
 URL:https://www.tetonmusicschool.org/
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:jhyb-winter@jacksonholecalendar.com
-DTSTAMP:20261128T033234Z
+DTSTAMP:20261128T033428Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Starts: Winter Skills 2027 basketball clinic (Jackson Hole Youth Ba
@@ -17,9 +17,9 @@ SUMMARY:Starts: Winter Skills 2027 basketball clinic (Jackson Hole Youth Ba
 DESCRIPTION:Runs Jan. 12 through Feb. 18.\nTuesdays and Thursdays. Grades 1
  –2 meet 3:45–4:45 PM\, and grades 3–5 meet 4:50–5:50 PM.\nGrades 1
  –5.\nCost: $105.\nThe registration deadline is January 8. Financial assi
- stance is available.\nSign-up: Online.\nDetails and sign-up: https://www.j
- hyb.org/clinics\nFrom jacksonholecalendar.com/kids. Please confirm dates o
- n the program's page.
+ stance is available.\nSign-up: Online.\nThis program takes One22 YES schol
+ arships.\nDetails and sign-up: https://www.jhyb.org/clinics\nFrom jacksonh
+ olecalendar.com/kids. Please confirm dates on the program's page.
 LOCATION:Recreation Center gym
 URL:https://www.jhyb.org/clinics
 TRANSP:TRANSPARENT

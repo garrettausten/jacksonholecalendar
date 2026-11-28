@@ -9,14 +9,15 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:dw-spring@jacksonholecalendar.com
-DTSTAMP:20261128T033234Z
+DTSTAMP:20261128T033428Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Spring 2027 dance classes begin (Dancers' Workshop)
 DESCRIPTION:Ages 18 months–18.\nSpring registration is already open. The 
- class schedule is on the Dancers' Workshop site.\nSign-up: Online.\nDetail
- s and sign-up: https://www.dwjh.org/school\nFrom jacksonholecalendar.com/k
- ids. Please confirm dates on the program's page.
+ class schedule is on the Dancers' Workshop site.\nSign-up: Online.\nThis p
+ rogram takes One22 YES scholarships.\nDetails and sign-up: https://www.dwj
+ h.org/school\nFrom jacksonholecalendar.com/kids. Please confirm dates on t
+ he program's page.
 LOCATION:Center for the Arts
 URL:https://www.dwjh.org/school
 TRANSP:TRANSPARENT

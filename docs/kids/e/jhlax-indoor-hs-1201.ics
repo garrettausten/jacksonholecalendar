@@ -9,16 +9,17 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:jhlax-indoor-hs-1201@jacksonholecalendar.com
-DTSTAMP:20261128T033234Z
+DTSTAMP:20261128T033428Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Winter Indoor Games\, high school night (Jackson Hole Lacrosse Club
  )
 DESCRIPTION:Tuesday\, 6:30–8:30 PM\nGrades 9–12.\nCost: $30 in advance\
  , or $35 at the door.\nWalk-ins are taken only if there is room.\nSign-up:
-  Online.\nDetails and sign-up: https://jacksonholelacrosse.leagueapps.com/
- classes/5197782-2026-winter-indoor-games\nFrom jacksonholecalendar.com/kid
- s. Please confirm dates on the program's page.
+  Online.\nThis program takes One22 YES scholarships.\nDetails and sign-up:
+  https://jacksonholelacrosse.leagueapps.com/classes/5197782-2026-winter-in
+ door-games\nFrom jacksonholecalendar.com/kids. Please confirm dates on the
+  program's page.
 LOCATION:Jackson Hole Indoor\, 3580 South Park Dr.
 URL:https://jacksonholelacrosse.com/programs/winter-indoor/
 TRANSP:TRANSPARENT

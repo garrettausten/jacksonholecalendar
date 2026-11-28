@@ -9,15 +9,15 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:prec-jan18@jacksonholecalendar.com
-DTSTAMP:20261128T033234Z
+DTSTAMP:20261128T033428Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:No School Adventure Day (Teton County/Jackson Parks and Recreation)
 DESCRIPTION:The day runs 8:30 AM–5:00 PM.\nPre-K–grade 5.\nCost: $55 a 
  day.\nRegistration opens December 28 at 12:00 PM.\nSign-up: First come\, f
- irst served.\nDetails and sign-up: https://secure.rec1.com/WY/teton-county
- -wy/catalog\nFrom jacksonholecalendar.com/kids. Please confirm dates on th
- e program's page.
+ irst served.\nThis program takes One22 YES scholarships.\nDetails and sign
+ -up: https://secure.rec1.com/WY/teton-county-wy/catalog\nFrom jacksonholec
+ alendar.com/kids. Please confirm dates on the program's page.
 LOCATION:Davey Jackson Elementary School
 URL:https://tetoncountywy.gov/2816/No-School-Adventure-Days
 TRANSP:TRANSPARENT

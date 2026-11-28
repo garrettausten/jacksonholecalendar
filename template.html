@@ -44,7 +44,7 @@ __HERO__
       <label class="field" for="topic">Topic
         <select id="topic">
           <option value="">Any topic</option><option>Academics</option><option>Arts</option><option>Free</option><option>Homeschool</option>
-          <option>Music and dance</option><option>School-day care</option><option>Sports and outdoors</option><option>STEM</option><option>Test prep and college</option>
+          <option>Music and dance</option><option>School-day care</option><option>Sports and outdoors</option><option>STEM</option><option>Test prep and college</option><option>YES scholarship</option>
         </select>
       </label>
       <label class="field search" for="q"><span>Search</span>
@@ -70,6 +70,7 @@ __HERO__
 
   <footer>
     <p>Every listing comes from the program's own website and links back to it. Dates change, so please confirm on the program's page before you plan around one.</p>
+    <p>Programs marked "Takes YES scholarships" are partners in One22's <a href="https://one22jh.org/get-help/youth-enrichment-scholarships/">Youth Enrichment Scholarships</a>. One22's page shows which seasons each partner covers and how to apply.</p>
     <p id="checked"></p>
   </footer>
 </div>
@@ -141,6 +142,7 @@ __HERO__
     if(e.cost) facts.push(e.cost);
     if(e.at) facts.push('Opens at '+clock(e.at));
     if(e.signup) facts.push('Sign-up: '+e.signup.charAt(0).toLowerCase()+e.signup.slice(1));
+    if(e.yes) facts.push('Takes YES scholarships');
     if(e.location) facts.push(e.location);
     var thru = e.end ? '<span class="thru">through<br>'+short(e.end)+'</span>' : '';
     return '<li class="ev" id="'+e.id+'" data-cat="'+e.cat+'">'

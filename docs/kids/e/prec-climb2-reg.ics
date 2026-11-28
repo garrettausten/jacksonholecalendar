@@ -26,15 +26,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:prec-climb2-reg@jacksonholecalendar.com
-DTSTAMP:20261128T033234Z
+DTSTAMP:20261128T033428Z
 DTSTART;TZID=America/Denver:20261214T080000
 DTEND;TZID=America/Denver:20261214T083000
 SUMMARY:Registration opens for Climbing Club\, Session 2 (Teton County/Jack
  son Parks and Recreation)
 DESCRIPTION:Session 2 runs January 5 through February 11. The page does not
-  list grades or price.\nSign-up: First come\, first served.\nDetails and s
- ign-up: https://secure.rec1.com/WY/teton-county-wy/catalog\nFrom jacksonho
- lecalendar.com/kids. Please confirm dates on the program's page.
+  list grades or price.\nSign-up: First come\, first served.\nThis program 
+ takes One22 YES scholarships.\nDetails and sign-up: https://secure.rec1.co
+ m/WY/teton-county-wy/catalog\nFrom jacksonholecalendar.com/kids. Please co
+ nfirm dates on the program's page.
 LOCATION:Recreation Center climbing gym
 URL:https://tetoncountywy.gov/2832/Climbing-Club
 TRANSP:TRANSPARENT

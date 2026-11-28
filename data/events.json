@@ -37,8 +37,10 @@
    "signup": "First come, first served",
    "cost": "$55 a day",
    "tags": [
-    "School-day care"
-   ]
+    "School-day care",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "tlc-winter-placement",
@@ -71,8 +73,10 @@
    "signup_url": "https://secure.rec1.com/WY/teton-county-wy/catalog",
    "signup": "First come, first served",
    "tags": [
-    "Sports and outdoors"
-   ]
+    "Sports and outdoors",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "prec-jan-reg",
@@ -91,8 +95,10 @@
    "signup": "First come, first served",
    "cost": "$55 a day",
    "tags": [
-    "School-day care"
-   ]
+    "School-day care",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "prec-feb-reg",
@@ -111,8 +117,10 @@
    "signup": "First come, first served",
    "cost": "$55 a day",
    "tags": [
-    "School-day care"
-   ]
+    "School-day care",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "tss-summer-reg",
@@ -128,8 +136,10 @@
    "signup": "Online",
    "tags": [
     "STEM",
-    "Sports and outdoors"
-   ]
+    "Sports and outdoors",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "prec-springbreak-reg",
@@ -148,8 +158,10 @@
    "signup": "First come, first served",
    "cost": "$55 a day",
    "tags": [
-    "School-day care"
-   ]
+    "School-day care",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "prec-climb3-reg",
@@ -164,8 +176,10 @@
    "signup_url": "https://secure.rec1.com/WY/teton-county-wy/catalog",
    "signup": "First come, first served",
    "tags": [
-    "Sports and outdoors"
-   ]
+    "Sports and outdoors",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "prec-apr-reg",
@@ -184,8 +198,10 @@
    "signup": "First come, first served",
    "cost": "$55 a day",
    "tags": [
-    "School-day care"
-   ]
+    "School-day care",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "jhmr-early",
@@ -221,8 +237,10 @@
    "url": "https://www.dwjh.org/school",
    "signup": "Online",
    "tags": [
-    "Music and dance"
-   ]
+    "Music and dance",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "prec-kidsclub2",
@@ -242,8 +260,10 @@
    "signup": "Lottery",
    "cost": "$10 a day, or $90–$110 for one weekday all session",
    "tags": [
-    "School-day care"
-   ]
+    "School-day care",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "rad-study",
@@ -299,8 +319,10 @@
    "signup_url": "https://secure.rec1.com/WY/teton-county-wy/catalog",
    "signup": "First come, first served",
    "tags": [
-    "Sports and outdoors"
-   ]
+    "Sports and outdoors",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "rad-spanish",
@@ -513,8 +535,10 @@
    "signup_url": "https://secure.rec1.com/WY/teton-county-wy/catalog",
    "signup": "Lottery",
    "tags": [
-    "School-day care"
-   ]
+    "School-day care",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "prec-climb3",
@@ -530,8 +554,10 @@
    "signup_url": "https://secure.rec1.com/WY/teton-county-wy/catalog",
    "signup": "First come, first served",
    "tags": [
-    "Sports and outdoors"
-   ]
+    "Sports and outdoors",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "prec-winterbreak",
@@ -551,8 +577,10 @@
    "signup": "First come, first served",
    "cost": "$55 a day",
    "tags": [
-    "School-day care"
-   ]
+    "School-day care",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "prec-jan15",
@@ -571,8 +599,10 @@
    "signup": "First come, first served",
    "cost": "$55 a day",
    "tags": [
-    "School-day care"
-   ]
+    "School-day care",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "prec-jan18",
@@ -591,8 +621,10 @@
    "signup": "First come, first served",
    "cost": "$55 a day",
    "tags": [
-    "School-day care"
-   ]
+    "School-day care",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "prec-feb12",
@@ -611,8 +643,10 @@
    "signup": "First come, first served",
    "cost": "$55 a day",
    "tags": [
-    "School-day care"
-   ]
+    "School-day care",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "prec-feb15",
@@ -631,8 +665,10 @@
    "signup": "First come, first served",
    "cost": "$55 a day",
    "tags": [
-    "School-day care"
-   ]
+    "School-day care",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "prec-springbreak",
@@ -652,8 +688,10 @@
    "signup": "First come, first served",
    "cost": "$55 a day",
    "tags": [
-    "School-day care"
-   ]
+    "School-day care",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "prec-apr23",
@@ -672,8 +710,10 @@
    "signup": "First come, first served",
    "cost": "$55 a day",
    "tags": [
-    "School-day care"
-   ]
+    "School-day care",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "tcsd-flex-1211",
@@ -1007,8 +1047,10 @@
    "note": "The lottery closes December 11. Results go out December 14, and families must register by December 18.",
    "url": "https://www.jhchildrensmuseum.org/afterschool-program",
    "tags": [
-    "STEM"
-   ]
+    "STEM",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "jhcm-lottery-close",
@@ -1024,8 +1066,10 @@
    "note": "Results go out December 14, and families must register by December 18.",
    "url": "https://www.jhchildrensmuseum.org/afterschool-program",
    "tags": [
-    "STEM"
-   ]
+    "STEM",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "jhyb-winter-deadline",
@@ -1040,8 +1084,10 @@
    "note": "The deadline covers the Rec Center clinic and the Wilson clinic. The site says registration opens soon and does not give the opening date.",
    "url": "https://www.jhyb.org/clinics",
    "tags": [
-    "Sports and outdoors"
-   ]
+    "Sports and outdoors",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "jhcm-wed",
@@ -1060,8 +1106,10 @@
    "note": "The lottery runs December 4–11. Bus drop-off is available. The museum lists the session as January 13 to March 18.",
    "url": "https://www.jhchildrensmuseum.org/afterschool-program",
    "tags": [
-    "STEM"
-   ]
+    "STEM",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "jhcm-thu",
@@ -1080,8 +1128,10 @@
    "note": "The lottery runs December 4–11. Bus drop-off is available. The museum lists the session as January 13 to March 18.",
    "url": "https://www.jhchildrensmuseum.org/afterschool-program",
    "tags": [
-    "STEM"
-   ]
+    "STEM",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "tlc-spark",
@@ -1143,8 +1193,10 @@
    "note": "The registration deadline is January 8. Financial assistance is available.",
    "url": "https://www.jhyb.org/clinics",
    "tags": [
-    "Sports and outdoors"
-   ]
+    "Sports and outdoors",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "jhyb-wilson",
@@ -1163,8 +1215,10 @@
    "note": "The registration deadline is January 8. Financial assistance is available.",
    "url": "https://www.jhyb.org/clinics",
    "tags": [
-    "Sports and outdoors"
-   ]
+    "Sports and outdoors",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "jhsc-nordic-dev",
@@ -1184,8 +1238,10 @@
    "url": "https://jhskiclub.org/programs/development-team",
    "signup_url": "https://jhski.skiclubpro.team/registration/290/start",
    "tags": [
-    "Sports and outdoors"
-   ]
+    "Sports and outdoors",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "aa-mon-under-the-sea-k2",
@@ -1204,8 +1260,10 @@
    "note": "Enrollment opened November 11.",
    "url": "https://artassociation.org/youth-art-classes-jackson-wy/",
    "tags": [
-    "Arts"
-   ]
+    "Arts",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "aa-mon-3d-sculpture-k2",
@@ -1224,8 +1282,10 @@
    "note": "Enrollment opened November 11.",
    "url": "https://artassociation.org/youth-art-classes-jackson-wy/",
    "tags": [
-    "Arts"
-   ]
+    "Arts",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "aa-mon-maps-mazes-and-puzzles-35",
@@ -1244,8 +1304,10 @@
    "note": "Enrollment opened November 11.",
    "url": "https://artassociation.org/youth-art-classes-jackson-wy/",
    "tags": [
-    "Arts"
-   ]
+    "Arts",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "aa-mon-wheel-throwing-612",
@@ -1264,8 +1326,10 @@
    "note": "Enrollment opened November 11.",
    "url": "https://artassociation.org/youth-art-classes-jackson-wy/",
    "tags": [
-    "Arts"
-   ]
+    "Arts",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "aa-tue-handbuilding-projects-k2",
@@ -1284,8 +1348,10 @@
    "note": "Enrollment opened November 11.",
    "url": "https://artassociation.org/youth-art-classes-jackson-wy/",
    "tags": [
-    "Arts"
-   ]
+    "Arts",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "aa-tue-sculpture-35",
@@ -1304,8 +1370,10 @@
    "note": "Enrollment opened November 11.",
    "url": "https://artassociation.org/youth-art-classes-jackson-wy/",
    "tags": [
-    "Arts"
-   ]
+    "Arts",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "aa-tue-art-around-the-world-35",
@@ -1324,8 +1392,10 @@
    "note": "Enrollment opened November 11.",
    "url": "https://artassociation.org/youth-art-classes-jackson-wy/",
    "tags": [
-    "Arts"
-   ]
+    "Arts",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "aa-tue-build-a-portfolio-612",
@@ -1344,8 +1414,10 @@
    "note": "Enrollment opened November 11.",
    "url": "https://artassociation.org/youth-art-classes-jackson-wy/",
    "tags": [
-    "Arts"
-   ]
+    "Arts",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "aa-wed-stamps-and-patterns-k2",
@@ -1364,8 +1436,10 @@
    "note": "Enrollment opened November 11.",
    "url": "https://artassociation.org/youth-art-classes-jackson-wy/",
    "tags": [
-    "Arts"
-   ]
+    "Arts",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "aa-wed-nature-and-animals-k2",
@@ -1384,8 +1458,10 @@
    "note": "Enrollment opened November 11.",
    "url": "https://artassociation.org/youth-art-classes-jackson-wy/",
    "tags": [
-    "Arts"
-   ]
+    "Arts",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "aa-wed-elements-of-art-35",
@@ -1404,8 +1480,10 @@
    "note": "Enrollment opened November 11.",
    "url": "https://artassociation.org/youth-art-classes-jackson-wy/",
    "tags": [
-    "Arts"
-   ]
+    "Arts",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "aa-wed-wheel-throwing-35",
@@ -1424,8 +1502,10 @@
    "note": "Enrollment opened November 11.",
    "url": "https://artassociation.org/youth-art-classes-jackson-wy/",
    "tags": [
-    "Arts"
-   ]
+    "Arts",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "aa-thu-clay-creations-prek",
@@ -1444,8 +1524,10 @@
    "note": "Enrollment opened November 11.",
    "url": "https://artassociation.org/youth-art-classes-jackson-wy/",
    "tags": [
-    "Arts"
-   ]
+    "Arts",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "aa-thu-handbuilding-projects-k2",
@@ -1464,8 +1546,10 @@
    "note": "Enrollment opened November 11.",
    "url": "https://artassociation.org/youth-art-classes-jackson-wy/",
    "tags": [
-    "Arts"
-   ]
+    "Arts",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "aa-thu-dinosaurs-k2",
@@ -1484,8 +1568,10 @@
    "note": "Enrollment opened November 11.",
    "url": "https://artassociation.org/youth-art-classes-jackson-wy/",
    "tags": [
-    "Arts"
-   ]
+    "Arts",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "aa-thu-beyond-the-canvas-35",
@@ -1504,8 +1590,10 @@
    "note": "Enrollment opened November 11.",
    "url": "https://artassociation.org/youth-art-classes-jackson-wy/",
    "tags": [
-    "Arts"
-   ]
+    "Arts",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "aa-thu-the-studio-lab-35",
@@ -1524,8 +1612,10 @@
    "note": "Enrollment opened November 11.",
    "url": "https://artassociation.org/youth-art-classes-jackson-wy/",
    "tags": [
-    "Arts"
-   ]
+    "Arts",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "musicland-winter",
@@ -1543,8 +1633,10 @@
    "note": "Families must set up an observation before they register. Call 307-690-0974 or email michelle@musiclandjh.org. Scholarships are available.",
    "url": "https://www.musiclandjh.org",
    "tags": [
-    "Music and dance"
-   ]
+    "Music and dance",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "tms-adventures-in-sound-12-winter",
@@ -1563,8 +1655,10 @@
    "url": "https://www.tetonmusicschool.org/",
    "signup_url": "https://www.tetonmusicschool.org/register",
    "tags": [
-    "Music and dance"
-   ]
+    "Music and dance",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "tms-adventures-in-sound-12-spring",
@@ -1583,8 +1677,10 @@
    "url": "https://www.tetonmusicschool.org/",
    "signup_url": "https://www.tetonmusicschool.org/register",
    "tags": [
-    "Music and dance"
-   ]
+    "Music and dance",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "tms-bluegrass-junior-jam-35-winter",
@@ -1603,8 +1699,10 @@
    "url": "https://www.tetonmusicschool.org/",
    "signup_url": "https://www.tetonmusicschool.org/register",
    "tags": [
-    "Music and dance"
-   ]
+    "Music and dance",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "tms-bluegrass-junior-jam-35-spring",
@@ -1623,8 +1721,10 @@
    "url": "https://www.tetonmusicschool.org/",
    "signup_url": "https://www.tetonmusicschool.org/register",
    "tags": [
-    "Music and dance"
-   ]
+    "Music and dance",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "tms-youth-choir-35-winter",
@@ -1643,8 +1743,10 @@
    "url": "https://www.tetonmusicschool.org/",
    "signup_url": "https://www.tetonmusicschool.org/register",
    "tags": [
-    "Music and dance"
-   ]
+    "Music and dance",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "tms-youth-choir-35-spring",
@@ -1663,8 +1765,10 @@
    "url": "https://www.tetonmusicschool.org/",
    "signup_url": "https://www.tetonmusicschool.org/register",
    "tags": [
-    "Music and dance"
-   ]
+    "Music and dance",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "tms-group-uke-35-winter",
@@ -1683,8 +1787,10 @@
    "url": "https://www.tetonmusicschool.org/",
    "signup_url": "https://www.tetonmusicschool.org/register",
    "tags": [
-    "Music and dance"
-   ]
+    "Music and dance",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "tms-group-uke-35-spring",
@@ -1703,8 +1809,10 @@
    "url": "https://www.tetonmusicschool.org/",
    "signup_url": "https://www.tetonmusicschool.org/register",
    "tags": [
-    "Music and dance"
-   ]
+    "Music and dance",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "tms-group-uke-12-winter",
@@ -1723,8 +1831,10 @@
    "url": "https://www.tetonmusicschool.org/",
    "signup_url": "https://www.tetonmusicschool.org/register",
    "tags": [
-    "Music and dance"
-   ]
+    "Music and dance",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "tms-group-uke-12-spring",
@@ -1743,8 +1853,10 @@
    "url": "https://www.tetonmusicschool.org/",
    "signup_url": "https://www.tetonmusicschool.org/register",
    "tags": [
-    "Music and dance"
-   ]
+    "Music and dance",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "tms-bucket-band-35-winter",
@@ -1763,8 +1875,10 @@
    "url": "https://www.tetonmusicschool.org/",
    "signup_url": "https://www.tetonmusicschool.org/register",
    "tags": [
-    "Music and dance"
-   ]
+    "Music and dance",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "tms-bucket-band-35-spring",
@@ -1783,8 +1897,10 @@
    "url": "https://www.tetonmusicschool.org/",
    "signup_url": "https://www.tetonmusicschool.org/register",
    "tags": [
-    "Music and dance"
-   ]
+    "Music and dance",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "tms-rock-band-prep-35-winter",
@@ -1803,8 +1919,10 @@
    "url": "https://www.tetonmusicschool.org/",
    "signup_url": "https://www.tetonmusicschool.org/register",
    "tags": [
-    "Music and dance"
-   ]
+    "Music and dance",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "tms-rock-band-prep-35-spring",
@@ -1823,8 +1941,10 @@
    "url": "https://www.tetonmusicschool.org/",
    "signup_url": "https://www.tetonmusicschool.org/register",
    "tags": [
-    "Music and dance"
-   ]
+    "Music and dance",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "tms-rock-bands-program-612-winter",
@@ -1843,8 +1963,10 @@
    "url": "https://www.tetonmusicschool.org/",
    "signup_url": "https://www.tetonmusicschool.org/register",
    "tags": [
-    "Music and dance"
-   ]
+    "Music and dance",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "tms-rock-bands-program-612-spring",
@@ -1863,8 +1985,10 @@
    "url": "https://www.tetonmusicschool.org/",
    "signup_url": "https://www.tetonmusicschool.org/register",
    "tags": [
-    "Music and dance"
-   ]
+    "Music and dance",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "jhsc-lollipopper",
@@ -1884,8 +2008,10 @@
    "url": "https://jhskiclub.org/programs/lollipopper-team",
    "signup_url": "https://jhski.skiclubpro.team/registration",
    "tags": [
-    "Sports and outdoors"
-   ]
+    "Sports and outdoors",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "jhsc-teewinot",
@@ -1905,8 +2031,10 @@
    "url": "https://jhskiclub.org/programs/teewinot-team",
    "signup_url": "https://jhski.skiclubpro.team/registration/290/start",
    "tags": [
-    "Sports and outdoors"
-   ]
+    "Sports and outdoors",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "jhsc-rockchuck",
@@ -1926,8 +2054,10 @@
    "url": "https://jhskiclub.org/program/alpine/rockchuck-racers",
    "signup_url": "https://jhski.skiclubpro.team/registration/321/start",
    "tags": [
-    "Sports and outdoors"
-   ]
+    "Sports and outdoors",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "prec-kidsclub2-lottery",
@@ -1945,8 +2075,10 @@
    "url": "https://tetoncountywy.gov/2764/Kids-Club",
    "signup_url": "https://secure.rec1.com/WY/teton-county-wy/catalog",
    "tags": [
-    "School-day care"
-   ]
+    "School-day care",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "jhlax-indoor-youth-1208",
@@ -1965,8 +2097,10 @@
    "url": "https://jacksonholelacrosse.com/programs/winter-indoor/",
    "signup_url": "https://jacksonholelacrosse.leagueapps.com/classes/5197782-2026-winter-indoor-games",
    "tags": [
-    "Sports and outdoors"
-   ]
+    "Sports and outdoors",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "jhlax-indoor-hs-1201",
@@ -1985,8 +2119,10 @@
    "url": "https://jacksonholelacrosse.com/programs/winter-indoor/",
    "signup_url": "https://jacksonholelacrosse.leagueapps.com/classes/5197782-2026-winter-indoor-games",
    "tags": [
-    "Sports and outdoors"
-   ]
+    "Sports and outdoors",
+    "YES scholarship"
+   ],
+   "yes": true
   },
   {
    "id": "jhlax-indoor-hs-1215",
@@ -2005,8 +2141,10 @@
    "url": "https://jacksonholelacrosse.com/programs/winter-indoor/",
    "signup_url": "https://jacksonholelacrosse.leagueapps.com/classes/5197782-2026-winter-indoor-games",
    "tags": [
-    "Sports and outdoors"
-   ]
+    "Sports and outdoors",
+    "YES scholarship"
+   ],
+   "yes": true
   }
  ],
  "watch": [

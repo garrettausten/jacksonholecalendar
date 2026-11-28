@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:tlc-winter-apply@jacksonholecalendar.com
-DTSTAMP:20261128T033234Z
+DTSTAMP:20261128T033428Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Application closes for Winter 2027 Afterschool Clubs (Teton Literac
@@ -41,38 +41,39 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:prec-winterbreak-reg@jacksonholecalendar.com
-DTSTAMP:20261128T033234Z
+DTSTAMP:20261128T033428Z
 DTSTART;TZID=America/Denver:20261130T120000
 DTEND;TZID=America/Denver:20261130T123000
 SUMMARY:Registration opens for Winter Break Adventure Days (Teton County/Ja
  ckson Parks and Recreation)
 DESCRIPTION:Pre-K–grade 5.\nCost: $55 a day.\nThe camp days are December 
  23\, 28\, 29\, and 30. Registration is first come\, first served\, and eac
- h day is a separate sign-up.\nSign-up: First come\, first served.\nDetails
-  and sign-up: https://secure.rec1.com/WY/teton-county-wy/catalog\nFrom jac
- ksonholecalendar.com/kids. Please confirm dates on the program's page.
+ h day is a separate sign-up.\nSign-up: First come\, first served.\nThis pr
+ ogram takes One22 YES scholarships.\nDetails and sign-up: https://secure.r
+ ec1.com/WY/teton-county-wy/catalog\nFrom jacksonholecalendar.com/kids. Ple
+ ase confirm dates on the program's page.
 LOCATION:Davey Jackson Elementary School
 URL:https://tetoncountywy.gov/2816/No-School-Adventure-Days
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jhcm-lottery-open@jacksonholecalendar.com
-DTSTAMP:20261128T033234Z
+DTSTAMP:20261128T033428Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Lottery opens for winter afterschool programs (Jackson Hole Childre
  n's Museum)
 DESCRIPTION:Grades K–5.\nCost: $300.\nThe lottery closes December 11. Res
  ults go out December 14\, and families must register by December 18.\nSign
- -up: Lottery.\nDetails and sign-up: https://www.jhchildrensmuseum.org/afte
- rschool-program\nFrom jacksonholecalendar.com/kids. Please confirm dates o
- n the program's page.
+ -up: Lottery.\nThis program takes One22 YES scholarships.\nDetails and sig
+ n-up: https://www.jhchildrensmuseum.org/afterschool-program\nFrom jacksonh
+ olecalendar.com/kids. Please confirm dates on the program's page.
 URL:https://www.jhchildrensmuseum.org/afterschool-program
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:prec-kidsclub2-lottery@jacksonholecalendar.com
-DTSTAMP:20261128T033234Z
+DTSTAMP:20261128T033428Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Lottery opens for Kids Club\, Winter Session (Teton County/Jackson 
@@ -80,16 +81,16 @@ SUMMARY:Lottery opens for Kids Club\, Winter Session (Teton County/Jackson
 DESCRIPTION:Grades K–5.\nCost: $10 a day.\nThe lottery stays open for 24 
  hours. Families hear back starting that Thursday and have 24 hours to acce
  pt a spot. The session runs January 4 through March 19.\nSign-up: Lottery.
- \nDetails and sign-up: https://secure.rec1.com/WY/teton-county-wy/catalog\
- nFrom jacksonholecalendar.com/kids. Please confirm dates on the program's 
- page.
+ \nThis program takes One22 YES scholarships.\nDetails and sign-up: https:/
+ /secure.rec1.com/WY/teton-county-wy/catalog\nFrom jacksonholecalendar.com/
+ kids. Please confirm dates on the program's page.
 LOCATION:Davey Jackson Elementary School gym
 URL:https://tetoncountywy.gov/2764/Kids-Club
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tlc-winter-placement@jacksonholecalendar.com
-DTSTAMP:20261128T033234Z
+DTSTAMP:20261128T033428Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Placement emails go out for Winter 2027 Afterschool Clubs (Teton Li
@@ -103,136 +104,140 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jhcm-lottery-close@jacksonholecalendar.com
-DTSTAMP:20261128T033234Z
+DTSTAMP:20261128T033428Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Lottery closes for winter afterschool programs (Jackson Hole Childr
  en's Museum)
 DESCRIPTION:Grades K–5.\nCost: $300.\nResults go out December 14\, and fa
- milies must register by December 18.\nSign-up: Lottery.\nDetails and sign-
- up: https://www.jhchildrensmuseum.org/afterschool-program\nFrom jacksonhol
- ecalendar.com/kids. Please confirm dates on the program's page.
+ milies must register by December 18.\nSign-up: Lottery.\nThis program take
+ s One22 YES scholarships.\nDetails and sign-up: https://www.jhchildrensmus
+ eum.org/afterschool-program\nFrom jacksonholecalendar.com/kids. Please con
+ firm dates on the program's page.
 URL:https://www.jhchildrensmuseum.org/afterschool-program
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:prec-climb2-reg@jacksonholecalendar.com
-DTSTAMP:20261128T033234Z
+DTSTAMP:20261128T033428Z
 DTSTART;TZID=America/Denver:20261214T080000
 DTEND;TZID=America/Denver:20261214T083000
 SUMMARY:Registration opens for Climbing Club\, Session 2 (Teton County/Jack
  son Parks and Recreation)
 DESCRIPTION:Session 2 runs January 5 through February 11. The page does not
-  list grades or price.\nSign-up: First come\, first served.\nDetails and s
- ign-up: https://secure.rec1.com/WY/teton-county-wy/catalog\nFrom jacksonho
- lecalendar.com/kids. Please confirm dates on the program's page.
+  list grades or price.\nSign-up: First come\, first served.\nThis program 
+ takes One22 YES scholarships.\nDetails and sign-up: https://secure.rec1.co
+ m/WY/teton-county-wy/catalog\nFrom jacksonholecalendar.com/kids. Please co
+ nfirm dates on the program's page.
 LOCATION:Recreation Center climbing gym
 URL:https://tetoncountywy.gov/2832/Climbing-Club
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:prec-jan-reg@jacksonholecalendar.com
-DTSTAMP:20261128T033234Z
+DTSTAMP:20261128T033428Z
 DTSTART;TZID=America/Denver:20261228T120000
 DTEND;TZID=America/Denver:20261228T123000
 SUMMARY:Registration opens for the January 15 and January 18 Adventure Days
   (Teton County/Jackson Parks and Recreation)
 DESCRIPTION:Pre-K–grade 5.\nCost: $55 a day.\nRegistration is first come\
  , first served\, and each day is a separate sign-up.\nSign-up: First come\
- , first served.\nDetails and sign-up: https://secure.rec1.com/WY/teton-cou
- nty-wy/catalog\nFrom jacksonholecalendar.com/kids. Please confirm dates on
-  the program's page.
+ , first served.\nThis program takes One22 YES scholarships.\nDetails and s
+ ign-up: https://secure.rec1.com/WY/teton-county-wy/catalog\nFrom jacksonho
+ lecalendar.com/kids. Please confirm dates on the program's page.
 LOCATION:Davey Jackson Elementary School
 URL:https://tetoncountywy.gov/2816/No-School-Adventure-Days
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jhyb-winter-deadline@jacksonholecalendar.com
-DTSTAMP:20261128T033234Z
+DTSTAMP:20261128T033428Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Registration deadline for Winter Skills clinics (Jackson Hole Youth
   Basketball)
 DESCRIPTION:Grades 1–5.\nThe deadline covers the Rec Center clinic and th
  e Wilson clinic. The site says registration opens soon and does not give t
- he opening date.\nSign-up: Online.\nDetails and sign-up: https://www.jhyb.
- org/clinics\nFrom jacksonholecalendar.com/kids. Please confirm dates on th
- e program's page.
+ he opening date.\nSign-up: Online.\nThis program takes One22 YES scholarsh
+ ips.\nDetails and sign-up: https://www.jhyb.org/clinics\nFrom jacksonholec
+ alendar.com/kids. Please confirm dates on the program's page.
 URL:https://www.jhyb.org/clinics
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:prec-feb-reg@jacksonholecalendar.com
-DTSTAMP:20261128T033234Z
+DTSTAMP:20261128T033428Z
 DTSTART;TZID=America/Denver:20270125T120000
 DTEND;TZID=America/Denver:20270125T123000
 SUMMARY:Registration opens for the February 12 and February 15 Adventure Da
  ys (Teton County/Jackson Parks and Recreation)
 DESCRIPTION:Pre-K–grade 5.\nCost: $55 a day.\nRegistration is first come\
  , first served\, and each day is a separate sign-up.\nSign-up: First come\
- , first served.\nDetails and sign-up: https://secure.rec1.com/WY/teton-cou
- nty-wy/catalog\nFrom jacksonholecalendar.com/kids. Please confirm dates on
-  the program's page.
+ , first served.\nThis program takes One22 YES scholarships.\nDetails and s
+ ign-up: https://secure.rec1.com/WY/teton-county-wy/catalog\nFrom jacksonho
+ lecalendar.com/kids. Please confirm dates on the program's page.
 LOCATION:Davey Jackson Elementary School
 URL:https://tetoncountywy.gov/2816/No-School-Adventure-Days
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tss-summer-reg@jacksonholecalendar.com
-DTSTAMP:20261128T033234Z
+DTSTAMP:20261128T033428Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Registration opens for 2027 summer camps (Teton Science Schools)
 DESCRIPTION:Grades 1–12.\nDay camps serve grades 1–7 at the Jackson Cam
  pus. Overnight camps serve grades 6–12. Camp weeks and prices are not po
- sted yet.\nSign-up: Online.\nDetails and sign-up: https://www.tetonscience
- .org/summer-camp/\nFrom jacksonholecalendar.com/kids. Please confirm dates
-  on the program's page.
+ sted yet.\nSign-up: Online.\nThis program takes One22 YES scholarships.\nD
+ etails and sign-up: https://www.tetonscience.org/summer-camp/\nFrom jackso
+ nholecalendar.com/kids. Please confirm dates on the program's page.
 URL:https://www.tetonscience.org/summer-camp/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:prec-climb3-reg@jacksonholecalendar.com
-DTSTAMP:20261128T033234Z
+DTSTAMP:20261128T033428Z
 DTSTART;TZID=America/Denver:20270222T080000
 DTEND;TZID=America/Denver:20270222T083000
 SUMMARY:Registration opens for Climbing Club\, Session 3 (Teton County/Jack
  son Parks and Recreation)
 DESCRIPTION:Session 3 runs April 6 through May 13. The page does not list g
- rades or price.\nSign-up: First come\, first served.\nDetails and sign-up:
-  https://secure.rec1.com/WY/teton-county-wy/catalog\nFrom jacksonholecalen
- dar.com/kids. Please confirm dates on the program's page.
+ rades or price.\nSign-up: First come\, first served.\nThis program takes O
+ ne22 YES scholarships.\nDetails and sign-up: https://secure.rec1.com/WY/te
+ ton-county-wy/catalog\nFrom jacksonholecalendar.com/kids. Please confirm d
+ ates on the program's page.
 LOCATION:Recreation Center climbing gym
 URL:https://tetoncountywy.gov/2832/Climbing-Club
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:prec-springbreak-reg@jacksonholecalendar.com
-DTSTAMP:20261128T033234Z
+DTSTAMP:20261128T033428Z
 DTSTART;TZID=America/Denver:20270222T120000
 DTEND;TZID=America/Denver:20270222T123000
 SUMMARY:Registration opens for Spring Break Adventure Days (Teton County/Ja
  ckson Parks and Recreation)
 DESCRIPTION:Pre-K–grade 5.\nCost: $55 a day.\nThe camp days are March 22
  –26 and March 29–April 2. Each day is a separate sign-up.\nSign-up: Fi
- rst come\, first served.\nDetails and sign-up: https://secure.rec1.com/WY/
- teton-county-wy/catalog\nFrom jacksonholecalendar.com/kids. Please confirm
-  dates on the program's page.
+ rst come\, first served.\nThis program takes One22 YES scholarships.\nDeta
+ ils and sign-up: https://secure.rec1.com/WY/teton-county-wy/catalog\nFrom 
+ jacksonholecalendar.com/kids. Please confirm dates on the program's page.
 LOCATION:Davey Jackson Elementary School
 URL:https://tetoncountywy.gov/2816/No-School-Adventure-Days
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:prec-apr-reg@jacksonholecalendar.com
-DTSTAMP:20261128T033234Z
+DTSTAMP:20261128T033428Z
 DTSTART;TZID=America/Denver:20270405T120000
 DTEND;TZID=America/Denver:20270405T123000
 SUMMARY:Registration opens for the April 23 Adventure Day (Teton County/Jac
  kson Parks and Recreation)
 DESCRIPTION:Pre-K–grade 5.\nCost: $55 a day.\nRegistration is first come\
- , first served.\nSign-up: First come\, first served.\nDetails and sign-up:
-  https://secure.rec1.com/WY/teton-county-wy/catalog\nFrom jacksonholecalen
- dar.com/kids. Please confirm dates on the program's page.
+ , first served.\nSign-up: First come\, first served.\nThis program takes O
+ ne22 YES scholarships.\nDetails and sign-up: https://secure.rec1.com/WY/te
+ ton-county-wy/catalog\nFrom jacksonholecalendar.com/kids. Please confirm d
+ ates on the program's page.
 LOCATION:Davey Jackson Elementary School
 URL:https://tetoncountywy.gov/2816/No-School-Adventure-Days
 TRANSP:TRANSPARENT
