@@ -52,7 +52,12 @@ __HERO__
       </label>
     </div>
     <p class="count" id="count" aria-live="polite"></p>
+    <div class="views" role="group" aria-label="Choose a view">
+      <button type="button" class="view" data-view="list" aria-pressed="true">List</button>
+      <button type="button" class="view" data-view="month" aria-pressed="false">Month</button>
+    </div>
     <div id="agenda"></div>
+    <div id="month" hidden></div>
   </section>
 
   <section aria-labelledby="sub-h">
@@ -158,7 +163,44 @@ __HERO__
       +'<a href="'+esc(gcal(e))+'">Add to Google Calendar</a>'
       +'<a href="e/'+e.id+'.ics">Apple or Outlook</a></div></div></li>';
   }
+  var view=location.hash==='#month'?'month':'list', now=new Date(), ym=[now.getFullYear(),now.getMonth()], sel='';
+  var lastDay=DATA.events.reduce(function(m,e){var x=e.end||e.start;return x>m?x:m;},today);
+  function daysOf(e){
+    if(e.cat!=='camp'&&e.cat!=='noschool'||!e.end) return [e.start];
+    var out=[],x=e.start,n=0; while(x<=e.end&&n<45){out.push(x);x=plus(x,1);n++;} return out;
+  }
+  function renderMonth(){
+    var y=ym[0],m=ym[1],by={},list=DATA.events.filter(match);
+    list.forEach(function(e){daysOf(e).forEach(function(k){(by[k]=by[k]||[]).push(e);});});
+    var first=new Date(y,m,1),n=new Date(y,m+1,0).getDate(),pre=iso(first).slice(0,8);
+    if(sel.slice(0,8)!==pre){sel='';for(var i=1;i<=n;i++){var k=pre+('0'+i).slice(-2);if(by[k]&&k>=today){sel=k;break;}} if(!sel) sel=pre+'01';}
+    var canPrev=(y>now.getFullYear()||m>now.getMonth()), canNext=iso(new Date(y,m+1,1))<=lastDay;
+    var h='<div class="mhead"><button type="button" id="mprev" aria-label="Previous month"'+(canPrev?'':' disabled')+'>&larr;</button><h3>'+MON[m]+' '+y+'</h3><button type="button" id="mnext" aria-label="Next month"'+(canNext?'':' disabled')+'>&rarr;</button></div>';
+    h+='<div class="mgrid">'+DOW.map(function(w){return '<div class="mdow">'+w+'</div>';}).join('');
+    for(var b=0;b<first.getDay();b++) h+='<div class="mblank"></div>';
+    for(var dd=1;dd<=n;dd++){
+      var key=pre+('0'+dd).slice(-2), ev=by[key]||[];
+      h+='<button type="button" class="mday'+(key===sel?' on':'')+(key===today?' today':'')+(key<today?' past':'')+'" data-day="'+key+'" aria-pressed="'+(key===sel)+'" aria-label="'+long(key)+', '+(ev.length===1?'1 listing':ev.length+' listings')+'">'
+        +'<span class="mnum">'+dd+'</span>'
+        +'<span class="mdots">'+ev.slice(0,4).map(function(e){return '<i data-cat="'+e.cat+'"></i>';}).join('')+(ev.length>4?'<em>+'+(ev.length-4)+'</em>':'')+'</span>'
+        +'<span class="mtitles">'+ev.slice(0,3).map(function(e){return '<b data-cat="'+e.cat+'">'+esc(e.title)+'</b>';}).join('')+(ev.length>3?'<em>'+(ev.length-3)+' more</em>':'')+'</span></button>';
+    }
+    h+='</div>';
+    var day=by[sel]||[];
+    h+='<h3 class="month">'+long(sel)+'</h3>'+(day.length?'<ul class="list">'+day.map(row).join('')+'</ul>':'<p class="empty">Nothing is listed on this day with those filters.</p>');
+    var box=document.getElementById('month'); box.innerHTML=h;
+    document.getElementById('mprev').onclick=function(){ym=m?[y,m-1]:[y-1,11];renderMonth();};
+    document.getElementById('mnext').onclick=function(){ym=m<11?[y,m+1]:[y+1,0];renderMonth();};
+    Array.prototype.forEach.call(box.querySelectorAll('.mday'),function(c){c.onclick=function(){sel=c.getAttribute('data-day');renderMonth();};});
+    var inMonth=list.filter(function(e){return daysOf(e).some(function(k){return k.slice(0,8)===pre;});}).length;
+    document.getElementById('count').textContent = inMonth===1 ? 'Showing 1 listing in '+MON[m]+'.' : 'Showing '+inMonth+' listings in '+MON[m]+'.';
+  }
   function render(){
+    Array.prototype.forEach.call(document.querySelectorAll('.view'),function(o){o.setAttribute('aria-pressed',String(o.getAttribute('data-view')===view));});
+    document.getElementById('agenda').hidden = view!=='list';
+    document.getElementById('month').hidden = view!=='month';
+    if(view==='month'){ document.getElementById('agenda').innerHTML=''; renderMonth(); return; }
+    document.getElementById('month').innerHTML='';
     var list = upcoming.filter(match), html='', cur='';
     list.forEach(function(e){
       var x=d(e.start), key=MON[x.getMonth()]+' '+x.getFullYear();
@@ -171,6 +213,9 @@ __HERO__
   }
   Array.prototype.forEach.call(document.querySelectorAll('.chip'),function(b){
     b.addEventListener('click',function(){var c=b.getAttribute('data-cat'); state.cats[c]=!state.cats[c]; b.setAttribute('aria-pressed',String(state.cats[c])); render();});
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.view'),function(b){
+    b.addEventListener('click',function(){view=b.getAttribute('data-view');Array.prototype.forEach.call(document.querySelectorAll('.view'),function(o){o.setAttribute('aria-pressed',String(o===b));});render();});
   });
   document.getElementById('grade').addEventListener('change',function(ev){state.grade=ev.target.value;render();});
   document.getElementById('topic').addEventListener('change',function(ev){state.topic=ev.target.value;render();});

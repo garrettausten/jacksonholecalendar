@@ -138,6 +138,33 @@ footer p{max-width:68ch;margin:0 0 8px}
 .rib1 .body{padding-top:44px}
 .rib2 .body{padding-top:77px}
 @media (min-width:640px){.rib1 .body,.rib2 .body{padding-top:12px}.rib1 .kind,.rib2 .kind{padding-right:200px}.rib2 h3{padding-right:200px}}
+
+.views{display:inline-flex;margin:4px 0 14px;border:2px solid var(--ink);border-radius:999px;overflow:hidden}
+.view{font:inherit;font-weight:700;font-size:.95rem;padding:7px 18px;border:0;background:transparent;color:var(--ink);cursor:pointer}
+.view[aria-pressed="true"]{background:var(--ink);color:var(--surface)}
+.mhead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 10px}
+.mhead h3{margin:0;font-family:var(--display);font-size:1.35rem}
+.mhead button{font:inherit;font-size:1.2rem;line-height:1;width:44px;height:44px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--ink);cursor:pointer}
+.mhead button:disabled{opacity:.35;cursor:default}
+.mgrid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin:0 0 20px}
+.mdow{font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);text-align:center;padding:2px 0}
+.mday{font:inherit;text-align:left;min-height:58px;padding:5px 5px 6px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--ink);cursor:pointer;display:flex;flex-direction:column;gap:4px;min-width:0;overflow:hidden}
+.mday.past{opacity:.55}
+.mday.today .mnum{background:var(--reg);color:var(--surface);border-radius:999px;padding:0 7px}
+.mday.on{border:2px solid var(--ink);padding:4px 4px 5px}
+.mnum{font-weight:700;font-size:.9rem;align-self:flex-start}
+.mdots{display:flex;flex-wrap:wrap;gap:3px;align-items:center}
+.mdots i,.mtitles b{--c:var(--club)}
+.mgrid [data-cat="registration"]{--c:var(--reg)} .mgrid [data-cat="camp"]{--c:var(--camp)} .mgrid [data-cat="noschool"]{--c:var(--noschool)}
+.mdots i{width:8px;height:8px;border-radius:50%;background:var(--c)}
+.mdots em,.mtitles em{font-style:normal;font-size:.7rem;color:var(--muted)}
+.mtitles{display:none}
+@media (min-width:760px){
+  .mday{min-height:104px}
+  .mdots{display:none}
+  .mtitles{display:flex;flex-direction:column;gap:2px;min-width:0}
+  .mtitles b{font-weight:400;font-size:.74rem;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-left:3px solid var(--c);padding-left:4px}
+}
 </style>
 <style>
 .cal{display:grid;grid-template-columns:1fr;gap:0;background:var(--surface);border:1px solid var(--line);border-top:6px solid var(--club);border-radius:6px;padding:20px 22px;text-decoration:none}
